@@ -1,4 +1,4 @@
-# Telecom Churn & Retention Analysis: Protecting Recurring Revenue
+# Churn & Retention Analysis: Protecting Recurring Revenue
 
 An end-to-end analysis of why telecom subscribers leave, how much monthly revenue is at risk, and which retention offers pay back, combining pandas, SQL, statistical testing, holdout validation and an ROI simulation on 7,043 customers.
 
