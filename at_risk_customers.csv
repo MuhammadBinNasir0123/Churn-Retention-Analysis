@@ -1,0 +1,1305 @@
+priority_rank,customer_id,city,risk_segment,contract,payment_method,internet_service,tenure_months,monthly_charges,expected_mrr_at_risk,recommended_action
+1,8016-NCFVO,Glendale,Critical,Month-to-month,Electronic check,Fiber optic,55,116.5,70.32785003825555,Contract upgrade + auto-pay credit
+2,9659-QEQSY,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,45,115.65,69.81472838561592,Contract upgrade + auto-pay credit
+3,6710-HSJRD,Newport Coast,Critical,Month-to-month,Electronic check,Fiber optic,61,114.1,68.87903596021422,Contract upgrade + auto-pay credit
+4,0771-WLCLA,Big Bear Lake,Critical,Month-to-month,Electronic check,Fiber optic,16,112.95,68.18481254781943,Contract upgrade + auto-pay credit
+5,2587-EKXTS,San Diego,Critical,Month-to-month,Electronic check,Fiber optic,44,111.5,67.30948737566948,Contract upgrade + auto-pay credit
+6,3292-PBZEJ,Greenview,Critical,Month-to-month,Electronic check,Fiber optic,11,111.4,67.24912012241775,Contract upgrade + auto-pay credit
+7,6168-YBYNP,Newhall,Critical,Month-to-month,Electronic check,Fiber optic,59,111.35,67.21893649579188,Contract upgrade + auto-pay credit
+8,2067-QYTCF,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,64,111.15,67.09820198928846,Contract upgrade + auto-pay credit
+9,6030-REHUX,Fountain Valley,Critical,Month-to-month,Electronic check,Fiber optic,28,110.85,66.91710022953328,Contract upgrade + auto-pay credit
+10,1320-REHCS,Inglewood,Critical,Month-to-month,Electronic check,Fiber optic,52,110.75,66.85673297628156,Contract upgrade + auto-pay credit
+11,7576-JMYWV,San Martin,Critical,Month-to-month,Electronic check,Fiber optic,46,110.2,66.52471308339709,Contract upgrade + auto-pay credit
+12,3174-RKMOW,Glendale,Critical,Month-to-month,Electronic check,Fiber optic,35,109.95,66.3737949502678,Contract upgrade + auto-pay credit
+13,4176-FXYBO,Whittier,Critical,Month-to-month,Electronic check,Fiber optic,54,109.55,66.1323259372609,Contract upgrade + auto-pay credit
+14,9278-VZKCD,Norco,Critical,Month-to-month,Electronic check,Fiber optic,52,109.1,65.86067329762815,Contract upgrade + auto-pay credit
+15,9971-ZWPBF,Orinda,Critical,Month-to-month,Electronic check,Fiber optic,34,108.9,65.73993879112471,Contract upgrade + auto-pay credit
+16,2027-WKXMW,Montara,Critical,Month-to-month,Electronic check,Fiber optic,63,108.75,65.64938791124713,Contract upgrade + auto-pay credit
+17,2081-VEYEH,Compton,Critical,Month-to-month,Electronic check,Fiber optic,3,107.95,65.16644988523336,Contract upgrade + auto-pay credit
+18,7821-DPRQE,Stockton,Critical,Month-to-month,Electronic check,Fiber optic,68,107.7,65.01553175210405,Contract upgrade + auto-pay credit
+19,0114-PEGZZ,Round Mountain,Critical,Month-to-month,Electronic check,Fiber optic,33,107.55,64.92498087222647,Contract upgrade + auto-pay credit
+20,8800-ZKRFW,Philo,Critical,Month-to-month,Electronic check,Fiber optic,30,107.5,64.89479724560061,Contract upgrade + auto-pay credit
+21,2615-YVMYX,Chula Vista,Critical,Month-to-month,Electronic check,Fiber optic,71,107.5,64.89479724560061,Contract upgrade + auto-pay credit
+22,4716-HHKQH,Pomona,Critical,Month-to-month,Electronic check,Fiber optic,20,107.05,64.62314460596787,Contract upgrade + auto-pay credit
+23,9137-UIYPG,Butte City,Critical,Month-to-month,Electronic check,Fiber optic,35,106.9,64.53259372609028,Contract upgrade + auto-pay credit
+24,9822-WMWVG,Grand Terrace,Critical,Month-to-month,Electronic check,Fiber optic,41,106.5,64.29112471308339,Contract upgrade + auto-pay credit
+25,8535-SFUTN,Moreno Valley,Critical,Month-to-month,Electronic check,Fiber optic,61,106.45,64.26094108645754,Contract upgrade + auto-pay credit
+26,7048-GXDAY,Fresno,Critical,Month-to-month,Electronic check,Fiber optic,39,106.4,64.23075745983168,Contract upgrade + auto-pay credit
+27,4220-TINQT,Raisin City,Critical,Month-to-month,Electronic check,Fiber optic,61,106.35,64.20057383320581,Contract upgrade + auto-pay credit
+28,5630-IXDXV,Reedley,Critical,Month-to-month,Electronic check,Fiber optic,47,106.35,64.20057383320581,Contract upgrade + auto-pay credit
+29,1548-FEHVL,Weed,Critical,Month-to-month,Electronic check,Fiber optic,61,106.2,64.11002295332823,Contract upgrade + auto-pay credit
+30,6377-WHAOX,Gualala,Critical,Month-to-month,Electronic check,Fiber optic,60,106.15,64.07983932670237,Contract upgrade + auto-pay credit
+31,5804-HYIEZ,Winterhaven,Critical,Month-to-month,Electronic check,Fiber optic,70,106.05,64.01947207345064,Contract upgrade + auto-pay credit
+32,5647-FXOTP,Santa Ysabel,Critical,Month-to-month,Electronic check,Fiber optic,60,105.9,63.92892119357307,Contract upgrade + auto-pay credit
+33,1104-TNLZA,Klamath River,Critical,Month-to-month,Electronic check,Fiber optic,28,105.8,63.86855394032134,Contract upgrade + auto-pay credit
+34,5339-TJFEK,Santa Rosa,Critical,Month-to-month,Electronic check,Fiber optic,62,105.5,63.68745218056618,Contract upgrade + auto-pay credit
+35,5129-JLPIS,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,25,105.5,63.68745218056618,Contract upgrade + auto-pay credit
+36,4191-XOVOM,Oakland,Critical,Month-to-month,Electronic check,Fiber optic,63,105.4,63.62708492731446,Contract upgrade + auto-pay credit
+37,2697-NQBPF,Fulton,Critical,Month-to-month,Electronic check,Fiber optic,34,105.35,63.59690130068859,Contract upgrade + auto-pay credit
+38,6734-GMPVK,Santa Maria,Critical,Month-to-month,Electronic check,Fiber optic,5,105.3,63.56671767406274,Contract upgrade + auto-pay credit
+39,7145-FEJWU,San Francisco,Critical,Month-to-month,Electronic check,Fiber optic,12,105.3,63.56671767406274,Contract upgrade + auto-pay credit
+40,1469-LBJQJ,Victorville,Critical,Month-to-month,Electronic check,Fiber optic,66,105.2,63.50635042081102,Contract upgrade + auto-pay credit
+41,9408-HRXRK,Annapolis,Critical,Month-to-month,Electronic check,Fiber optic,45,105.15,63.47616679418516,Contract upgrade + auto-pay credit
+42,2874-YXVVA,Herlong,Critical,Month-to-month,Electronic check,Fiber optic,34,105.1,63.44598316755929,Contract upgrade + auto-pay credit
+43,5055-MGMGF,Half Moon Bay,Critical,Month-to-month,Electronic check,Fiber optic,65,105.05,63.415799540933435,Contract upgrade + auto-pay credit
+44,2786-GCDPI,Pioneertown,Critical,Month-to-month,Electronic check,Fiber optic,50,104.95,63.355432287681715,Contract upgrade + auto-pay credit
+45,4840-ORQXB,Sierra Madre,Critical,Month-to-month,Electronic check,Fiber optic,56,104.75,63.23469778117827,Contract upgrade + auto-pay credit
+46,9927-DSWDF,Palos Verdes Peninsula,Critical,Month-to-month,Electronic check,Fiber optic,22,104.6,63.14414690130069,Contract upgrade + auto-pay credit
+47,8552-OBVRU,Ivanhoe,Critical,Month-to-month,Electronic check,Fiber optic,48,104.5,63.08377964804897,Contract upgrade + auto-pay credit
+48,8818-DOPVL,El Cerrito,Critical,Month-to-month,Electronic check,Fiber optic,46,104.45,63.053596021423104,Contract upgrade + auto-pay credit
+49,5995-SNNEW,Whittier,Critical,Month-to-month,Electronic check,Fiber optic,23,104.45,63.053596021423104,Contract upgrade + auto-pay credit
+50,2080-CAZNM,Burbank,Critical,Month-to-month,Electronic check,Fiber optic,41,104.4,63.02341239479725,Contract upgrade + auto-pay credit
+51,2378-VTKDH,Woodland,Critical,Month-to-month,Electronic check,Fiber optic,65,104.35,62.99322876817138,Contract upgrade + auto-pay credit
+52,1550-EENBN,Concord,Critical,Month-to-month,Electronic check,Fiber optic,31,104.35,62.99322876817138,Contract upgrade + auto-pay credit
+53,5956-YHHRX,Pilot Hill,Critical,Month-to-month,Electronic check,Fiber optic,21,104.35,62.99322876817138,Contract upgrade + auto-pay credit
+54,2360-RDGRO,Sutter,Critical,Month-to-month,Electronic check,Fiber optic,65,104.25,62.93286151491966,Contract upgrade + auto-pay credit
+55,8313-NDOIA,Green Valley Lake,Critical,Month-to-month,Electronic check,Fiber optic,24,104.15,62.872494261667946,Contract upgrade + auto-pay credit
+56,9168-INPSZ,Port Hueneme,Critical,Month-to-month,Electronic check,Fiber optic,44,104.15,62.872494261667946,Contract upgrade + auto-pay credit
+57,2107-FBPTK,Ramona,Critical,Month-to-month,Electronic check,Fiber optic,30,104.1,62.842310635042075,Contract upgrade + auto-pay credit
+58,3384-CTMSF,Lincoln,Critical,Month-to-month,Electronic check,Fiber optic,47,104.1,62.842310635042075,Contract upgrade + auto-pay credit
+59,3001-UNBTL,Burbank,Critical,Month-to-month,Electronic check,Fiber optic,29,103.95,62.7517597551645,Contract upgrade + auto-pay credit
+60,2038-LLMLM,El Centro,Critical,Month-to-month,Electronic check,Fiber optic,48,103.85,62.69139250191277,Contract upgrade + auto-pay credit
+61,2832-KJCRD,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,38,103.65,62.570657995409334,Contract upgrade + auto-pay credit
+62,1035-IPQPU,Parker Dam,Critical,Month-to-month,Electronic check,Fiber optic,63,103.5,62.48010711553175,Contract upgrade + auto-pay credit
+63,4298-OYIFC,Loyalton,Critical,Month-to-month,Electronic check,Fiber optic,15,103.45,62.44992348890589,Contract upgrade + auto-pay credit
+64,2018-PZKMU,Santa Ana,Critical,Month-to-month,Electronic check,Fiber optic,9,103.1,62.23863810252486,Contract upgrade + auto-pay credit
+65,4062-HBMOS,Redding,Critical,Month-to-month,Electronic check,Fiber optic,52,103.05,62.208454475899,Contract upgrade + auto-pay credit
+66,4188-FRABG,Sunland,Critical,Month-to-month,Electronic check,Fiber optic,57,103.05,62.208454475899,Contract upgrade + auto-pay credit
+67,2439-LYPMQ,Milford,Critical,Month-to-month,Electronic check,Fiber optic,38,102.6,61.936801836266255,Contract upgrade + auto-pay credit
+68,0365-BZUWY,San Juan Capistrano,Critical,Month-to-month,Electronic check,Fiber optic,17,102.55,61.90661820964039,Contract upgrade + auto-pay credit
+69,7233-DRTRF,Fresno,Critical,Month-to-month,Electronic check,Fiber optic,63,102.4,61.81606732976282,Contract upgrade + auto-pay credit
+70,3629-ZNKXA,Seiad Valley,Critical,Month-to-month,Electronic check,Fiber optic,17,101.8,61.453863810252486,Contract upgrade + auto-pay credit
+71,8903-WMRNW,Durham,Critical,Month-to-month,Electronic check,Fiber optic,15,101.75,61.42368018362662,Contract upgrade + auto-pay credit
+72,1028-FFNJK,Burbank,Critical,Month-to-month,Electronic check,Fiber optic,30,101.5,61.27276205049732,Contract upgrade + auto-pay credit
+73,8118-TJAFG,Gardena,Critical,Month-to-month,Electronic check,Fiber optic,9,101.5,61.27276205049732,Contract upgrade + auto-pay credit
+74,2603-HVKCG,Meridian,Critical,Month-to-month,Electronic check,Fiber optic,31,101.4,61.2123947972456,Contract upgrade + auto-pay credit
+75,4553-DVPZG,Daly City,Critical,Month-to-month,Electronic check,Fiber optic,62,101.35,61.18221117061974,Contract upgrade + auto-pay credit
+76,2809-ZMYOQ,Camptonville,Critical,Month-to-month,Electronic check,Fiber optic,32,101.35,61.18221117061974,Contract upgrade + auto-pay credit
+77,7748-UMTRK,San Francisco,Critical,Month-to-month,Electronic check,Fiber optic,30,101.3,61.152027543993874,Contract upgrade + auto-pay credit
+78,0147-ESWWR,Atascadero,Critical,Month-to-month,Electronic check,Fiber optic,39,101.25,61.12184391736802,Contract upgrade + auto-pay credit
+79,3167-SNQPL,Pine Valley,Critical,Month-to-month,Electronic check,Fiber optic,38,101.15,61.0614766641163,Contract upgrade + auto-pay credit
+80,7901-TBKJX,Twentynine Palms,Critical,Month-to-month,Electronic check,Fiber optic,56,101.05,61.00110941086457,Contract upgrade + auto-pay credit
+81,0899-LIIBW,Forks Of Salmon,Critical,Month-to-month,Electronic check,Fiber optic,34,100.85,60.880374904361126,Contract upgrade + auto-pay credit
+82,6851-WEFYX,Descanso,Critical,Month-to-month,Electronic check,Fiber optic,35,100.8,60.85019127773527,Contract upgrade + auto-pay credit
+83,1013-QCWAM,Garden Grove,Critical,Month-to-month,Electronic check,Fiber optic,66,100.8,60.85019127773527,Contract upgrade + auto-pay credit
+84,7587-AOVVU,Arcata,Critical,Month-to-month,Electronic check,Fiber optic,27,100.75,60.82000765110941,Contract upgrade + auto-pay credit
+85,7315-WYOAW,Santa Monica,Critical,Month-to-month,Electronic check,Fiber optic,13,100.75,60.82000765110941,Contract upgrade + auto-pay credit
+86,7392-YYPYJ,Santa Ana,Critical,Month-to-month,Electronic check,Fiber optic,22,100.65,60.75964039785769,Contract upgrade + auto-pay credit
+87,8384-FZBJK,San Mateo,Critical,Month-to-month,Electronic check,Fiber optic,57,100.6,60.729456771231824,Contract upgrade + auto-pay credit
+88,0434-CSFON,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,47,100.5,60.669089517980105,Contract upgrade + auto-pay credit
+89,4998-IKFSE,Phelan,Critical,Month-to-month,Electronic check,Fiber optic,30,100.45,60.63890589135425,Contract upgrade + auto-pay credit
+90,6116-RFVHN,Roseville,Critical,Month-to-month,Electronic check,Fiber optic,34,100.45,60.63890589135425,Contract upgrade + auto-pay credit
+91,0722-SVSFK,Half Moon Bay,Critical,Month-to-month,Electronic check,Fiber optic,7,100.4,60.608722264728385,Contract upgrade + auto-pay credit
+92,1641-RQDAY,Wallace,Critical,Month-to-month,Electronic check,Fiber optic,32,100.4,60.608722264728385,Contract upgrade + auto-pay credit
+93,2800-QQUSO,Riverside,Critical,Month-to-month,Electronic check,Fiber optic,42,100.3,60.54835501147666,Contract upgrade + auto-pay credit
+94,7379-FNIUJ,Olympic Valley,Critical,Month-to-month,Electronic check,Fiber optic,2,100.2,60.48798775822494,Contract upgrade + auto-pay credit
+95,9094-AZPHK,San Bernardino,Critical,Month-to-month,Electronic check,Fiber optic,15,100.15,60.45780413159908,Contract upgrade + auto-pay credit
+96,1666-JXLKU,Shingle Springs,Critical,Month-to-month,Electronic check,Fiber optic,37,100.05,60.39743687834736,Contract upgrade + auto-pay credit
+97,8709-KRDVL,Scott Bar,Critical,Month-to-month,Electronic check,Fiber optic,33,100.0,60.3672532517215,Contract upgrade + auto-pay credit
+98,8785-CJSHH,West Sacramento,Critical,Month-to-month,Electronic check,Fiber optic,60,99.8,60.246518745218054,Contract upgrade + auto-pay credit
+99,8631-WUXGY,Magalia,Critical,Month-to-month,Electronic check,Fiber optic,46,99.8,60.246518745218054,Contract upgrade + auto-pay credit
+100,0420-HLGXF,Visalia,Critical,Month-to-month,Electronic check,Fiber optic,39,99.75,60.21633511859219,Contract upgrade + auto-pay credit
+101,4128-ETESU,Pasadena,Critical,Month-to-month,Electronic check,Fiber optic,47,99.7,60.186151491966335,Contract upgrade + auto-pay credit
+102,6215-NQCPY,Yreka,Critical,Month-to-month,Electronic check,Fiber optic,15,99.7,60.186151491966335,Contract upgrade + auto-pay credit
+103,8468-EHYJA,Palo Verde,Critical,Month-to-month,Electronic check,Fiber optic,57,99.65,60.15596786534048,Contract upgrade + auto-pay credit
+104,9732-EQMWY,Concord,Critical,Month-to-month,Electronic check,Fiber optic,49,99.4,60.00504973221117,Contract upgrade + auto-pay credit
+105,3588-WSTTJ,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,35,99.05,59.79376434583014,Contract upgrade + auto-pay credit
+106,5649-RXQTV,Alderpoint,Critical,Month-to-month,Electronic check,Fiber optic,51,99.0,59.763580719204285,Contract upgrade + auto-pay credit
+107,2277-DJJDL,La Grange,Critical,Month-to-month,Electronic check,Fiber optic,60,99.0,59.763580719204285,Contract upgrade + auto-pay credit
+108,2675-DHUTR,Big Pine,Critical,Month-to-month,Electronic check,Fiber optic,58,98.9,59.703213465952565,Contract upgrade + auto-pay credit
+109,6088-BXMRG,Cabazon,Critical,Month-to-month,Electronic check,Fiber optic,32,98.85,59.673029839326695,Contract upgrade + auto-pay credit
+110,1751-NCDLI,Castroville,Critical,Month-to-month,Electronic check,Fiber optic,46,98.85,59.673029839326695,Contract upgrade + auto-pay credit
+111,1427-VERSM,Shasta,Critical,Month-to-month,Electronic check,Fiber optic,56,98.7,59.58247895944912,Contract upgrade + auto-pay credit
+112,6988-CJEYV,Crows Landing,Critical,Month-to-month,Electronic check,Fiber optic,49,98.7,59.58247895944912,Contract upgrade + auto-pay credit
+113,6559-PDZLR,Desert Center,Critical,Month-to-month,Electronic check,Fiber optic,26,98.65,59.55229533282326,Contract upgrade + auto-pay credit
+114,2208-UGTGR,Sultana,Critical,Month-to-month,Electronic check,Fiber optic,56,98.6,59.52211170619739,Contract upgrade + auto-pay credit
+115,3545-CNWRG,Santa Monica,Critical,Month-to-month,Electronic check,Fiber optic,49,98.35,59.37119357306809,Contract upgrade + auto-pay credit
+116,6645-MXQJT,Copperopolis,Critical,Month-to-month,Electronic check,Fiber optic,2,97.1,58.61660290742157,Contract upgrade + auto-pay credit
+117,3898-GUYTS,Ravendale,Critical,Month-to-month,Electronic check,Fiber optic,45,97.05,58.58641928079571,Contract upgrade + auto-pay credit
+118,3644-QXEHN,Smartville,Critical,Month-to-month,Electronic check,Fiber optic,13,97.0,58.55623565416985,Contract upgrade + auto-pay credit
+119,4007-NHVHI,Rio Linda,Critical,Month-to-month,Electronic check,Fiber optic,56,96.85,58.465684774292264,Contract upgrade + auto-pay credit
+120,9290-SHCMB,Brownsville,Critical,Month-to-month,Electronic check,Fiber optic,13,96.85,58.465684774292264,Contract upgrade + auto-pay credit
+121,0480-BIXDE,Beale Afb,Critical,Month-to-month,Electronic check,Fiber optic,19,96.8,58.43550114766641,Contract upgrade + auto-pay credit
+122,4566-NECEV,Palos Verdes Peninsula,Critical,Month-to-month,Electronic check,Fiber optic,5,96.55,58.284583014537105,Contract upgrade + auto-pay credit
+123,2604-IJPDU,Encino,Critical,Month-to-month,Electronic check,Fiber optic,20,96.55,58.284583014537105,Contract upgrade + auto-pay credit
+124,5937-EORGB,Five Points,Critical,Month-to-month,Electronic check,Fiber optic,15,96.5,58.25439938791124,Contract upgrade + auto-pay credit
+125,9508-ILZDG,Dillon Beach,Critical,Month-to-month,Electronic check,Fiber optic,34,96.35,58.16384850803366,Contract upgrade + auto-pay credit
+126,4060-LDNLU,Diamond Bar,Critical,Month-to-month,Electronic check,Fiber optic,7,96.2,58.073297628156084,Contract upgrade + auto-pay credit
+127,4989-LIXVT,Santa Monica,Critical,Month-to-month,Electronic check,Fiber optic,68,95.9,57.89219586840092,Contract upgrade + auto-pay credit
+128,1393-IMKZG,Fullerton,Critical,Month-to-month,Electronic check,Fiber optic,1,95.85,57.862012241775055,Contract upgrade + auto-pay credit
+129,0916-QOFDP,Randsburg,Critical,Month-to-month,Electronic check,Fiber optic,14,95.8,57.83182861514919,Contract upgrade + auto-pay credit
+130,6212-ATMLK,Rancho Cucamonga,Critical,Month-to-month,Electronic check,Fiber optic,50,95.7,57.77146136189747,Contract upgrade + auto-pay credit
+131,2507-QZPQS,La Mirada,Critical,Month-to-month,Electronic check,Fiber optic,15,95.7,57.77146136189747,Contract upgrade + auto-pay credit
+132,3320-VEOYC,Beverly Hills,Critical,Month-to-month,Electronic check,Fiber optic,14,95.6,57.711094108645746,Contract upgrade + auto-pay credit
+133,4690-PKDQG,San Diego,Critical,Month-to-month,Electronic check,Fiber optic,42,95.55,57.68091048201989,Contract upgrade + auto-pay credit
+134,5302-BDJNT,Sutter Creek,Critical,Month-to-month,Electronic check,Fiber optic,35,95.5,57.65072685539403,Contract upgrade + auto-pay credit
+135,4724-WXVWF,Earp,Critical,Month-to-month,Electronic check,Fiber optic,48,95.4,57.590359602142314,Contract upgrade + auto-pay credit
+136,2984-AFWNC,Rough And Ready,Critical,Month-to-month,Electronic check,Fiber optic,3,95.4,57.590359602142314,Contract upgrade + auto-pay credit
+137,0396-YCHWO,Sacramento,Critical,Month-to-month,Electronic check,Fiber optic,36,95.4,57.590359602142314,Contract upgrade + auto-pay credit
+138,2386-OWURY,Yucaipa,Critical,Month-to-month,Electronic check,Fiber optic,58,95.3,57.52999234889059,Contract upgrade + auto-pay credit
+139,1960-UYCNN,Julian,Critical,Month-to-month,Electronic check,Fiber optic,10,95.25,57.499808722264724,Contract upgrade + auto-pay credit
+140,2824-MYYBN,Bakersfield,Critical,Month-to-month,Electronic check,Fiber optic,37,95.25,57.499808722264724,Contract upgrade + auto-pay credit
+141,3003-CMDUU,Santa Paula,Critical,Month-to-month,Electronic check,Fiber optic,25,95.15,57.43944146901301,Contract upgrade + auto-pay credit
+142,5982-FPVQN,Camarillo,Critical,Month-to-month,Electronic check,Fiber optic,37,95.15,57.43944146901301,Contract upgrade + auto-pay credit
+143,6242-MBHPK,Hathaway Pines,Critical,Month-to-month,Electronic check,Fiber optic,23,95.1,57.40925784238714,Contract upgrade + auto-pay credit
+144,5382-SOYZL,Concord,Critical,Month-to-month,Electronic check,Fiber optic,22,95.1,57.40925784238714,Contract upgrade + auto-pay credit
+145,3951-NJCVI,Cathedral City,Critical,Month-to-month,Electronic check,Fiber optic,42,95.05,57.37907421576128,Contract upgrade + auto-pay credit
+146,3452-GWUIN,Raisin City,Critical,Month-to-month,Electronic check,Fiber optic,19,94.95,57.318706962509566,Contract upgrade + auto-pay credit
+147,7398-SKNQZ,Downey,Critical,Month-to-month,Electronic check,Fiber optic,3,94.9,57.2885233358837,Contract upgrade + auto-pay credit
+148,5150-ITWWB,Hamilton City,Critical,Month-to-month,Electronic check,Fiber optic,3,94.85,57.25833970925784,Contract upgrade + auto-pay credit
+149,7225-CBZPL,Earlimart,Critical,Month-to-month,Electronic check,Fiber optic,17,94.8,57.228156082631976,Contract upgrade + auto-pay credit
+150,6350-XFYGW,Ferndale,Critical,Month-to-month,Electronic check,Fiber optic,4,94.75,57.19797245600612,Contract upgrade + auto-pay credit
+151,5168-MSWXT,Essex,Critical,Month-to-month,Electronic check,Fiber optic,8,94.75,57.19797245600612,Contract upgrade + auto-pay credit
+152,3096-GKWEB,Bakersfield,Critical,Month-to-month,Electronic check,Fiber optic,18,94.75,57.19797245600612,Contract upgrade + auto-pay credit
+153,5144-TVGLP,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,38,94.75,57.19797245600612,Contract upgrade + auto-pay credit
+154,0060-FUALY,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,59,94.75,57.19797245600612,Contract upgrade + auto-pay credit
+155,1472-TNCWL,El Sobrante,Critical,Month-to-month,Electronic check,Fiber optic,36,94.7,57.16778882938026,Contract upgrade + auto-pay credit
+156,6583-KQJLK,Twin Bridges,Critical,Month-to-month,Electronic check,Fiber optic,15,94.65,57.1376052027544,Contract upgrade + auto-pay credit
+157,0129-KPTWJ,North Highlands,Critical,Month-to-month,Electronic check,Fiber optic,72,94.65,57.1376052027544,Contract upgrade + auto-pay credit
+158,9058-MJLZC,Yuba City,Critical,Month-to-month,Electronic check,Fiber optic,24,94.6,57.10742157612853,Contract upgrade + auto-pay credit
+159,5439-WIKXB,Newhall,Critical,Month-to-month,Electronic check,Fiber optic,41,94.55,57.077237949502674,Contract upgrade + auto-pay credit
+160,6522-YRBXD,Anaheim,Critical,Month-to-month,Electronic check,Fiber optic,35,94.55,57.077237949502674,Contract upgrade + auto-pay credit
+161,3338-CVVEH,Chula Vista,Critical,Month-to-month,Electronic check,Fiber optic,12,94.55,57.077237949502674,Contract upgrade + auto-pay credit
+162,5899-OUVKV,Sacramento,Critical,Month-to-month,Electronic check,Fiber optic,31,94.5,57.04705432287682,Contract upgrade + auto-pay credit
+163,9699-UBQFS,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,43,94.5,57.04705432287682,Contract upgrade + auto-pay credit
+164,2347-WKKAE,Penryn,Critical,Month-to-month,Electronic check,Fiber optic,42,94.4,56.9866870696251,Contract upgrade + auto-pay credit
+165,9058-HRZSV,Baldwin Park,Critical,Month-to-month,Electronic check,Fiber optic,65,94.4,56.9866870696251,Contract upgrade + auto-pay credit
+166,9919-KNPOO,La Mirada,Critical,Month-to-month,Electronic check,Fiber optic,21,94.3,56.92631981637337,Contract upgrade + auto-pay credit
+167,5461-QKNTN,Catheys Valley,Critical,Month-to-month,Electronic check,Fiber optic,43,94.3,56.92631981637337,Contract upgrade + auto-pay credit
+168,1728-CXQBE,Glenn,Critical,Month-to-month,Electronic check,Fiber optic,64,94.25,56.89613618974751,Contract upgrade + auto-pay credit
+169,0082-OQIQY,Farmington,Critical,Month-to-month,Electronic check,Fiber optic,29,94.2,56.86595256312165,Contract upgrade + auto-pay credit
+170,5935-FCCNB,Downey,Critical,Month-to-month,Electronic check,Fiber optic,17,94.2,56.86595256312165,Contract upgrade + auto-pay credit
+171,9093-FPDLG,Hilmar,Critical,Month-to-month,Electronic check,Fiber optic,11,94.2,56.86595256312165,Contract upgrade + auto-pay credit
+172,4760-THGOT,San Jose,Critical,Month-to-month,Electronic check,Fiber optic,43,94.1,56.805585309869926,Contract upgrade + auto-pay credit
+173,9360-OMDZZ,Herald,Critical,Month-to-month,Electronic check,Fiber optic,24,94.1,56.805585309869926,Contract upgrade + auto-pay credit
+174,8161-QYMTT,Santa Maria,Critical,Month-to-month,Electronic check,Fiber optic,7,94.1,56.805585309869926,Contract upgrade + auto-pay credit
+175,8087-LGYHQ,Crestline,Critical,Month-to-month,Electronic check,Fiber optic,9,94.05,56.77540168324407,Contract upgrade + auto-pay credit
+176,3062-ICYZQ,Oak Park,Critical,Month-to-month,Electronic check,Fiber optic,51,93.8,56.62448355011476,Contract upgrade + auto-pay credit
+177,7402-EYFXX,Salyer,Critical,Month-to-month,Electronic check,Fiber optic,26,93.6,56.50374904361132,Contract upgrade + auto-pay credit
+178,0376-OIWME,San Ysidro,Critical,Month-to-month,Electronic check,Fiber optic,36,93.6,56.50374904361132,Contract upgrade + auto-pay credit
+179,0674-DGMAQ,Elk,Critical,Month-to-month,Electronic check,Fiber optic,32,93.5,56.4433817903596,Contract upgrade + auto-pay credit
+180,2985-FMWYF,Myers Flat,Critical,Month-to-month,Electronic check,Fiber optic,23,93.5,56.4433817903596,Contract upgrade + auto-pay credit
+181,7422-WNBTY,Green Valley Lake,Critical,Month-to-month,Electronic check,Fiber optic,33,93.35,56.35283091048201,Contract upgrade + auto-pay credit
+182,6300-BWMJX,Valencia,Critical,Month-to-month,Electronic check,Fiber optic,59,93.35,56.35283091048201,Contract upgrade + auto-pay credit
+183,4250-WAROZ,Fresno,Critical,Month-to-month,Electronic check,Fiber optic,60,93.25,56.2924636572303,Contract upgrade + auto-pay credit
+184,2371-JQHZZ,Bakersfield,Critical,Month-to-month,Electronic check,Fiber optic,24,93.0,56.14154552410099,Contract upgrade + auto-pay credit
+185,7483-IQWIB,Morongo Valley,Critical,Month-to-month,Electronic check,Fiber optic,37,92.95,56.111361897475135,Contract upgrade + auto-pay credit
+186,6986-IXNDM,Three Rivers,Critical,Month-to-month,Electronic check,Fiber optic,14,92.9,56.08117827084927,Contract upgrade + auto-pay credit
+187,1930-WNXSB,Covina,Critical,Month-to-month,Electronic check,Fiber optic,58,92.85,56.05099464422341,Contract upgrade + auto-pay credit
+188,6198-RTPMF,Oregon House,Critical,Month-to-month,Electronic check,Fiber optic,17,92.6,55.900076511094106,Contract upgrade + auto-pay credit
+189,7668-XCFYV,Glendora,Critical,Month-to-month,Electronic check,Fiber optic,17,92.55,55.86989288446824,Contract upgrade + auto-pay credit
+190,3162-ZJZFU,Mill Creek,Critical,Month-to-month,Electronic check,Fiber optic,53,92.55,55.86989288446824,Contract upgrade + auto-pay credit
+191,4879-GZLFH,Buena Park,Critical,Month-to-month,Electronic check,Fiber optic,42,92.15,55.628423871461365,Contract upgrade + auto-pay credit
+192,3318-NMQXL,El Monte,Critical,Month-to-month,Electronic check,Fiber optic,3,92.0,55.537872991583775,Contract upgrade + auto-pay credit
+193,0595-ITUDF,Fairfax,Critical,Month-to-month,Electronic check,Fiber optic,64,91.8,55.417138485080336,Contract upgrade + auto-pay credit
+194,5712-AHQNN,Whittier,Critical,Month-to-month,Electronic check,Fiber optic,43,91.65,55.326587605202754,Contract upgrade + auto-pay credit
+195,0093-EXYQL,Ojai,Critical,Month-to-month,Electronic check,Fiber optic,40,91.55,55.26622035195103,Contract upgrade + auto-pay credit
+196,4583-PARNH,Kerman,Critical,Month-to-month,Electronic check,Fiber optic,16,91.55,55.26622035195103,Contract upgrade + auto-pay credit
+197,4001-TSBTV,Sacramento,Critical,Month-to-month,Electronic check,Fiber optic,58,91.55,55.26622035195103,Contract upgrade + auto-pay credit
+198,9402-ORRAH,La Canada Flintridge,Critical,Month-to-month,Electronic check,Fiber optic,15,91.5,55.23603672532517,Contract upgrade + auto-pay credit
+199,4927-WWOOZ,Pacific Grove,Critical,Month-to-month,Electronic check,Fiber optic,2,91.45,55.205853098699315,Contract upgrade + auto-pay credit
+200,8849-AYPTR,Sacramento,Critical,Month-to-month,Electronic check,Fiber optic,33,91.25,55.08511859219587,Contract upgrade + auto-pay credit
+201,9576-SYUHJ,Long Beach,Critical,Month-to-month,Electronic check,Fiber optic,37,91.15,55.02475133894415,Contract upgrade + auto-pay credit
+202,5091-HFAZW,Santa Fe Springs,Critical,Month-to-month,Electronic check,Fiber optic,2,91.15,55.02475133894415,Contract upgrade + auto-pay credit
+203,6818-DJXAA,Alturas,Critical,Month-to-month,Electronic check,Fiber optic,10,91.1,54.99456771231828,Contract upgrade + auto-pay credit
+204,5222-IMUKT,Hornitos,Critical,Month-to-month,Electronic check,Fiber optic,32,91.05,54.96438408569242,Contract upgrade + auto-pay credit
+205,1379-FRVEB,San Bernardino,Critical,Month-to-month,Electronic check,Fiber optic,15,91.0,54.93420045906656,Contract upgrade + auto-pay credit
+206,5213-TWWJU,Richmond,Critical,Month-to-month,Electronic check,Fiber optic,28,91.0,54.93420045906656,Contract upgrade + auto-pay credit
+207,8189-XRIKE,Newark,Critical,Month-to-month,Electronic check,Fiber optic,32,90.95,54.9040168324407,Contract upgrade + auto-pay credit
+208,2988-GBIVW,Knights Landing,Critical,Month-to-month,Electronic check,Fiber optic,70,90.85,54.84364957918898,Contract upgrade + auto-pay credit
+209,8189-HBVRW,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,53,90.8,54.81346595256312,Contract upgrade + auto-pay credit
+210,8622-ZLFKO,Fresno,Critical,Month-to-month,Electronic check,Fiber optic,6,90.75,54.78328232593726,Contract upgrade + auto-pay credit
+211,0577-WHMEV,San Jose,Critical,Month-to-month,Electronic check,Fiber optic,16,90.7,54.7530986993114,Contract upgrade + auto-pay credit
+212,5692-ICXLW,Escondido,Critical,Month-to-month,Electronic check,Fiber optic,31,90.7,54.7530986993114,Contract upgrade + auto-pay credit
+213,9281-OFDMF,Meadow Valley,Critical,Month-to-month,Electronic check,Fiber optic,39,90.7,54.7530986993114,Contract upgrade + auto-pay credit
+214,6908-VVYHM,Pasadena,Critical,Month-to-month,Electronic check,Fiber optic,65,90.65,54.72291507268554,Contract upgrade + auto-pay credit
+215,5339-PXDVH,Clipper Mills,Critical,Month-to-month,Electronic check,Fiber optic,4,90.65,54.72291507268554,Contract upgrade + auto-pay credit
+216,2495-KZNFB,La Mesa,Critical,Month-to-month,Electronic check,Fiber optic,33,90.65,54.72291507268554,Contract upgrade + auto-pay credit
+217,7928-VJYAB,Lemoore,Critical,Month-to-month,Electronic check,Fiber optic,11,90.6,54.692731446059675,Contract upgrade + auto-pay credit
+218,1020-JPQOW,Angwin,Critical,Month-to-month,Electronic check,Fiber optic,56,90.55,54.66254781943381,Contract upgrade + auto-pay credit
+219,4918-FYJNT,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,55,90.45,54.6021805661821,Contract upgrade + auto-pay credit
+220,6507-ZJSUR,Albion,Critical,Month-to-month,Electronic check,Fiber optic,23,90.45,54.6021805661821,Contract upgrade + auto-pay credit
+221,0258-NOKBL,Fortuna,Critical,Month-to-month,Electronic check,Fiber optic,3,90.4,54.571996939556236,Contract upgrade + auto-pay credit
+222,8266-VBFQL,Jamul,Critical,Month-to-month,Electronic check,Fiber optic,4,90.4,54.571996939556236,Contract upgrade + auto-pay credit
+223,0139-IVFJG,Inyokern,Critical,Month-to-month,Electronic check,Fiber optic,2,90.35,54.54181331293037,Contract upgrade + auto-pay credit
+224,9469-WEJBT,Carnelian Bay,Critical,Month-to-month,Electronic check,Fiber optic,37,90.35,54.54181331293037,Contract upgrade + auto-pay credit
+225,4813-HQMGZ,Ducor,Critical,Month-to-month,Electronic check,Fiber optic,8,90.25,54.48144605967865,Contract upgrade + auto-pay credit
+226,8012-SOUDQ,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,43,90.25,54.48144605967865,Contract upgrade + auto-pay credit
+227,1941-HOSAM,San Diego,Critical,Month-to-month,Electronic check,Fiber optic,1,90.1,54.39089517980106,Contract upgrade + auto-pay credit
+228,6969-MVBAI,Davis Creek,Critical,Month-to-month,Electronic check,Fiber optic,9,90.1,54.39089517980106,Contract upgrade + auto-pay credit
+229,6267-DCFFZ,Madeline,Critical,Month-to-month,Electronic check,Fiber optic,30,90.05,54.36071155317521,Contract upgrade + auto-pay credit
+230,4183-MYFRB,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,21,90.05,54.36071155317521,Contract upgrade + auto-pay credit
+231,8058-DMYRU,Glendale,Critical,Month-to-month,Electronic check,Fiber optic,54,90.05,54.36071155317521,Contract upgrade + auto-pay credit
+232,3154-CFSZG,Modesto,Critical,Month-to-month,Electronic check,Fiber optic,47,90.05,54.36071155317521,Contract upgrade + auto-pay credit
+233,2207-QPJED,Somes Bar,Critical,Month-to-month,Electronic check,Fiber optic,37,90.0,54.33052792654935,Contract upgrade + auto-pay credit
+234,2322-VCZHZ,El Portal,Critical,Month-to-month,Electronic check,Fiber optic,23,90.0,54.33052792654935,Contract upgrade + auto-pay credit
+235,1302-UHBDD,Ladera Ranch,Critical,Month-to-month,Electronic check,Fiber optic,20,89.95,54.30034429992349,Contract upgrade + auto-pay credit
+236,7529-ZDFXI,La Verne,Critical,Month-to-month,Electronic check,Fiber optic,57,89.85,54.23997704667176,Contract upgrade + auto-pay credit
+237,7682-AZNDK,Williams,Critical,Month-to-month,Electronic check,Fiber optic,34,89.85,54.23997704667176,Contract upgrade + auto-pay credit
+238,3071-VBYPO,Whittier,Critical,Month-to-month,Electronic check,Fiber optic,3,89.85,54.23997704667176,Contract upgrade + auto-pay credit
+239,3462-BJQQA,Belvedere Tiburon,Critical,Month-to-month,Electronic check,Fiber optic,6,89.75,54.17960979342004,Contract upgrade + auto-pay credit
+240,6917-YACBP,Big Sur,Critical,Month-to-month,Electronic check,Fiber optic,59,89.75,54.17960979342004,Contract upgrade + auto-pay credit
+241,4821-SJHJV,Calipatria,Critical,Month-to-month,Electronic check,Fiber optic,32,89.6,54.08905891354246,Contract upgrade + auto-pay credit
+242,5666-CYCYZ,Montebello,Critical,Month-to-month,Electronic check,Fiber optic,24,89.55,54.0588752869166,Contract upgrade + auto-pay credit
+243,5348-CAGXB,Irvine,Critical,Month-to-month,Electronic check,Fiber optic,12,89.55,54.0588752869166,Contract upgrade + auto-pay credit
+244,1307-ATKGB,Santa Clara,Critical,Month-to-month,Electronic check,Fiber optic,24,89.55,54.0588752869166,Contract upgrade + auto-pay credit
+245,2675-OTVVJ,Novato,Critical,Month-to-month,Electronic check,Fiber optic,31,89.45,53.99850803366488,Contract upgrade + auto-pay credit
+246,0924-BJCRC,Felton,Critical,Month-to-month,Electronic check,Fiber optic,60,89.45,53.99850803366488,Contract upgrade + auto-pay credit
+247,4273-MBHYA,Desert Hot Springs,Critical,Month-to-month,Electronic check,Fiber optic,1,89.35,53.93814078041316,Contract upgrade + auto-pay credit
+248,4847-TAJYI,Chula Vista,Critical,Month-to-month,Electronic check,Fiber optic,6,89.35,53.93814078041316,Contract upgrade + auto-pay credit
+249,5898-IGSLP,Mountain View,Critical,Month-to-month,Electronic check,Fiber optic,31,89.3,53.907957153787294,Contract upgrade + auto-pay credit
+250,8035-PWSEV,Hayward,Critical,Month-to-month,Electronic check,Fiber optic,6,89.25,53.87777352716144,Contract upgrade + auto-pay credit
+251,7030-NJVDP,San Quentin,Critical,Month-to-month,Electronic check,Fiber optic,24,89.25,53.87777352716144,Contract upgrade + auto-pay credit
+252,7577-SWIFR,Glendale,Critical,Month-to-month,Electronic check,Fiber optic,1,89.25,53.87777352716144,Contract upgrade + auto-pay credit
+253,5857-TYBCJ,Dixon,Critical,Month-to-month,Electronic check,Fiber optic,44,89.2,53.847589900535574,Contract upgrade + auto-pay credit
+254,1173-XZPYF,Torrance,Critical,Month-to-month,Electronic check,Fiber optic,11,89.2,53.847589900535574,Contract upgrade + auto-pay credit
+255,1818-ESQMW,San Joaquin,Critical,Month-to-month,Electronic check,Fiber optic,27,89.2,53.847589900535574,Contract upgrade + auto-pay credit
+256,9053-EJUNL,Mecca,Critical,Month-to-month,Electronic check,Fiber optic,41,89.2,53.847589900535574,Contract upgrade + auto-pay credit
+257,4115-NZRKS,San Diego,Critical,Month-to-month,Electronic check,Fiber optic,7,89.15,53.81740627390972,Contract upgrade + auto-pay credit
+258,4853-OITSN,Oakland,Critical,Month-to-month,Electronic check,Fiber optic,5,89.15,53.81740627390972,Contract upgrade + auto-pay credit
+259,5429-LWCMV,Gardena,Critical,Month-to-month,Electronic check,Fiber optic,12,89.15,53.81740627390972,Contract upgrade + auto-pay credit
+260,3427-GGZZI,Midpines,Critical,Month-to-month,Electronic check,Fiber optic,19,89.1,53.78722264728385,Contract upgrade + auto-pay credit
+261,5828-DWPIL,Livermore,Critical,Month-to-month,Electronic check,Fiber optic,62,89.1,53.78722264728385,Contract upgrade + auto-pay credit
+262,7277-OZCGZ,Spring Valley,Critical,Month-to-month,Electronic check,Fiber optic,22,89.05,53.75703902065799,Contract upgrade + auto-pay credit
+263,0187-QSXOE,Fresno,Critical,Month-to-month,Electronic check,Fiber optic,7,89.0,53.726855394032135,Contract upgrade + auto-pay credit
+264,2657-VPXTA,Anza,Critical,Month-to-month,Electronic check,Fiber optic,10,88.85,53.636304514154546,Contract upgrade + auto-pay credit
+265,4521-YEEHE,Anaheim,Critical,Month-to-month,Electronic check,Fiber optic,18,88.85,53.636304514154546,Contract upgrade + auto-pay credit
+266,2672-TGEFF,Traver,Critical,Month-to-month,Electronic check,Fiber optic,37,88.8,53.60612088752869,Contract upgrade + auto-pay credit
+267,9054-FOWNV,Brentwood,Critical,Month-to-month,Electronic check,Fiber optic,22,88.75,53.575937260902826,Contract upgrade + auto-pay credit
+268,9681-KYGYB,Kelseyville,Critical,Month-to-month,Electronic check,Fiber optic,49,88.2,53.243917368018366,Contract upgrade + auto-pay credit
+269,4123-DVHPH,Orinda,Critical,Month-to-month,Electronic check,Fiber optic,9,88.05,53.153366488140776,Contract upgrade + auto-pay credit
+270,4673-KKSLS,Oakland,Critical,Month-to-month,Electronic check,Fiber optic,31,87.6,52.88171384850803,Contract upgrade + auto-pay credit
+271,5973-EJGDP,Palm Springs,Critical,Month-to-month,Electronic check,Fiber optic,51,87.35,52.730795715378726,Contract upgrade + auto-pay credit
+272,1580-BMCMR,Tehachapi,Critical,Month-to-month,Electronic check,Fiber optic,19,87.3,52.70061208875286,Contract upgrade + auto-pay credit
+273,0178-SZBHO,Tuolumne,Critical,Month-to-month,Electronic check,Fiber optic,47,87.2,52.64024483550115,Contract upgrade + auto-pay credit
+274,4884-ZTHVF,Santa Cruz,Critical,Month-to-month,Electronic check,Fiber optic,8,87.1,52.57987758224942,Contract upgrade + auto-pay credit
+275,0168-XZKBB,Boron,Critical,Month-to-month,Electronic check,Fiber optic,19,86.85,52.428959449120114,Contract upgrade + auto-pay credit
+276,2504-DSHIH,Thousand Oaks,Critical,Month-to-month,Electronic check,Fiber optic,23,86.8,52.39877582249426,Contract upgrade + auto-pay credit
+277,7858-GTZSP,San Lucas,Critical,Month-to-month,Electronic check,Fiber optic,12,86.55,52.247857689364956,Contract upgrade + auto-pay credit
+278,0880-FVFWF,Livermore,Critical,Month-to-month,Electronic check,Fiber optic,56,86.4,52.15730680948738,Contract upgrade + auto-pay credit
+279,5989-PGKJB,San Diego,Critical,Month-to-month,Electronic check,Fiber optic,16,86.25,52.06675592960979,Contract upgrade + auto-pay credit
+280,3914-FDRHP,Warner Springs,Critical,Month-to-month,Electronic check,Fiber optic,9,86.25,52.06675592960979,Contract upgrade + auto-pay credit
+281,3797-FKOGQ,Canoga Park,Critical,Month-to-month,Electronic check,Fiber optic,11,86.2,52.036572302983934,Contract upgrade + auto-pay credit
+282,7460-ITWWP,Oakland,Critical,Month-to-month,Electronic check,Fiber optic,45,86.1,51.97620504973221,Contract upgrade + auto-pay credit
+283,5651-YLPRD,Danville,Critical,Month-to-month,Electronic check,Fiber optic,32,86.1,51.97620504973221,Contract upgrade + auto-pay credit
+284,2038-OEQZH,Menifee,Critical,Month-to-month,Electronic check,Fiber optic,4,86.05,51.946021423106345,Contract upgrade + auto-pay credit
+285,0682-USIXD,Diamond Bar,Critical,Month-to-month,Electronic check,Fiber optic,21,86.05,51.946021423106345,Contract upgrade + auto-pay credit
+286,2876-GZYZC,Cerritos,Critical,Month-to-month,Electronic check,Fiber optic,13,85.95,51.88565416985463,Contract upgrade + auto-pay credit
+287,8734-DKSTZ,Winterhaven,Critical,Month-to-month,Electronic check,Fiber optic,10,85.95,51.88565416985463,Contract upgrade + auto-pay credit
+288,2960-NKRSO,Mad River,Critical,Month-to-month,Electronic check,Fiber optic,24,85.95,51.88565416985463,Contract upgrade + auto-pay credit
+289,5522-NYKPB,Burney,Critical,Month-to-month,Electronic check,Fiber optic,25,85.9,51.85547054322877,Contract upgrade + auto-pay credit
+290,9885-AIBVB,Newcastle,Critical,Month-to-month,Electronic check,Fiber optic,29,85.8,51.79510328997704,Contract upgrade + auto-pay credit
+291,3982-DQLUS,Sunland,Critical,Month-to-month,Electronic check,Fiber optic,65,85.75,51.764919663351186,Contract upgrade + auto-pay credit
+292,5226-NOZFC,Modesto,Critical,Month-to-month,Electronic check,Fiber optic,26,85.75,51.764919663351186,Contract upgrade + auto-pay credit
+293,7892-QVYKW,El Cajon,Critical,Month-to-month,Electronic check,Fiber optic,23,85.6,51.6743687834736,Contract upgrade + auto-pay credit
+294,2027-CWDNU,Venice,Critical,Month-to-month,Electronic check,Fiber optic,18,85.6,51.6743687834736,Contract upgrade + auto-pay credit
+295,4395-PZMSN,San Gregorio,Critical,Month-to-month,Electronic check,Fiber optic,5,85.55,51.64418515684774,Contract upgrade + auto-pay credit
+296,2215-ZAFGX,La Mesa,Critical,Month-to-month,Electronic check,Fiber optic,9,85.5,51.61400153022188,Contract upgrade + auto-pay credit
+297,3370-GQEAL,Indio,Critical,Month-to-month,Electronic check,Fiber optic,30,85.45,51.58381790359602,Contract upgrade + auto-pay credit
+298,1785-BPHTP,Santa Monica,Critical,Month-to-month,Electronic check,Fiber optic,28,85.45,51.58381790359602,Contract upgrade + auto-pay credit
+299,5153-RTHKF,Palm Springs,Critical,Month-to-month,Electronic check,Fiber optic,34,85.35,51.523450650344294,Contract upgrade + auto-pay credit
+300,6719-OXYBR,California City,Critical,Month-to-month,Electronic check,Fiber optic,15,85.3,51.49326702371844,Contract upgrade + auto-pay credit
+301,1200-TUZHR,Posey,Critical,Month-to-month,Electronic check,Fiber optic,8,85.2,51.43289977046672,Contract upgrade + auto-pay credit
+302,1394-SUIUH,Mount Shasta,Critical,Month-to-month,Electronic check,Fiber optic,44,85.15,51.402716143840856,Contract upgrade + auto-pay credit
+303,3541-ZNUHK,La Crescenta,Critical,Month-to-month,Electronic check,Fiber optic,55,85.1,51.37253251721499,Contract upgrade + auto-pay credit
+304,1628-BIZYP,Brentwood,Critical,Month-to-month,Electronic check,Fiber optic,1,85.0,51.31216526396327,Contract upgrade + auto-pay credit
+305,9208-OLGAQ,Berkeley,Critical,Month-to-month,Electronic check,Fiber optic,18,84.95,51.28198163733742,Contract upgrade + auto-pay credit
+306,1766-GKNMI,Bakersfield,Critical,Month-to-month,Electronic check,Fiber optic,29,84.9,51.25179801071155,Contract upgrade + auto-pay credit
+307,7586-ZATGZ,Ravendale,Critical,Month-to-month,Electronic check,Fiber optic,40,84.9,51.25179801071155,Contract upgrade + auto-pay credit
+308,5019-GQVCR,Westlake Village,Critical,Month-to-month,Electronic check,Fiber optic,43,84.85,51.22161438408569,Contract upgrade + auto-pay credit
+309,5216-WASFJ,Challenge,Critical,Month-to-month,Electronic check,Fiber optic,31,84.85,51.22161438408569,Contract upgrade + auto-pay credit
+310,0315-LVCRK,El Dorado Hills,Critical,Month-to-month,Electronic check,Fiber optic,11,84.8,51.19143075745983,Contract upgrade + auto-pay credit
+311,9314-IJWSQ,Meridian,Critical,Month-to-month,Electronic check,Fiber optic,14,84.8,51.19143075745983,Contract upgrade + auto-pay credit
+312,5934-RMPOV,Pescadero,Critical,Month-to-month,Electronic check,Fiber optic,22,84.75,51.16124713083397,Contract upgrade + auto-pay credit
+313,2916-BQZLN,Reseda,Critical,Month-to-month,Electronic check,Fiber optic,19,84.75,51.16124713083397,Contract upgrade + auto-pay credit
+314,8242-SOQUO,Oakland,Critical,Month-to-month,Electronic check,Fiber optic,5,84.7,51.13106350420811,Contract upgrade + auto-pay credit
+315,4098-NAUKP,Oceano,Critical,Month-to-month,Electronic check,Fiber optic,68,84.65,51.10087987758225,Contract upgrade + auto-pay credit
+316,1319-YLZJG,Dutch Flat,Critical,Month-to-month,Electronic check,Fiber optic,12,84.6,51.07069625095638,Contract upgrade + auto-pay credit
+317,4912-PIGUY,Perris,Critical,Month-to-month,Electronic check,Fiber optic,1,84.6,51.07069625095638,Contract upgrade + auto-pay credit
+318,7517-LDMPS,Modesto,Critical,Month-to-month,Electronic check,Fiber optic,12,84.6,51.07069625095638,Contract upgrade + auto-pay credit
+319,3714-NTNFO,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,49,84.5,51.01032899770467,Contract upgrade + auto-pay credit
+320,3569-EDBPQ,Pine Grove,Critical,Month-to-month,Electronic check,Fiber optic,24,84.35,50.91977811782708,Contract upgrade + auto-pay credit
+321,2123-AGEEN,Millbrae,Critical,Month-to-month,Electronic check,Fiber optic,7,84.35,50.91977811782708,Contract upgrade + auto-pay credit
+322,8875-AKBYH,Mineral,Critical,Month-to-month,Electronic check,Fiber optic,20,84.35,50.91977811782708,Contract upgrade + auto-pay credit
+323,0225-ZORZP,Groveland,Critical,Month-to-month,Electronic check,Fiber optic,3,84.3,50.88959449120122,Contract upgrade + auto-pay credit
+324,5117-IFGPS,Tahoe City,Critical,Month-to-month,Electronic check,Fiber optic,29,84.3,50.88959449120122,Contract upgrade + auto-pay credit
+325,5016-IBERQ,Simi Valley,Critical,Month-to-month,Electronic check,Fiber optic,23,84.25,50.85941086457536,Contract upgrade + auto-pay credit
+326,5628-FCGYG,Riverside,Critical,Month-to-month,Electronic check,Fiber optic,21,84.1,50.76885998469778,Contract upgrade + auto-pay credit
+327,8800-JOOCF,Tecopa,Critical,Month-to-month,Electronic check,Fiber optic,12,84.05,50.73867635807192,Contract upgrade + auto-pay credit
+328,2545-EBUPK,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,2,84.05,50.73867635807192,Contract upgrade + auto-pay credit
+329,3489-HHPFY,Amboy,Critical,Month-to-month,Electronic check,Fiber optic,2,84.05,50.73867635807192,Contract upgrade + auto-pay credit
+330,8739-XNIKG,Bakersfield,Critical,Month-to-month,Electronic check,Fiber optic,5,84.0,50.70849273144606,Contract upgrade + auto-pay credit
+331,0027-KWYKW,Alpaugh,Critical,Month-to-month,Electronic check,Fiber optic,23,83.75,50.557574598316755,Contract upgrade + auto-pay credit
+332,3365-SAIGS,Rancho Santa Fe,Critical,Month-to-month,Electronic check,Fiber optic,17,83.55,50.43684009181331,Contract upgrade + auto-pay credit
+333,2921-XWDJH,Glendale,Critical,Month-to-month,Electronic check,Fiber optic,38,83.45,50.37647283856159,Contract upgrade + auto-pay credit
+334,5371-VYLSX,Long Beach,Critical,Month-to-month,Electronic check,Fiber optic,50,83.4,50.34628921193573,Contract upgrade + auto-pay credit
+335,7346-MEDWM,Cathedral City,Critical,Month-to-month,Electronic check,Fiber optic,59,83.25,50.255738332058144,Contract upgrade + auto-pay credit
+336,6630-UJZMY,Palo Alto,Critical,Month-to-month,Electronic check,Fiber optic,4,83.25,50.255738332058144,Contract upgrade + auto-pay credit
+337,9450-TRJUU,Bakersfield,Critical,Month-to-month,Electronic check,Fiber optic,35,83.15,50.19537107880643,Contract upgrade + auto-pay credit
+338,0921-OHLVP,Paradise,Critical,Month-to-month,Electronic check,Fiber optic,22,83.05,50.135003825554705,Contract upgrade + auto-pay credit
+339,5701-YVSVF,Fallbrook,Critical,Month-to-month,Electronic check,Fiber optic,11,82.9,50.04445294567712,Contract upgrade + auto-pay credit
+340,6435-SRWBJ,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,5,82.75,49.95390206579954,Contract upgrade + auto-pay credit
+341,4559-UWIHT,Atascadero,Critical,Month-to-month,Electronic check,Fiber optic,14,82.65,49.89353481254782,Contract upgrade + auto-pay credit
+342,4238-HFHSN,Elverta,Critical,Month-to-month,Electronic check,Fiber optic,61,82.15,49.591698546289216,Contract upgrade + auto-pay credit
+343,2208-NQBCT,San Jose,Critical,Month-to-month,Electronic check,Fiber optic,26,81.95,49.47096403978577,Contract upgrade + auto-pay credit
+344,4824-GUCBY,San Francisco,Critical,Month-to-month,Electronic check,Fiber optic,22,81.7,49.32004590665647,Contract upgrade + auto-pay credit
+345,6968-GMKPR,French Gulch,Critical,Month-to-month,Electronic check,Fiber optic,55,81.55,49.22949502677888,Contract upgrade + auto-pay credit
+346,1508-DFXCU,Riverside,Critical,Month-to-month,Electronic check,Fiber optic,12,81.45,49.16912777352716,Contract upgrade + auto-pay credit
+347,4612-SSVHJ,Yermo,Critical,Month-to-month,Electronic check,Fiber optic,20,81.45,49.16912777352716,Contract upgrade + auto-pay credit
+348,5022-KVDQT,Woodland Hills,Critical,Month-to-month,Electronic check,Fiber optic,27,81.3,49.078576893649576,Contract upgrade + auto-pay credit
+349,6080-TCMYC,Rosemead,Critical,Month-to-month,Electronic check,Fiber optic,40,81.2,49.018209640397856,Contract upgrade + auto-pay credit
+350,4299-SIMNS,Temple City,Critical,Month-to-month,Electronic check,Fiber optic,9,81.15,48.988026013772,Contract upgrade + auto-pay credit
+351,5650-YLIBA,Lakeport,Critical,Month-to-month,Electronic check,Fiber optic,31,81.15,48.988026013772,Contract upgrade + auto-pay credit
+352,2250-IVBWA,San Jose,Critical,Month-to-month,Electronic check,Fiber optic,64,81.05,48.92765876052027,Contract upgrade + auto-pay credit
+353,2018-QKYGT,San Gabriel,Critical,Month-to-month,Electronic check,Fiber optic,1,81.05,48.92765876052027,Contract upgrade + auto-pay credit
+354,7426-WEIJX,Olympic Valley,Critical,Month-to-month,Electronic check,Fiber optic,60,80.95,48.867291507268554,Contract upgrade + auto-pay credit
+355,6786-OBWQR,Nipomo,Critical,Month-to-month,Electronic check,Fiber optic,5,80.85,48.80692425401683,Contract upgrade + auto-pay credit
+356,9957-YODKZ,Canby,Critical,Month-to-month,Electronic check,Fiber optic,6,80.8,48.77674062739097,Contract upgrade + auto-pay credit
+357,3404-JNXAX,Ukiah,Critical,Month-to-month,Electronic check,Fiber optic,51,80.75,48.74655700076511,Contract upgrade + auto-pay credit
+358,6458-CYIDZ,Albion,Critical,Month-to-month,Electronic check,Fiber optic,5,80.7,48.71637337413925,Contract upgrade + auto-pay credit
+359,3191-CSNMG,Upland,Critical,Month-to-month,Electronic check,Fiber optic,3,80.7,48.71637337413925,Contract upgrade + auto-pay credit
+360,6103-BOCOU,San Francisco,Critical,Month-to-month,Electronic check,Fiber optic,26,80.7,48.71637337413925,Contract upgrade + auto-pay credit
+361,3956-MGXOG,Modesto,Critical,Month-to-month,Electronic check,Fiber optic,28,80.6,48.656006120887525,Contract upgrade + auto-pay credit
+362,7439-DKZTW,Paicines,Critical,Month-to-month,Electronic check,Fiber optic,1,80.55,48.62582249426166,Contract upgrade + auto-pay credit
+363,0570-BFQHT,Anderson,Critical,Month-to-month,Electronic check,Fiber optic,9,80.55,48.62582249426166,Contract upgrade + auto-pay credit
+364,7278-CKDNC,Fresno,Critical,Month-to-month,Electronic check,Fiber optic,24,80.5,48.595638867635806,Contract upgrade + auto-pay credit
+365,6357-JJPQT,San Gabriel,Critical,Month-to-month,Electronic check,Fiber optic,3,80.5,48.595638867635806,Contract upgrade + auto-pay credit
+366,0928-XUTSN,Brawley,Critical,Month-to-month,Electronic check,Fiber optic,13,80.5,48.595638867635806,Contract upgrade + auto-pay credit
+367,6923-JHPMP,Templeton,Critical,Month-to-month,Electronic check,Fiber optic,2,80.45,48.56545524100995,Contract upgrade + auto-pay credit
+368,8819-IMISP,Redlands,Critical,Month-to-month,Electronic check,Fiber optic,31,80.45,48.56545524100995,Contract upgrade + auto-pay credit
+369,3503-TYDAY,Keene,Critical,Month-to-month,Electronic check,Fiber optic,43,80.45,48.56545524100995,Contract upgrade + auto-pay credit
+370,1910-FMXJM,Colton,Critical,Month-to-month,Electronic check,Fiber optic,36,80.4,48.53527161438409,Contract upgrade + auto-pay credit
+371,7964-VEXDG,Anaheim,Critical,Month-to-month,Electronic check,Fiber optic,21,80.35,48.50508798775822,Contract upgrade + auto-pay credit
+372,2789-HQBOU,Bakersfield,Critical,Month-to-month,Electronic check,Fiber optic,3,80.35,48.50508798775822,Contract upgrade + auto-pay credit
+373,3481-JHUZH,Forks Of Salmon,Critical,Month-to-month,Electronic check,Fiber optic,41,80.25,48.444720734506504,Contract upgrade + auto-pay credit
+374,1251-STYSZ,Glenhaven,Critical,Month-to-month,Electronic check,Fiber optic,4,80.25,48.444720734506504,Contract upgrade + auto-pay credit
+375,6918-UMQCG,Orange,Critical,Month-to-month,Electronic check,Fiber optic,5,80.2,48.41453710788064,Contract upgrade + auto-pay credit
+376,4741-WWJQZ,Forestville,Critical,Month-to-month,Electronic check,Fiber optic,2,80.15,48.384353481254784,Contract upgrade + auto-pay credit
+377,9779-DPNEJ,Nipton,Critical,Month-to-month,Electronic check,Fiber optic,22,80.15,48.384353481254784,Contract upgrade + auto-pay credit
+378,0793-TWELN,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,4,80.15,48.384353481254784,Contract upgrade + auto-pay credit
+379,3904-UKFRE,Stockton,Critical,Month-to-month,Electronic check,Fiber optic,4,80.1,48.354169854628914,Contract upgrade + auto-pay credit
+380,9643-AVVWI,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,3,80.0,48.293802601377195,Contract upgrade + auto-pay credit
+381,0585-EGDDA,Etna,Critical,Month-to-month,Electronic check,Fiber optic,40,80.0,48.293802601377195,Contract upgrade + auto-pay credit
+382,4234-XTNEA,Irvine,Critical,Month-to-month,Electronic check,Fiber optic,2,79.95,48.26361897475134,Contract upgrade + auto-pay credit
+383,9003-CPATH,Carson,Critical,Month-to-month,Electronic check,Fiber optic,42,79.9,48.23343534812548,Contract upgrade + auto-pay credit
+384,0537-QYZZN,Petaluma,Critical,Month-to-month,Electronic check,Fiber optic,24,79.85,48.20325172149961,Contract upgrade + auto-pay credit
+385,9773-PEQBZ,Lake Elsinore,Critical,Month-to-month,Electronic check,Fiber optic,10,79.85,48.20325172149961,Contract upgrade + auto-pay credit
+386,8104-OSKWT,Anaheim,Critical,Month-to-month,Electronic check,Fiber optic,12,79.8,48.173068094873756,Contract upgrade + auto-pay credit
+387,7363-QTBIW,Scotts Valley,Critical,Month-to-month,Electronic check,Fiber optic,9,79.75,48.14288446824789,Contract upgrade + auto-pay credit
+388,6229-LSCKB,Encino,Critical,Month-to-month,Electronic check,Fiber optic,6,79.7,48.112700841622036,Contract upgrade + auto-pay credit
+389,2688-BHGOG,Olancha,Critical,Month-to-month,Electronic check,Fiber optic,9,79.55,48.02214996174445,Contract upgrade + auto-pay credit
+390,3420-YJLQT,Alturas,Critical,Month-to-month,Electronic check,Fiber optic,2,79.55,48.02214996174445,Contract upgrade + auto-pay credit
+391,1730-ZMAME,Ontario,Critical,Month-to-month,Electronic check,Fiber optic,32,79.5,47.99196633511859,Contract upgrade + auto-pay credit
+392,3422-GALYP,Phillipsville,Critical,Month-to-month,Electronic check,Fiber optic,2,79.45,47.961782708492734,Contract upgrade + auto-pay credit
+393,7148-XZPHA,Rancho Cordova,Critical,Month-to-month,Electronic check,Fiber optic,55,79.4,47.93159908186687,Contract upgrade + auto-pay credit
+394,3312-ZWLGF,Acton,Critical,Month-to-month,Electronic check,Fiber optic,29,79.3,47.871231828615144,Contract upgrade + auto-pay credit
+395,9481-IEBZY,Nuevo,High,Month-to-month,Credit card (automatic),Fiber optic,72,112.9,47.84178885630499,Annual-contract offer
+396,5760-FXFVO,Pleasant Grove,Critical,Month-to-month,Electronic check,Fiber optic,6,78.95,47.65994644223412,Contract upgrade + auto-pay credit
+397,7126-RBHSD,Lathrop,Critical,Month-to-month,Electronic check,Fiber optic,17,78.9,47.62976281560827,Contract upgrade + auto-pay credit
+398,6646-JPPHA,Fullerton,Critical,Month-to-month,Electronic check,Fiber optic,14,78.85,47.599579188982396,Contract upgrade + auto-pay credit
+399,9355-NPPFS,Fremont,Critical,Month-to-month,Electronic check,Fiber optic,26,78.8,47.56939556235654,Contract upgrade + auto-pay credit
+400,3955-JBZZM,Hermosa Beach,Critical,Month-to-month,Electronic check,Fiber optic,20,78.8,47.56939556235654,Contract upgrade + auto-pay credit
+401,1226-IENZN,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,16,78.75,47.53921193573068,Contract upgrade + auto-pay credit
+402,5288-AHOUP,Palm Desert,Critical,Month-to-month,Electronic check,Fiber optic,11,78.5,47.388293802601375,Contract upgrade + auto-pay credit
+403,7130-YXBRO,Cool,High,Month-to-month,Bank transfer (automatic),Fiber optic,48,111.45,47.22734604105572,Annual-contract offer
+404,0365-GXEZS,Copperopolis,Critical,Month-to-month,Electronic check,Fiber optic,18,78.2,47.207192042846216,Contract upgrade + auto-pay credit
+405,3317-VLGQT,Wallace,Critical,Month-to-month,Electronic check,Fiber optic,14,78.1,47.14682478959448,Contract upgrade + auto-pay credit
+406,6067-NGCEU,Topanga,High,Month-to-month,Credit card (automatic),Fiber optic,65,111.05,47.057844574780056,Annual-contract offer
+407,4465-VDKIQ,Glendale,Critical,Month-to-month,Electronic check,Fiber optic,18,77.8,46.965723029839324,Contract upgrade + auto-pay credit
+408,2931-SVLTV,Vallejo,High,Month-to-month,Credit card (automatic),Fiber optic,40,110.1,46.65527859237537,Annual-contract offer
+409,0177-PXBAT,Desert Center,High,Month-to-month,Bank transfer (automatic),Fiber optic,33,109.9,46.570527859237544,Annual-contract offer
+410,1656-DRSMG,Chico,High,Month-to-month,Credit card (automatic),Fiber optic,63,109.85,46.54934017595308,Annual-contract offer
+411,0237-YFUTL,Midway City,High,Month-to-month,Bank transfer (automatic),Fiber optic,50,109.65,46.46458944281525,Annual-contract offer
+412,1061-PNTHC,Encinitas,High,Month-to-month,Mailed check,Fiber optic,56,109.6,46.44340175953079,Annual-contract offer
+413,1219-NNDDO,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,9,76.85,46.392234123947965,Contract upgrade + auto-pay credit
+414,2522-AHJXR,Death Valley,High,Month-to-month,Bank transfer (automatic),Fiber optic,60,109.45,46.37983870967742,Annual-contract offer
+415,9052-VKDUW,Pollock Pines,High,Month-to-month,Credit card (automatic),Fiber optic,65,109.4,46.35865102639296,Annual-contract offer
+416,7537-CBQUZ,Castroville,High,Month-to-month,Bank transfer (automatic),Fiber optic,63,109.4,46.35865102639296,Annual-contract offer
+417,1689-YQBYY,Los Gatos,Critical,Month-to-month,Electronic check,Fiber optic,12,76.6,46.24131599081866,Contract upgrade + auto-pay credit
+418,8495-LJDFO,Rancho Santa Margarita,High,Month-to-month,Bank transfer (automatic),Fiber optic,64,108.95,46.16796187683285,Annual-contract offer
+419,7901-HXJVA,Chico,Critical,Month-to-month,Electronic check,Fiber optic,14,76.45,46.15076511094109,Contract upgrade + auto-pay credit
+420,3969-GYXEL,Berkeley,Critical,Month-to-month,Electronic check,Fiber optic,11,76.4,46.12058148431523,Contract upgrade + auto-pay credit
+421,3761-FLYZI,Los Angeles,High,Month-to-month,Bank transfer (automatic),Fiber optic,65,108.8,46.10439882697947,Annual-contract offer
+422,2144-BFDSO,Ranchita,High,Month-to-month,Bank transfer (automatic),Fiber optic,50,108.75,46.08321114369502,Annual-contract offer
+423,5928-QLDHB,San Fernando,Critical,Month-to-month,Electronic check,Fiber optic,9,76.25,46.03003060443764,Contract upgrade + auto-pay credit
+424,1216-BGTSP,Imperial,High,Month-to-month,Credit card (automatic),Fiber optic,45,108.45,45.956085043988274,Annual-contract offer
+425,3370-HXOPH,Mountain View,Critical,Month-to-month,Electronic check,Fiber optic,3,76.1,45.93947972456006,Contract upgrade + auto-pay credit
+426,2523-EWWZL,Blythe,Critical,Month-to-month,Electronic check,Fiber optic,27,76.1,45.93947972456006,Contract upgrade + auto-pay credit
+427,8486-AYEQH,Guatay,Critical,Month-to-month,Electronic check,Fiber optic,31,76.05,45.909296097934195,Contract upgrade + auto-pay credit
+428,1110-KYLGQ,Campbell,High,Month-to-month,Credit card (automatic),Fiber optic,63,108.25,45.87133431085044,Annual-contract offer
+429,1074-AMIOH,San Francisco,High,Month-to-month,Bank transfer (automatic),Fiber optic,53,108.25,45.87133431085044,Annual-contract offer
+430,4329-YPDDQ,Cazadero,High,Month-to-month,Bank transfer (automatic),Fiber optic,20,108.2,45.850146627565984,Annual-contract offer
+431,3657-COGMW,San Luis Obispo,High,Month-to-month,Credit card (automatic),Fiber optic,52,108.1,45.807771260997065,Annual-contract offer
+432,7354-OIJLX,Inglewood,Critical,Month-to-month,Electronic check,Fiber optic,9,75.85,45.78856159143075,Contract upgrade + auto-pay credit
+433,5022-JNQEQ,Esparto,Critical,Month-to-month,Electronic check,Fiber optic,9,75.85,45.78856159143075,Contract upgrade + auto-pay credit
+434,5760-IFJOZ,Richgrove,High,Month-to-month,Mailed check,Fiber optic,3,107.95,45.7442082111437,Annual-contract offer
+435,4749-OJKQU,San Jose,Critical,Month-to-month,Electronic check,Fiber optic,4,75.65,45.66782708492732,Contract upgrade + auto-pay credit
+436,1833-TCXKK,San Bernardino,High,Month-to-month,Bank transfer (automatic),Fiber optic,45,107.75,45.65945747800587,Annual-contract offer
+437,8584-KMVXD,Calistoga,Critical,Month-to-month,Electronic check,Fiber optic,8,75.6,45.63764345830145,Contract upgrade + auto-pay credit
+438,6198-ZFIOJ,Willits,Critical,Month-to-month,Electronic check,Fiber optic,5,75.6,45.63764345830145,Contract upgrade + auto-pay credit
+439,3987-KQDDU,Sonoma,Critical,Month-to-month,Electronic check,Fiber optic,9,75.6,45.63764345830145,Contract upgrade + auto-pay credit
+440,5043-TRZWM,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,1,75.55,45.60745983167559,Contract upgrade + auto-pay credit
+441,8695-ARGXZ,Fresno,Critical,Month-to-month,Electronic check,Fiber optic,34,75.55,45.60745983167559,Contract upgrade + auto-pay credit
+442,1216-JWVUX,San Miguel,Critical,Month-to-month,Electronic check,Fiber optic,25,75.5,45.57727620504973,Contract upgrade + auto-pay credit
+443,4301-VVZKA,San Francisco,Critical,Month-to-month,Electronic check,Fiber optic,16,75.4,45.516908951798015,Contract upgrade + auto-pay credit
+444,2122-YWVYA,San Francisco,Critical,Month-to-month,Electronic check,Fiber optic,18,75.4,45.516908951798015,Contract upgrade + auto-pay credit
+445,2077-MPJQO,Menlo Park,Critical,Month-to-month,Electronic check,Fiber optic,7,75.4,45.516908951798015,Contract upgrade + auto-pay credit
+446,0840-DFEZH,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,7,75.35,45.486725325172145,Contract upgrade + auto-pay credit
+447,0221-WMXNQ,Chino,Critical,Month-to-month,Electronic check,Fiber optic,4,75.35,45.486725325172145,Contract upgrade + auto-pay credit
+448,9518-XXBXE,Patterson,Critical,Month-to-month,Electronic check,Fiber optic,10,75.3,45.45654169854629,Contract upgrade + auto-pay credit
+449,3199-XGZCY,Granada Hills,Critical,Month-to-month,Electronic check,Fiber optic,8,75.25,45.426358071920426,Contract upgrade + auto-pay credit
+450,5879-SESNB,Moraga,Critical,Month-to-month,Electronic check,Fiber optic,11,75.25,45.426358071920426,Contract upgrade + auto-pay credit
+451,8325-QRPZR,Benicia,Critical,Month-to-month,Electronic check,Fiber optic,7,75.15,45.365990818668706,Contract upgrade + auto-pay credit
+452,1452-VOQCH,Hinkley,Critical,Month-to-month,Electronic check,Fiber optic,1,75.1,45.33580719204284,Contract upgrade + auto-pay credit
+453,8107-KNCIM,San Francisco,Critical,Month-to-month,Electronic check,Fiber optic,14,75.1,45.33580719204284,Contract upgrade + auto-pay credit
+454,9494-MRNYX,Meadow Valley,Critical,Month-to-month,Electronic check,Fiber optic,10,75.05,45.30562356541698,Contract upgrade + auto-pay credit
+455,4090-KPJIP,Anaheim,Critical,Month-to-month,Electronic check,Fiber optic,3,74.95,45.24525631216527,Contract upgrade + auto-pay credit
+456,5233-AOZUF,Palm Springs,Critical,Month-to-month,Electronic check,Fiber optic,29,74.95,45.24525631216527,Contract upgrade + auto-pay credit
+457,2080-GKCWQ,San Pablo,Critical,Month-to-month,Electronic check,Fiber optic,2,74.95,45.24525631216527,Contract upgrade + auto-pay credit
+458,1475-VWVDO,Dos Palos,Critical,Month-to-month,Electronic check,Fiber optic,7,74.9,45.215072685539404,Contract upgrade + auto-pay credit
+459,6591-QGOYB,Surfside,High,Month-to-month,Bank transfer (automatic),Fiber optic,17,106.65,45.1933284457478,Annual-contract offer
+460,3030-YDNRM,Pasadena,Critical,Month-to-month,Electronic check,Fiber optic,8,74.85,45.18488905891354,Contract upgrade + auto-pay credit
+461,8778-LMWTJ,River Pines,Critical,Month-to-month,Electronic check,Fiber optic,9,74.85,45.18488905891354,Contract upgrade + auto-pay credit
+462,9334-GWGOW,Mc Kittrick,Critical,Month-to-month,Electronic check,Fiber optic,7,74.85,45.18488905891354,Contract upgrade + auto-pay credit
+463,4010-YLMVT,Yucaipa,High,Month-to-month,Credit card (automatic),Fiber optic,56,106.6,45.17214076246334,Annual-contract offer
+464,7401-RUBNK,South Dos Palos,Critical,Month-to-month,Electronic check,Fiber optic,18,74.8,45.15470543228768,Contract upgrade + auto-pay credit
+465,4770-UEZOX,Whitethorn,Critical,Month-to-month,Electronic check,Fiber optic,2,74.75,45.12452180566182,Contract upgrade + auto-pay credit
+466,2424-WVHPL,Redondo Beach,Critical,Month-to-month,Electronic check,Fiber optic,1,74.7,45.09433817903596,Contract upgrade + auto-pay credit
+467,0439-IFYUN,Westley,Critical,Month-to-month,Electronic check,Fiber optic,18,74.7,45.09433817903596,Contract upgrade + auto-pay credit
+468,1552-AAGRX,Visalia,High,Month-to-month,Bank transfer (automatic),Fiber optic,30,106.4,45.08739002932552,Annual-contract offer
+469,5399-ZIMKF,San Simeon,Critical,Month-to-month,Electronic check,Fiber optic,5,74.65,45.0641545524101,Contract upgrade + auto-pay credit
+470,7978-DKUQH,Lake Elsinore,Critical,Month-to-month,Electronic check,Fiber optic,25,74.6,45.03397092578423,Contract upgrade + auto-pay credit
+471,2325-NBPZG,Novato,Critical,Month-to-month,Electronic check,Fiber optic,3,74.55,45.003787299158375,Contract upgrade + auto-pay credit
+472,7823-JSOAG,Sonoma,Critical,Month-to-month,Electronic check,Fiber optic,3,74.5,44.97360367253252,Contract upgrade + auto-pay credit
+473,1197-BVMVG,Friant,Critical,Month-to-month,Electronic check,Fiber optic,4,74.45,44.943420045906656,Contract upgrade + auto-pay credit
+474,9840-EFJQB,Sylmar,Critical,Month-to-month,Electronic check,Fiber optic,1,74.35,44.88305279265493,Contract upgrade + auto-pay credit
+475,8647-SDTWQ,Hood,Critical,Month-to-month,Electronic check,Fiber optic,57,74.3,44.85286916602907,Contract upgrade + auto-pay credit
+476,8775-ERLNB,Indio,Critical,Month-to-month,Electronic check,Fiber optic,1,74.3,44.85286916602907,Contract upgrade + auto-pay credit
+477,8728-SKJLR,Olancha,Critical,Month-to-month,Electronic check,Fiber optic,41,74.25,44.82268553940321,Contract upgrade + auto-pay credit
+478,2880-FPNAE,Van Nuys,Critical,Month-to-month,Electronic check,Fiber optic,2,74.2,44.792501912777354,Contract upgrade + auto-pay credit
+479,3002-WQZWT,Murrieta,Critical,Month-to-month,Electronic check,Fiber optic,29,74.2,44.792501912777354,Contract upgrade + auto-pay credit
+480,1421-HCERK,Lakeshore,High,Month-to-month,Bank transfer (automatic),Fiber optic,30,105.7,44.790762463343114,Annual-contract offer
+481,7801-KICAO,Pasadena,Critical,Month-to-month,Electronic check,Fiber optic,18,74.15,44.76231828615149,Contract upgrade + auto-pay credit
+482,1658-TJVOA,Cazadero,Critical,Month-to-month,Electronic check,Fiber optic,6,74.1,44.73213465952563,Contract upgrade + auto-pay credit
+483,6860-YRJZP,Sacramento,Critical,Month-to-month,Electronic check,Fiber optic,9,74.05,44.701951032899764,Contract upgrade + auto-pay credit
+484,8677-HDZEE,Mountain Center,High,Month-to-month,Bank transfer (automatic),Fiber optic,56,105.45,44.68482404692082,Annual-contract offer
+485,0531-ZZJWQ,Lone Pine,Critical,Month-to-month,Electronic check,Fiber optic,55,74.0,44.67176740627391,Contract upgrade + auto-pay credit
+486,8687-BAFGU,Clovis,Critical,Month-to-month,Electronic check,Fiber optic,1,74.0,44.67176740627391,Contract upgrade + auto-pay credit
+487,8059-UDZFY,Lucerne,High,Month-to-month,Bank transfer (automatic),Fiber optic,33,105.35,44.642448680351904,Annual-contract offer
+488,2133-TSRRM,Rosemead,High,Month-to-month,Bank transfer (automatic),Fiber optic,34,105.35,44.642448680351904,Annual-contract offer
+489,0899-WZRSD,Marina Del Rey,High,Month-to-month,Mailed check,Fiber optic,56,105.35,44.642448680351904,Annual-contract offer
+490,5947-SGKCL,San Marino,High,Month-to-month,Bank transfer (automatic),Fiber optic,15,105.35,44.642448680351904,Annual-contract offer
+491,6891-JPYFF,San Jose,High,Month-to-month,Credit card (automatic),Fiber optic,48,105.25,44.60007331378299,Annual-contract offer
+492,6896-SRVYQ,Camino,Critical,Month-to-month,Electronic check,Fiber optic,44,73.85,44.581216526396325,Contract upgrade + auto-pay credit
+493,4854-CIDCF,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,3,73.85,44.581216526396325,Contract upgrade + auto-pay credit
+494,6339-YPSAH,Tehama,Critical,Month-to-month,Electronic check,Fiber optic,9,73.8,44.55103289977046,Contract upgrade + auto-pay credit
+495,5118-MUEYH,Grand Terrace,High,Month-to-month,Credit card (automatic),Fiber optic,48,105.1,44.53651026392962,Annual-contract offer
+496,3197-ARFOY,Ontario,High,Month-to-month,Mailed check,Fiber optic,19,105.0,44.4941348973607,Annual-contract offer
+497,0491-KAPQG,Pine Valley,Critical,Month-to-month,Electronic check,Fiber optic,21,73.7,44.49066564651874,Contract upgrade + auto-pay credit
+498,3170-GWYKC,Vernalis,High,Month-to-month,Bank transfer (automatic),Fiber optic,60,104.95,44.47294721407625,Annual-contract offer
+499,2883-ILGWO,Compton,High,Month-to-month,Bank transfer (automatic),Fiber optic,57,104.9,44.45175953079179,Annual-contract offer
+500,0650-BWOZN,Aguanga,Critical,Month-to-month,Electronic check,Fiber optic,18,73.55,44.40011476664116,Contract upgrade + auto-pay credit
+501,8541-QVFKM,Long Beach,Critical,Month-to-month,Electronic check,Fiber optic,8,73.5,44.369931140015304,Contract upgrade + auto-pay credit
+502,8123-QBNAZ,Scott Bar,High,Month-to-month,Credit card (automatic),Fiber optic,36,104.5,44.28225806451613,Annual-contract offer
+503,9903-LYSAB,Studio City,Critical,Month-to-month,Electronic check,Fiber optic,18,73.15,44.15864575363428,Contract upgrade + auto-pay credit
+504,2101-RANCD,El Dorado Hills,Critical,Month-to-month,Electronic check,Fiber optic,55,73.1,44.12846212700841,Contract upgrade + auto-pay credit
+505,6353-BRMMA,Angwin,High,Month-to-month,Bank transfer (automatic),Fiber optic,54,104.1,44.112756598240466,Annual-contract offer
+506,1391-UBDAR,Riverside,Critical,Month-to-month,Electronic check,Fiber optic,11,72.9,44.00772762050497,Contract upgrade + auto-pay credit
+507,7181-OQCUT,Fresno,High,Month-to-month,Mailed check,Fiber optic,21,103.85,44.00681818181818,Annual-contract offer
+508,9919-YLNNG,Malibu,High,Month-to-month,Bank transfer (automatic),Fiber optic,42,103.8,43.98563049853372,Annual-contract offer
+509,3413-DHLPB,Oceano,High,Month-to-month,Bank transfer (automatic),Fiber optic,60,103.75,43.96444281524927,Annual-contract offer
+510,3932-IJWDZ,Willits,High,Month-to-month,Bank transfer (automatic),Fiber optic,45,103.65,43.92206744868036,Annual-contract offer
+511,3005-TYFRD,Tollhouse,High,Month-to-month,Credit card (automatic),Fiber optic,55,103.65,43.92206744868036,Annual-contract offer
+512,0581-BXBUB,Penn Valley,Critical,Month-to-month,Electronic check,Fiber optic,4,72.75,43.91717674062739,Contract upgrade + auto-pay credit
+513,9129-UXERG,Van Nuys,High,Month-to-month,Credit card (automatic),Fiber optic,18,103.6,43.90087976539589,Annual-contract offer
+514,7426-GSWPO,Portola,High,Month-to-month,Bank transfer (automatic),Fiber optic,64,103.5,43.85850439882698,Annual-contract offer
+515,3086-RUCRN,Paicines,High,Month-to-month,Bank transfer (automatic),Fiber optic,66,103.1,43.68900293255132,Annual-contract offer
+516,0021-IKXGC,San Marcos,Critical,Month-to-month,Electronic check,Fiber optic,1,72.1,43.524789594491196,Contract upgrade + auto-pay credit
+517,4983-CLMLV,Escondido,High,Month-to-month,Credit card (automatic),Fiber optic,52,102.7,43.51950146627566,Annual-contract offer
+518,3352-ALMCK,Navarro,High,Month-to-month,Mailed check,Fiber optic,40,102.65,43.498313782991204,Annual-contract offer
+519,9547-ITEFG,San Diego,High,Month-to-month,Credit card (automatic),Fiber optic,9,102.6,43.477126099706744,Annual-contract offer
+520,0508-OOLTO,Fort Irwin,Critical,Month-to-month,Electronic check,Fiber optic,2,71.65,43.253136954858455,Contract upgrade + auto-pay credit
+521,4238-JSSWH,Porterville,High,Month-to-month,Bank transfer (automatic),Fiber optic,35,102.05,43.24406158357771,Annual-contract offer
+522,5628-RKIFK,Bloomington,High,Month-to-month,Credit card (automatic),Fiber optic,49,101.55,43.03218475073314,Annual-contract offer
+523,3878-AVSOQ,La Jolla,Critical,Month-to-month,Electronic check,Fiber optic,1,71.25,43.01166794185157,Contract upgrade + auto-pay credit
+524,2692-BUCFV,Shingle Springs,High,Month-to-month,Bank transfer (automatic),Fiber optic,29,101.45,42.989809384164225,Annual-contract offer
+525,2452-KDRRH,Mi Wuk Village,High,Month-to-month,Credit card (automatic),Fiber optic,67,101.4,42.968621700879766,Annual-contract offer
+526,6693-FRIRW,Newport Beach,High,Month-to-month,Credit card (automatic),Fiber optic,18,101.3,42.926246334310854,Annual-contract offer
+527,1769-GRUIK,Gridley,Critical,Month-to-month,Electronic check,Fiber optic,18,71.1,42.92111706197398,Contract upgrade + auto-pay credit
+528,1077-HUUJM,Rancho Cucamonga,Critical,Month-to-month,Electronic check,Fiber optic,7,71.05,42.890933435348124,Contract upgrade + auto-pay credit
+529,8378-LKJAF,Santa Ana,High,Month-to-month,Credit card (automatic),Fiber optic,38,101.15,42.86268328445748,Annual-contract offer
+530,9432-VOFYX,Delano,Critical,Month-to-month,Electronic check,Fiber optic,17,70.8,42.74001530221882,Contract upgrade + auto-pay credit
+531,2040-VZIKE,Stevinson,High,Month-to-month,Mailed check,Fiber optic,49,100.85,42.73555718475073,Annual-contract offer
+532,4132-KALRO,Davis Creek,High,Month-to-month,Mailed check,Fiber optic,4,100.85,42.73555718475073,Annual-contract offer
+533,9079-LWTFD,Pioneertown,High,Month-to-month,Mailed check,Fiber optic,47,100.75,42.69318181818182,Annual-contract offer
+534,0265-PSUAE,Lotus,High,Month-to-month,Bank transfer (automatic),Fiber optic,16,100.7,42.67199413489736,Annual-contract offer
+535,0644-OQMDK,Merced,Critical,Month-to-month,Electronic check,Fiber optic,4,70.65,42.64946442234124,Contract upgrade + auto-pay credit
+536,1932-UEDCX,Manchester,High,Month-to-month,Bank transfer (automatic),Fiber optic,33,100.6,42.62961876832844,Annual-contract offer
+537,6481-ESCNL,Clayton,High,Month-to-month,Bank transfer (automatic),Fiber optic,29,100.55,42.60843108504399,Annual-contract offer
+538,9365-SRSZE,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,27,70.55,42.58909716908951,Contract upgrade + auto-pay credit
+539,9112-WSNPU,Monterey,Critical,Month-to-month,Electronic check,Fiber optic,35,70.55,42.58909716908951,Contract upgrade + auto-pay credit
+540,7714-YXSMB,Irvine,High,Month-to-month,Bank transfer (automatic),Fiber optic,26,100.5,42.58724340175953,Annual-contract offer
+541,3496-LFSZU,Anaheim,Critical,Month-to-month,Electronic check,Fiber optic,4,70.5,42.55891354246366,Contract upgrade + auto-pay credit
+542,8270-RKSAP,Anaheim,Critical,Month-to-month,Electronic check,Fiber optic,9,70.5,42.55891354246366,Contract upgrade + auto-pay credit
+543,1482-OXZSY,Freedom,High,Month-to-month,Bank transfer (automatic),Fiber optic,30,100.4,42.54486803519062,Annual-contract offer
+544,6847-KJLTS,Frazier Park,High,Month-to-month,Bank transfer (automatic),Fiber optic,58,100.4,42.54486803519062,Annual-contract offer
+545,5816-QVHRX,San Leandro,High,Month-to-month,Credit card (automatic),Fiber optic,37,100.3,42.5024926686217,Annual-contract offer
+546,7321-VGNKU,Paskenta,Critical,Month-to-month,Electronic check,Fiber optic,2,70.35,42.46836266258607,Contract upgrade + auto-pay credit
+547,7465-ZZRVX,Ceres,Critical,Month-to-month,Electronic check,Fiber optic,1,70.35,42.46836266258607,Contract upgrade + auto-pay credit
+548,5442-BHQNG,Brooks,Critical,Month-to-month,Electronic check,Fiber optic,2,70.35,42.46836266258607,Contract upgrade + auto-pay credit
+549,2754-SDJRD,Somis,High,Month-to-month,Credit card (automatic),Fiber optic,8,100.15,42.438929618768334,Annual-contract offer
+550,9717-QEBGU,Leggett,Critical,Month-to-month,Electronic check,Fiber optic,2,70.3,42.43817903596021,Contract upgrade + auto-pay credit
+551,1640-PLFMP,Los Angeles,Critical,Month-to-month,Electronic check,Fiber optic,1,70.25,42.407995409334355,Contract upgrade + auto-pay credit
+552,9633-XQABV,Los Banos,Critical,Month-to-month,Electronic check,Fiber optic,3,70.25,42.407995409334355,Contract upgrade + auto-pay credit
+553,2669-OIDSD,Long Beach,High,Month-to-month,Credit card (automatic),Fiber optic,48,100.05,42.396554252199415,Annual-contract offer
+554,7296-PIXQY,Bodega,Critical,Month-to-month,Electronic check,Fiber optic,14,70.2,42.37781178270849,Contract upgrade + auto-pay credit
+555,2501-XWWTZ,San Clemente,Critical,Month-to-month,Electronic check,Fiber optic,11,70.2,42.37781178270849,Contract upgrade + auto-pay credit
+556,9605-WGJVW,Stockton,Critical,Month-to-month,Electronic check,Fiber optic,1,70.2,42.37781178270849,Contract upgrade + auto-pay credit
+557,7206-PQBBZ,Fontana,Critical,Month-to-month,Electronic check,Fiber optic,11,70.2,42.37781178270849,Contract upgrade + auto-pay credit
+558,7044-YAACC,Napa,Critical,Month-to-month,Electronic check,Fiber optic,4,70.2,42.37781178270849,Contract upgrade + auto-pay credit
+559,0089-IIQKO,Coleville,High,Month-to-month,Credit card (automatic),Fiber optic,39,99.95,42.3541788856305,Annual-contract offer
+560,6077-BDPXA,Merced,Critical,Month-to-month,Electronic check,Fiber optic,3,70.15,42.347628156082635,Contract upgrade + auto-pay credit
+561,7394-LWLYN,Oakland,Critical,Month-to-month,Electronic check,Fiber optic,2,70.15,42.347628156082635,Contract upgrade + auto-pay credit
+562,9506-UXUSK,San Jose,Critical,Month-to-month,Electronic check,Fiber optic,13,70.15,42.347628156082635,Contract upgrade + auto-pay credit
+563,2262-SLNVK,Birds Landing,Critical,Month-to-month,Electronic check,Fiber optic,1,70.1,42.317444529456765,Contract upgrade + auto-pay credit
+564,5119-NZPTV,Sacramento,Critical,Month-to-month,Electronic check,Fiber optic,2,70.1,42.317444529456765,Contract upgrade + auto-pay credit
+565,4686-UXDML,Cutler,High,Month-to-month,Credit card (automatic),Fiber optic,21,99.85,42.311803519061584,Annual-contract offer
+566,6705-LXORM,Perris,Critical,Month-to-month,Electronic check,Fiber optic,5,70.05,42.28726090283091,Contract upgrade + auto-pay credit
+567,9603-OAIHC,Palmdale,Critical,Month-to-month,Electronic check,Fiber optic,1,70.05,42.28726090283091,Contract upgrade + auto-pay credit
+568,2674-MLXMN,Richmond,High,Month-to-month,Credit card (automatic),Fiber optic,71,99.65,42.22705278592376,Annual-contract offer
+569,0447-RXSGD,Monterey,High,Month-to-month,Bank transfer (automatic),Fiber optic,24,99.65,42.22705278592376,Annual-contract offer
+570,5542-TBBWB,Lakeport,Critical,Month-to-month,Electronic check,Fiber optic,1,69.9,42.19671002295333,Contract upgrade + auto-pay credit
+571,7245-NIIWQ,Fellows,Critical,Month-to-month,Electronic check,Fiber optic,3,69.85,42.16652639632746,Contract upgrade + auto-pay credit
+572,6627-CFOSN,Madera,High,Month-to-month,Bank transfer (automatic),Fiber optic,59,99.45,42.14230205278593,Annual-contract offer
+573,2897-DOVND,Winterhaven,Critical,Month-to-month,Electronic check,Fiber optic,2,69.8,42.136342769701606,Contract upgrade + auto-pay credit
+574,8630-FJLIB,San Jose,Critical,Month-to-month,Electronic check,Fiber optic,18,69.8,42.136342769701606,Contract upgrade + auto-pay credit
+575,7326-RIGQZ,Culver City,Critical,Month-to-month,Electronic check,Fiber optic,6,69.8,42.136342769701606,Contract upgrade + auto-pay credit
+576,0487-RPVUM,Mount Hermon,High,Month-to-month,Bank transfer (automatic),Fiber optic,61,99.4,42.12111436950147,Annual-contract offer
+577,7504-UWHNB,Vallejo,Critical,Month-to-month,Electronic check,Fiber optic,25,69.75,42.10615914307574,Contract upgrade + auto-pay credit
+578,4445-ZJNMU,Manhattan Beach,High,Month-to-month,Credit card (automatic),Fiber optic,9,99.3,42.07873900293255,Annual-contract offer
+579,3524-WQDSG,Corte Madera,High,Month-to-month,Bank transfer (automatic),Fiber optic,43,99.3,42.07873900293255,Annual-contract offer
+580,4482-EWFMI,Arcadia,Critical,Month-to-month,Electronic check,Fiber optic,2,69.7,42.07597551644989,Contract upgrade + auto-pay credit
+581,1016-DJTSV,Santee,Critical,Month-to-month,Electronic check,Fiber optic,8,69.7,42.07597551644989,Contract upgrade + auto-pay credit
+582,6557-BZXLQ,Cabazon,Critical,Month-to-month,Electronic check,Fiber optic,16,69.65,42.045791889824024,Contract upgrade + auto-pay credit
+583,2227-JRSJX,Monterey Park,High,Month-to-month,Bank transfer (automatic),Fiber optic,21,99.15,42.01517595307918,Annual-contract offer
+584,9974-JFBHQ,Del Rey,High,Month-to-month,Credit card (automatic),Fiber optic,64,99.15,42.01517595307918,Annual-contract offer
+585,8065-BVEPF,Yorkville,High,Month-to-month,Bank transfer (automatic),Fiber optic,65,99.1,41.99398826979472,Annual-contract offer
+586,0455-XFASS,Campbell,Critical,Month-to-month,Electronic check,Fiber optic,3,69.55,41.9854246365723,Contract upgrade + auto-pay credit
+587,4291-SHSBH,Modesto,Critical,Month-to-month,Electronic check,Fiber optic,7,69.55,41.9854246365723,Contract upgrade + auto-pay credit
+588,5331-RGMTT,Point Arena,High,Month-to-month,Credit card (automatic),Fiber optic,54,99.05,41.97280058651027,Annual-contract offer
+589,3312-UUMZW,San Jose,High,Month-to-month,Credit card (automatic),Fiber optic,32,98.85,41.888049853372436,Annual-contract offer
+590,0468-YRPXN,Lomita,High,Month-to-month,Credit card (automatic),Fiber optic,29,98.8,41.86686217008798,Annual-contract offer
+591,3223-DWFIO,Forks Of Salmon,Critical,Month-to-month,Electronic check,Fiber optic,4,69.35,41.86469013006886,Contract upgrade + auto-pay credit
+592,2799-ARNLO,Bonsall,Critical,Month-to-month,Electronic check,Fiber optic,5,69.35,41.86469013006886,Contract upgrade + auto-pay credit
+593,9799-CAYJJ,West Hills,Critical,Month-to-month,Electronic check,Fiber optic,2,69.3,41.834506503442995,Contract upgrade + auto-pay credit
+594,7924-GJZFI,Jackson,Critical,Month-to-month,Electronic check,Fiber optic,25,69.3,41.834506503442995,Contract upgrade + auto-pay credit
+595,9133-AYJZG,Mill Valley,High,Month-to-month,Credit card (automatic),Fiber optic,23,98.7,41.824486803519065,Annual-contract offer
+596,3211-AAPKX,Woodland,High,Month-to-month,Mailed check,Fiber optic,20,98.55,41.760923753665686,Annual-contract offer
+597,3453-RTHJQ,San Bernardino,Critical,Month-to-month,Electronic check,Fiber optic,6,69.1,41.71377199693955,Contract upgrade + auto-pay credit
+598,8990-ZXLSU,Sun City,Critical,Month-to-month,Electronic check,Fiber optic,9,69.05,41.68358837031369,Contract upgrade + auto-pay credit
+599,0018-NYROU,Antelope,Critical,Month-to-month,Electronic check,Fiber optic,5,68.95,41.62322111706197,Contract upgrade + auto-pay credit
+600,4472-VESGY,Durham,High,Month-to-month,Bank transfer (automatic),Fiber optic,52,98.15,41.59142228739003,Annual-contract offer
+601,2665-NPTGL,Sheep Ranch,High,Month-to-month,Bank transfer (automatic),Fiber optic,26,98.1,41.57023460410557,Annual-contract offer
+602,5312-UXESG,Indio,High,Month-to-month,Bank transfer (automatic),Fiber optic,41,98.05,41.54904692082111,Annual-contract offer
+603,7855-DIWPO,Sloughhouse,Critical,Month-to-month,Electronic check,Fiber optic,21,68.65,41.44211935730681,Contract upgrade + auto-pay credit
+604,4947-DSMXK,Farmersville,High,Month-to-month,Bank transfer (automatic),Fiber optic,34,97.7,41.40073313782992,Annual-contract offer
+605,5740-YHGTW,Los Angeles,High,Month-to-month,Credit card (automatic),Fiber optic,70,97.55,41.33717008797654,Annual-contract offer
+606,5827-MWCZK,Boonville,High,Month-to-month,Credit card (automatic),Fiber optic,56,96.95,41.08291788856305,Annual-contract offer
+607,3323-CPBWR,Knights Landing,High,Month-to-month,Credit card (automatic),Fiber optic,23,96.9,41.06173020527859,Annual-contract offer
+608,9909-IDLEK,Malibu,High,Month-to-month,Mailed check,Fiber optic,20,96.8,41.019354838709674,Annual-contract offer
+609,8547-NSBBO,San Pedro,High,Month-to-month,Mailed check,Fiber optic,35,96.75,40.99816715542522,Annual-contract offer
+610,4194-WHFCB,Aromas,High,Month-to-month,Bank transfer (automatic),Fiber optic,59,96.65,40.95579178885631,Annual-contract offer
+611,6635-CPNUN,Moreno Valley,High,Month-to-month,Credit card (automatic),Fiber optic,28,96.6,40.93460410557184,Annual-contract offer
+612,7813-ZGGAW,Applegate,High,Month-to-month,Bank transfer (automatic),Fiber optic,31,96.6,40.93460410557184,Annual-contract offer
+613,4657-FWVFY,Kings Beach,High,Month-to-month,Credit card (automatic),Fiber optic,40,96.35,40.82866568914956,Annual-contract offer
+614,9544-PYPSJ,El Cajon,High,Month-to-month,Credit card (automatic),Fiber optic,62,96.1,40.72272727272727,Annual-contract offer
+615,6862-CQUMB,San Diego,High,Month-to-month,Credit card (automatic),Fiber optic,37,96.1,40.72272727272727,Annual-contract offer
+616,9495-SKLKD,Marysville,High,Month-to-month,Bank transfer (automatic),Fiber optic,45,95.95,40.659164222873905,Annual-contract offer
+617,4647-MUZON,Port Hueneme,High,Month-to-month,Credit card (automatic),Fiber optic,18,95.95,40.659164222873905,Annual-contract offer
+618,6234-PFPXL,Sacramento,High,Month-to-month,Credit card (automatic),Fiber optic,22,95.9,40.637976539589445,Annual-contract offer
+619,7426-RHZGU,Oakland,High,Month-to-month,Bank transfer (automatic),Fiber optic,9,95.9,40.637976539589445,Annual-contract offer
+620,7011-CVEUC,Chula Vista,High,Month-to-month,Credit card (automatic),Fiber optic,25,95.7,40.553225806451614,Annual-contract offer
+621,3853-LYGAM,Meadow Vista,High,Month-to-month,Bank transfer (automatic),Fiber optic,17,95.65,40.53203812316716,Annual-contract offer
+622,2279-AXJJK,Cazadero,High,Month-to-month,Credit card (automatic),Fiber optic,52,95.65,40.53203812316716,Annual-contract offer
+623,3597-MVHJT,Brawley,High,Month-to-month,Bank transfer (automatic),Fiber optic,27,95.6,40.510850439882695,Free tech-support / security trial
+624,0564-MUUQK,Imperial Beach,High,Month-to-month,Bank transfer (automatic),Fiber optic,20,95.5,40.46847507331378,Annual-contract offer
+625,4929-XIHVW,Los Angeles,High,Month-to-month,Credit card (automatic),Fiber optic,2,95.5,40.46847507331378,Annual-contract offer
+626,9776-OJUZI,Lost Hills,High,Month-to-month,Bank transfer (automatic),Fiber optic,65,95.45,40.44728739002933,Annual-contract offer
+627,0701-RFGFI,La Mesa,High,Month-to-month,Bank transfer (automatic),Fiber optic,49,95.4,40.42609970674487,Free tech-support / security trial
+628,9279-CJEOJ,Anaheim,High,Month-to-month,Bank transfer (automatic),Fiber optic,21,95.4,40.42609970674487,Free tech-support / security trial
+629,8755-IWJHN,Honeydew,High,Month-to-month,Bank transfer (automatic),Fiber optic,69,95.35,40.40491202346041,Annual-contract offer
+630,8421-WZOOW,Rio Vista,High,Month-to-month,Credit card (automatic),Fiber optic,57,95.3,40.38372434017595,Annual-contract offer
+631,9921-EZKBY,Tecopa,High,Month-to-month,Bank transfer (automatic),Fiber optic,33,95.3,40.38372434017595,Annual-contract offer
+632,9793-WECQC,Foresthill,High,Month-to-month,Mailed check,Fiber optic,23,95.3,40.38372434017595,Annual-contract offer
+633,2270-CHBFN,Ventura,High,Month-to-month,Credit card (automatic),Fiber optic,44,95.1,40.29897360703812,Annual-contract offer
+634,5183-SNMJQ,Frazier Park,High,Month-to-month,Credit card (automatic),Fiber optic,10,95.1,40.29897360703812,Annual-contract offer
+635,6075-SLNIL,Desert Center,High,Month-to-month,Credit card (automatic),Fiber optic,38,95.1,40.29897360703812,Annual-contract offer
+636,2823-LKABH,Rancho Mirage,High,Month-to-month,Bank transfer (automatic),Fiber optic,18,95.05,40.27778592375367,Annual-contract offer
+637,2105-PHWON,Navarro,High,Month-to-month,Credit card (automatic),Fiber optic,33,95.0,40.25659824046921,Annual-contract offer
+638,1194-HVAIF,Capistrano Beach,High,Month-to-month,Credit card (automatic),Fiber optic,27,95.0,40.25659824046921,Free tech-support / security trial
+639,2475-MROZF,Murrieta,High,Month-to-month,Credit card (automatic),Fiber optic,30,95.0,40.25659824046921,Annual-contract offer
+640,5119-KEPFY,San Jose,High,Month-to-month,Bank transfer (automatic),Fiber optic,36,95.0,40.25659824046921,Free tech-support / security trial
+641,4391-LNRXK,Port Costa,High,Month-to-month,Bank transfer (automatic),Fiber optic,22,94.95,40.23541055718475,Annual-contract offer
+642,9714-EDSUC,Alviso,High,Month-to-month,Mailed check,Fiber optic,4,94.9,40.2142228739003,Annual-contract offer
+643,2359-KLTEK,Lookout,High,Month-to-month,Bank transfer (automatic),Fiber optic,41,94.9,40.2142228739003,Annual-contract offer
+644,7982-VCELR,Ramona,High,Month-to-month,Credit card (automatic),Fiber optic,36,94.8,40.17184750733138,Annual-contract offer
+645,6173-GOLSU,Oak View,High,Month-to-month,Credit card (automatic),Fiber optic,67,94.65,40.10828445747801,Free tech-support / security trial
+646,0848-ZGQIJ,Saratoga,High,Month-to-month,Bank transfer (automatic),Fiber optic,16,94.65,40.10828445747801,Annual-contract offer
+647,4070-OKWVH,Mira Loma,High,Month-to-month,Bank transfer (automatic),Fiber optic,52,94.6,40.08709677419355,Annual-contract offer
+648,7271-AJDTL,Sacramento,High,Month-to-month,Credit card (automatic),Fiber optic,55,94.45,40.023533724340176,Annual-contract offer
+649,2267-FPIMA,San Carlos,High,Month-to-month,Credit card (automatic),Fiber optic,50,94.4,40.00234604105572,Annual-contract offer
+650,0730-KOAVE,Redwood City,High,Month-to-month,Credit card (automatic),Fiber optic,30,94.3,39.959970674486804,Annual-contract offer
+651,5274-XHAKY,Compton,High,Month-to-month,Bank transfer (automatic),Fiber optic,41,94.3,39.959970674486804,Annual-contract offer
+652,7789-CRUVC,San Diego,High,Month-to-month,Credit card (automatic),Fiber optic,61,94.2,39.91759530791789,Annual-contract offer
+653,1346-PJWTK,Corona,High,Month-to-month,Credit card (automatic),Fiber optic,61,94.15,39.89640762463343,Annual-contract offer
+654,5334-JLAXU,French Camp,High,Month-to-month,Credit card (automatic),Fiber optic,60,94.1,39.87521994134897,Annual-contract offer
+655,6137-NICCO,Perris,High,Month-to-month,Mailed check,Fiber optic,6,94.05,39.854032258064514,Annual-contract offer
+656,2267-WTPYD,Granada Hills,High,Month-to-month,Credit card (automatic),Fiber optic,57,94.0,39.83284457478006,Annual-contract offer
+657,6833-JMZYP,Hesperia,High,Month-to-month,Credit card (automatic),Fiber optic,15,94.0,39.83284457478006,Annual-contract offer
+658,0111-KLBQG,Morongo Valley,High,Month-to-month,Mailed check,Fiber optic,32,93.95,39.8116568914956,Annual-contract offer
+659,1608-GMEWB,Stockton,High,Month-to-month,Bank transfer (automatic),Fiber optic,45,93.9,39.79046920821115,Free tech-support / security trial
+660,7268-IGMFD,Avila Beach,High,Month-to-month,Bank transfer (automatic),Fiber optic,18,93.9,39.79046920821115,Annual-contract offer
+661,5002-GCQFH,Hercules,High,Month-to-month,Bank transfer (automatic),Fiber optic,49,93.85,39.76928152492668,Annual-contract offer
+662,7852-LECYP,Los Angeles,High,Month-to-month,Credit card (automatic),Fiber optic,13,93.8,39.74809384164223,Annual-contract offer
+663,3316-UWXUY,Burbank,High,Month-to-month,Credit card (automatic),Fiber optic,50,93.5,39.62096774193549,Annual-contract offer
+664,6578-KRMAW,Planada,High,Month-to-month,Credit card (automatic),Fiber optic,32,93.4,39.578592375366576,Annual-contract offer
+665,1685-BQULA,La Quinta,High,Month-to-month,Bank transfer (automatic),Fiber optic,40,93.4,39.578592375366576,Annual-contract offer
+666,1485-YDHMM,San Ardo,High,Month-to-month,Bank transfer (automatic),Fiber optic,52,93.25,39.5150293255132,Annual-contract offer
+667,3144-KMTWZ,Whittier,High,Month-to-month,Bank transfer (automatic),Fiber optic,71,93.25,39.5150293255132,Annual-contract offer
+668,5482-VXSXJ,Tehama,High,Month-to-month,Mailed check,Fiber optic,22,93.2,39.493841642228745,Annual-contract offer
+669,5141-ZUVBH,Boron,High,Month-to-month,Bank transfer (automatic),Fiber optic,9,93.0,39.409090909090914,Annual-contract offer
+670,0943-ZQPXH,Vacaville,High,Month-to-month,Bank transfer (automatic),Fiber optic,44,92.95,39.387903225806454,Annual-contract offer
+671,2074-GUHPQ,Albion,High,Month-to-month,Credit card (automatic),Fiber optic,17,92.7,39.281964809384164,Annual-contract offer
+672,5977-CKHON,Roseville,High,Month-to-month,Bank transfer (automatic),Fiber optic,43,92.55,39.21840175953079,Annual-contract offer
+673,3466-RITXD,Twin Bridges,High,Month-to-month,Credit card (automatic),Fiber optic,26,92.4,39.15483870967742,Annual-contract offer
+674,2974-GGUXS,Granite Bay,High,Month-to-month,Credit card (automatic),Fiber optic,36,91.95,38.964149560117306,Annual-contract offer
+675,3717-LNXKW,Glenn,High,Month-to-month,Bank transfer (automatic),Fiber optic,38,91.7,38.858211143695016,Annual-contract offer
+676,6745-JEFZB,El Cajon,High,Month-to-month,Credit card (automatic),Fiber optic,35,91.5,38.773460410557185,Annual-contract offer
+677,9904-EHEVJ,Bethel Island,High,Month-to-month,Mailed check,Fiber optic,32,91.35,38.70989736070381,Annual-contract offer
+678,0365-TRTPY,Covina,High,Month-to-month,Bank transfer (automatic),Fiber optic,37,91.2,38.64633431085044,Annual-contract offer
+679,2573-GYRUU,San Miguel,High,Month-to-month,Credit card (automatic),Fiber optic,48,91.05,38.58277126099707,Annual-contract offer
+680,2378-HTWFW,Newman,High,Month-to-month,Credit card (automatic),Fiber optic,35,91.0,38.56158357771261,Annual-contract offer
+681,8563-OYMQY,Covina,High,Month-to-month,Credit card (automatic),Fiber optic,17,90.95,38.54039589442815,Annual-contract offer
+682,0112-QAWRZ,Palo Verde,High,Month-to-month,Bank transfer (automatic),Fiber optic,16,90.8,38.47683284457478,Annual-contract offer
+683,4137-BTIKL,Daggett,High,Month-to-month,Mailed check,Fiber optic,2,90.75,38.45564516129032,Annual-contract offer
+684,6794-HKIAJ,Redondo Beach,High,Month-to-month,Bank transfer (automatic),Fiber optic,62,90.7,38.43445747800587,Annual-contract offer
+685,0432-CAJZV,Onyx,High,Month-to-month,Mailed check,Fiber optic,3,90.7,38.43445747800587,Free tech-support / security trial
+686,3771-PZOBW,Solvang,High,Month-to-month,Credit card (automatic),Fiber optic,20,90.7,38.43445747800587,Annual-contract offer
+687,5325-UWTWJ,Berkeley,High,Month-to-month,Credit card (automatic),Fiber optic,31,90.55,38.37089442815249,Annual-contract offer
+688,6741-EGCBI,Hacienda Heights,High,Month-to-month,Credit card (automatic),Fiber optic,30,90.5,38.34970674486804,Annual-contract offer
+689,5131-PONJI,Upper Lake,High,Month-to-month,Credit card (automatic),Fiber optic,49,90.4,38.307331378299125,Annual-contract offer
+690,7449-HVPIV,Chula Vista,High,Month-to-month,Credit card (automatic),Fiber optic,55,90.4,38.307331378299125,Annual-contract offer
+691,8782-LKFPK,Beaumont,High,Month-to-month,Mailed check,Fiber optic,44,90.4,38.307331378299125,Annual-contract offer
+692,8212-DJRCH,Newbury Park,High,Month-to-month,Mailed check,Fiber optic,5,90.35,38.28614369501466,Annual-contract offer
+693,1173-NOEYG,Santa Margarita,High,Month-to-month,Bank transfer (automatic),Fiber optic,27,90.15,38.201392961876834,Annual-contract offer
+694,9921-QFQUL,Garden Valley,High,Month-to-month,Mailed check,Fiber optic,23,90.15,38.201392961876834,Annual-contract offer
+695,3161-GETRM,Soledad,High,Month-to-month,Credit card (automatic),Fiber optic,34,90.05,38.159017595307915,Annual-contract offer
+696,2139-FQHLM,Corona,High,Month-to-month,Mailed check,Fiber optic,19,89.95,38.116642228739,Annual-contract offer
+697,4811-JBUVU,Sherman Oaks,High,Month-to-month,Credit card (automatic),Fiber optic,30,89.9,38.09545454545455,Annual-contract offer
+698,8751-EDEKA,Rancho Santa Fe,High,Month-to-month,Credit card (automatic),Fiber optic,28,89.9,38.09545454545455,Annual-contract offer
+699,1215-FIGMP,Los Angeles,High,Month-to-month,Bank transfer (automatic),Fiber optic,60,89.9,38.09545454545455,Annual-contract offer
+700,7952-OBOYL,Upland,High,Month-to-month,Mailed check,Fiber optic,3,89.85,38.074266862170084,Annual-contract offer
+701,5886-VLQVU,Grand Terrace,High,Month-to-month,Bank transfer (automatic),Fiber optic,35,89.85,38.074266862170084,Annual-contract offer
+702,4462-CYWMH,Lindsay,High,Month-to-month,Bank transfer (automatic),Fiber optic,62,89.8,38.05307917888563,Annual-contract offer
+703,4402-FTBXC,Hopland,High,Month-to-month,Mailed check,Fiber optic,54,89.8,38.05307917888563,Annual-contract offer
+704,0058-EVZWM,Stockton,High,Month-to-month,Bank transfer (automatic),Fiber optic,55,89.8,38.05307917888563,Annual-contract offer
+705,1754-GKYPY,Carson,High,Month-to-month,Bank transfer (automatic),Fiber optic,22,89.75,38.03189149560117,Free tech-support / security trial
+706,1935-IMVBB,San Diego,High,Month-to-month,Mailed check,Fiber optic,56,89.7,38.01070381231672,Free tech-support / security trial
+707,9470-XCCEM,Torrance,High,Month-to-month,Bank transfer (automatic),Fiber optic,35,89.65,37.98951612903226,Annual-contract offer
+708,6897-UUBNU,North Hollywood,High,Month-to-month,Mailed check,Fiber optic,29,89.65,37.98951612903226,Annual-contract offer
+709,0929-PECLO,Klamath,High,Month-to-month,Bank transfer (automatic),Fiber optic,63,89.6,37.9683284457478,Annual-contract offer
+710,9350-VLHMB,Volcano,High,Month-to-month,Bank transfer (automatic),Fiber optic,67,89.55,37.94714076246334,Annual-contract offer
+711,0130-SXOUN,Glenhaven,High,Month-to-month,Credit card (automatic),Fiber optic,66,89.4,37.88357771260998,Annual-contract offer
+712,0829-XXPLX,Cutler,High,Month-to-month,Bank transfer (automatic),Fiber optic,20,89.4,37.88357771260998,Annual-contract offer
+713,5136-GFPMB,Spring Valley,High,Month-to-month,Credit card (automatic),Fiber optic,54,89.4,37.88357771260998,Annual-contract offer
+714,6233-HXJMX,Alpine,High,Month-to-month,Credit card (automatic),Fiber optic,45,89.3,37.84120234604106,Annual-contract offer
+715,7251-XFOIL,Coulterville,High,Month-to-month,Mailed check,Fiber optic,61,89.2,37.798826979472146,Annual-contract offer
+716,5575-TPIZQ,Buellton,High,Month-to-month,Credit card (automatic),Fiber optic,46,89.15,37.77763929618769,Annual-contract offer
+717,5626-MGTUK,Chatsworth,High,Month-to-month,Bank transfer (automatic),Fiber optic,20,89.1,37.75645161290323,Annual-contract offer
+718,1452-KIOVK,Los Angeles,High,Month-to-month,Credit card (automatic),Fiber optic,22,89.1,37.75645161290323,Annual-contract offer
+719,7508-SMHXL,San Francisco,High,Month-to-month,Credit card (automatic),Fiber optic,15,89.0,37.714076246334315,Annual-contract offer
+720,0581-MDMPW,San Jose,High,Month-to-month,Credit card (automatic),Fiber optic,24,88.95,37.692888563049856,Annual-contract offer
+721,4636-JGAAI,San Jose,High,Month-to-month,Mailed check,Fiber optic,34,88.85,37.65051319648094,Annual-contract offer
+722,1169-WCVAK,Fresno,High,Month-to-month,Credit card (automatic),Fiber optic,19,88.8,37.629325513196484,Annual-contract offer
+723,1658-XUHBX,Modesto,High,Month-to-month,Credit card (automatic),Fiber optic,59,88.75,37.608137829912025,Annual-contract offer
+724,9777-WJJPR,Sacramento,High,Month-to-month,Credit card (automatic),Fiber optic,31,88.65,37.56576246334311,Annual-contract offer
+725,5846-QFDFI,Pine Valley,High,Month-to-month,Credit card (automatic),Fiber optic,33,88.6,37.54457478005865,Annual-contract offer
+726,9626-VFRGG,Susanville,High,Month-to-month,Bank transfer (automatic),Fiber optic,41,88.5,37.502199413489734,Annual-contract offer
+727,2811-POVEX,Live Oak,High,Month-to-month,Bank transfer (automatic),Fiber optic,23,88.45,37.48101173020528,Annual-contract offer
+728,4526-ZJJTM,San Mateo,High,Month-to-month,Bank transfer (automatic),Fiber optic,25,88.4,37.45982404692082,Annual-contract offer
+729,4633-MKHYU,San Diego,High,Month-to-month,Mailed check,Fiber optic,9,88.4,37.45982404692082,Free tech-support / security trial
+730,9688-YGXVR,Salida,High,Month-to-month,Credit card (automatic),Fiber optic,44,88.15,37.35388563049854,Annual-contract offer
+731,9741-YLNTD,Greenfield,High,Month-to-month,Bank transfer (automatic),Fiber optic,6,87.95,37.26913489736071,Annual-contract offer
+732,4660-IRIBM,Crows Landing,High,Month-to-month,Mailed check,Fiber optic,18,87.9,37.24794721407625,Annual-contract offer
+733,5294-DMSFH,Torrance,High,Month-to-month,Credit card (automatic),Fiber optic,29,87.8,37.20557184750733,Free tech-support / security trial
+734,9529-OFXHY,Elk Creek,High,Month-to-month,Bank transfer (automatic),Fiber optic,15,87.75,37.18438416422288,Annual-contract offer
+735,7241-AJHFS,Hollister,High,Month-to-month,Bank transfer (automatic),Fiber optic,32,87.65,37.142008797653965,Annual-contract offer
+736,5240-CAOYT,Oak View,High,Month-to-month,Bank transfer (automatic),Fiber optic,57,87.55,37.099633431085046,Annual-contract offer
+737,0428-IKYCP,Sonora,High,Month-to-month,Bank transfer (automatic),Fiber optic,22,87.0,36.86656891495601,Annual-contract offer
+738,0744-GKNGE,Inglewood,High,Month-to-month,Bank transfer (automatic),Fiber optic,64,86.8,36.78181818181818,Annual-contract offer
+739,8404-FYDIB,Los Angeles,High,Month-to-month,Credit card (automatic),Fiber optic,26,86.65,36.71825513196481,Annual-contract offer
+740,7658-UYUQS,Fullerton,High,Month-to-month,Bank transfer (automatic),Fiber optic,21,86.55,36.67587976539589,Annual-contract offer
+741,0141-YEAYS,Lone Pine,High,Month-to-month,Bank transfer (automatic),Fiber optic,27,86.45,36.63350439882698,Annual-contract offer
+742,0292-WEGCH,Death Valley,High,Month-to-month,Electronic check,DSL,54,86.2,36.527565982404695,Auto-pay switch credit
+743,2716-GFZOR,Raymond,High,Month-to-month,Credit card (automatic),Fiber optic,43,86.1,36.485190615835776,Annual-contract offer
+744,1212-GLHMD,San Joaquin,High,Month-to-month,Mailed check,Fiber optic,3,86.05,36.46400293255132,Annual-contract offer
+745,3452-ABWRL,San Jose,High,Month-to-month,Credit card (automatic),Fiber optic,47,86.05,36.46400293255132,Free tech-support / security trial
+746,5433-KYGHE,Avila Beach,High,Month-to-month,Mailed check,Fiber optic,14,86.0,36.442815249266864,Annual-contract offer
+747,8132-YPVBX,Salinas,High,Month-to-month,Mailed check,Fiber optic,6,85.95,36.421627565982405,Annual-contract offer
+748,7621-VPNET,Arcadia,High,Month-to-month,Credit card (automatic),Fiber optic,42,85.9,36.40043988269795,Annual-contract offer
+749,5201-USSQZ,Monte Rio,High,Month-to-month,Credit card (automatic),Fiber optic,26,85.9,36.40043988269795,Annual-contract offer
+750,0118-JPNOY,Le Grand,High,Month-to-month,Credit card (automatic),Fiber optic,26,85.8,36.35806451612903,Annual-contract offer
+751,0689-DSXGL,Yreka,High,Month-to-month,Bank transfer (automatic),Fiber optic,52,85.8,36.35806451612903,Annual-contract offer
+752,0869-PAPRP,Pixley,High,Month-to-month,Credit card (automatic),Fiber optic,26,85.7,36.31568914956012,Annual-contract offer
+753,3916-NRPAP,Escalon,High,Month-to-month,Credit card (automatic),Fiber optic,3,85.7,36.31568914956012,Annual-contract offer
+754,1492-QGCLU,San Diego,High,Month-to-month,Electronic check,DSL,53,85.7,36.31568914956012,Auto-pay switch credit
+755,6563-VNPMN,Sylmar,High,Month-to-month,Bank transfer (automatic),Fiber optic,45,85.7,36.31568914956012,Annual-contract offer
+756,7994-UYIVZ,Miramonte,High,Month-to-month,Bank transfer (automatic),Fiber optic,8,85.65,36.29450146627566,Free tech-support / security trial
+757,9944-AEXBM,Casmalia,High,Month-to-month,Bank transfer (automatic),Fiber optic,32,85.65,36.29450146627566,Free tech-support / security trial
+758,5018-GWURO,Novato,High,Month-to-month,Bank transfer (automatic),Fiber optic,56,85.6,36.2733137829912,Free tech-support / security trial
+759,0913-XWSCN,Sun City,High,Month-to-month,Bank transfer (automatic),Fiber optic,55,85.5,36.23093841642229,Free tech-support / security trial
+760,1170-SASML,Desert Hot Springs,High,Month-to-month,Bank transfer (automatic),Fiber optic,69,85.4,36.18856304985338,Annual-contract offer
+761,1845-CSBRZ,Pomona,High,Month-to-month,Bank transfer (automatic),Fiber optic,22,85.35,36.16737536656891,Free tech-support / security trial
+762,2135-DQWAQ,Santa Barbara,High,Month-to-month,Mailed check,Fiber optic,5,85.3,36.14618768328446,Annual-contract offer
+763,0419-YAAPX,Grass Valley,High,Month-to-month,Credit card (automatic),Fiber optic,49,85.3,36.14618768328446,Annual-contract offer
+764,2959-FENLU,Los Gatos,High,Month-to-month,Credit card (automatic),Fiber optic,9,85.3,36.14618768328446,Annual-contract offer
+765,0666-UXTJO,Morongo Valley,High,Month-to-month,Credit card (automatic),Fiber optic,34,85.2,36.10381231671555,Annual-contract offer
+766,9445-ZUEQE,Buena Park,High,Month-to-month,Credit card (automatic),Fiber optic,27,85.2,36.10381231671555,Annual-contract offer
+767,4536-PLEQY,Los Angeles,High,Month-to-month,Credit card (automatic),Fiber optic,12,85.05,36.04024926686217,Annual-contract offer
+768,9121-PHQSR,Stratford,High,Month-to-month,Credit card (automatic),Fiber optic,16,85.05,36.04024926686217,Free tech-support / security trial
+769,6473-ULUHT,San Diego,High,Month-to-month,Electronic check,DSL,16,84.9,35.976686217008805,Auto-pay switch credit
+770,3865-ZYKAD,Sacramento,High,Month-to-month,Credit card (automatic),Fiber optic,69,84.9,35.976686217008805,Annual-contract offer
+771,3737-XBQDD,Mount Laguna,High,Month-to-month,Bank transfer (automatic),Fiber optic,24,84.85,35.95549853372434,Annual-contract offer
+772,3572-UOLYZ,San Jose,High,Month-to-month,Bank transfer (automatic),Fiber optic,46,84.8,35.934310850439886,Annual-contract offer
+773,7398-LXGYX,Pioneertown,High,Month-to-month,Credit card (automatic),Fiber optic,44,84.8,35.934310850439886,Annual-contract offer
+774,2455-USLMV,Redlands,High,Month-to-month,Credit card (automatic),Fiber optic,31,84.75,35.913123167155426,Annual-contract offer
+775,3196-NVXLZ,Orange Cove,High,Month-to-month,Mailed check,Fiber optic,25,84.6,35.849560117302055,Free tech-support / security trial
+776,8868-GAGIO,Sunnyvale,High,Month-to-month,Mailed check,Fiber optic,45,84.55,35.828372434017595,Annual-contract offer
+777,7299-GNVPL,El Portal,High,Month-to-month,Mailed check,Fiber optic,23,84.4,35.764809384164224,Annual-contract offer
+778,5609-IMCGG,Suisun City,High,Month-to-month,Credit card (automatic),Fiber optic,15,84.35,35.743621700879764,Annual-contract offer
+779,5950-AAAGJ,Playa Del Rey,High,Month-to-month,Bank transfer (automatic),Fiber optic,18,84.3,35.722434017595305,Free tech-support / security trial
+780,0215-BQKGS,Garden Grove,High,Month-to-month,Credit card (automatic),Fiber optic,30,84.3,35.722434017595305,Annual-contract offer
+781,4993-JCRGJ,Holtville,High,Month-to-month,Mailed check,Fiber optic,26,84.3,35.722434017595305,Annual-contract offer
+782,0239-OXEXL,Oakland,High,Month-to-month,Mailed check,Fiber optic,46,84.25,35.70124633431085,Annual-contract offer
+783,9167-APMXZ,Long Beach,High,Month-to-month,Bank transfer (automatic),Fiber optic,22,84.15,35.65887096774194,Free tech-support / security trial
+784,7803-XOCCZ,Anza,High,Month-to-month,Bank transfer (automatic),Fiber optic,52,84.05,35.61649560117302,Annual-contract offer
+785,3192-LNKRK,San Joaquin,High,Month-to-month,Mailed check,Fiber optic,34,84.05,35.61649560117302,Annual-contract offer
+786,0410-IPFTY,Long Beach,High,Month-to-month,Bank transfer (automatic),Fiber optic,31,83.85,35.53174486803519,Annual-contract offer
+787,9812-GHVRI,Clements,High,Month-to-month,Bank transfer (automatic),Fiber optic,40,83.85,35.53174486803519,Free tech-support / security trial
+788,4833-QTJNO,Coulterville,High,Month-to-month,Bank transfer (automatic),Fiber optic,67,83.85,35.53174486803519,Annual-contract offer
+789,0822-QGCXA,Los Angeles,High,Month-to-month,Electronic check,DSL,27,83.85,35.53174486803519,Auto-pay switch credit
+790,8705-DWKTI,Gasquet,High,Month-to-month,Credit card (automatic),Fiber optic,52,83.8,35.51055718475073,Annual-contract offer
+791,6407-UTSLV,Compton,High,Month-to-month,Bank transfer (automatic),Fiber optic,2,83.8,35.51055718475073,Annual-contract offer
+792,5060-TQUQN,Rancho Cucamonga,High,Month-to-month,Bank transfer (automatic),Fiber optic,30,83.55,35.40461876832845,Annual-contract offer
+793,2792-LSHWX,Fremont,High,Month-to-month,Mailed check,Fiber optic,1,83.4,35.341055718475076,Annual-contract offer
+794,5076-YVXCM,Tupman,High,Month-to-month,Bank transfer (automatic),Fiber optic,51,83.4,35.341055718475076,Free tech-support / security trial
+795,7989-VCQOH,Auberry,High,Month-to-month,Electronic check,DSL,18,83.25,35.277492668621704,Auto-pay switch credit
+796,9274-UARKJ,Modesto,High,Month-to-month,Bank transfer (automatic),Fiber optic,15,83.2,35.256304985337245,Annual-contract offer
+797,6633-SYEUS,San Diego,High,Month-to-month,Bank transfer (automatic),Fiber optic,23,83.2,35.256304985337245,Annual-contract offer
+798,8714-CTZJW,Pilot Hill,High,Month-to-month,Credit card (automatic),Fiber optic,4,82.85,35.10799120234604,Annual-contract offer
+799,2739-CACDQ,La Jolla,High,Month-to-month,Credit card (automatic),Fiber optic,17,82.65,35.02324046920821,Annual-contract offer
+800,0641-EVBOJ,Coarsegold,High,Month-to-month,Mailed check,Fiber optic,3,82.3,34.87492668621701,Annual-contract offer
+801,4767-HZZHQ,Redondo Beach,High,Month-to-month,Bank transfer (automatic),Fiber optic,30,82.05,34.76898826979472,Annual-contract offer
+802,0620-DLSLK,Pasadena,High,Month-to-month,Mailed check,Fiber optic,13,81.9,34.705425219941354,Free tech-support / security trial
+803,2240-HSJQD,La Mesa,High,Month-to-month,Mailed check,Fiber optic,38,81.85,34.68423753665689,Annual-contract offer
+804,0621-HJWXJ,Irvine,High,Month-to-month,Bank transfer (automatic),Fiber optic,63,81.55,34.557111436950144,Annual-contract offer
+805,9050-IKDZA,Clovis,High,Month-to-month,Mailed check,Fiber optic,2,81.5,34.53592375366569,Free tech-support / security trial
+806,7776-QGYJC,Shasta Lake,High,Month-to-month,Bank transfer (automatic),Fiber optic,39,81.5,34.53592375366569,Annual-contract offer
+807,2826-UWHIS,Sequoia National Park,High,Month-to-month,Bank transfer (automatic),Fiber optic,45,81.4,34.49354838709678,Annual-contract offer
+808,2669-QVCRG,Forest Ranch,High,Month-to-month,Credit card (automatic),Fiber optic,41,81.3,34.45117302052786,Annual-contract offer
+809,6259-WJQLC,Pacifica,High,Month-to-month,Credit card (automatic),Fiber optic,32,81.1,34.36642228739003,Annual-contract offer
+810,7929-DMBCV,Arroyo Grande,High,Month-to-month,Mailed check,Fiber optic,20,81.0,34.32404692082112,Annual-contract offer
+811,4138-NAXED,Joshua Tree,High,Month-to-month,Bank transfer (automatic),Fiber optic,51,81.0,34.32404692082112,Annual-contract offer
+812,6551-GNYDG,Long Beach,High,Month-to-month,Bank transfer (automatic),Fiber optic,14,80.9,34.281671554252206,Free tech-support / security trial
+813,3842-QTGDL,Walnut Creek,High,Month-to-month,Bank transfer (automatic),Fiber optic,16,80.75,34.21810850439883,Annual-contract offer
+814,6729-GDNGC,Westport,High,Month-to-month,Bank transfer (automatic),Fiber optic,20,80.7,34.196920821114375,Free tech-support / security trial
+815,7824-PANSQ,Mammoth Lakes,High,Month-to-month,Bank transfer (automatic),Fiber optic,58,80.65,34.175733137829916,Annual-contract offer
+816,5206-XZZQI,Orange,High,Month-to-month,Mailed check,Fiber optic,53,80.6,34.154545454545456,Annual-contract offer
+817,3130-ICDUP,Hercules,High,Month-to-month,Credit card (automatic),Fiber optic,2,80.55,34.133357771261,Annual-contract offer
+818,1384-RCUXW,French Gulch,High,Month-to-month,Mailed check,Fiber optic,16,80.55,34.133357771261,Annual-contract offer
+819,2911-WDXMV,Fontana,High,Month-to-month,Credit card (automatic),Fiber optic,18,80.55,34.133357771261,Annual-contract offer
+820,8490-BXHEO,Lucerne Valley,High,Month-to-month,Credit card (automatic),Fiber optic,18,80.55,34.133357771261,Annual-contract offer
+821,5453-AXEPF,San Jose,High,Month-to-month,Bank transfer (automatic),Fiber optic,17,80.5,34.11217008797654,Annual-contract offer
+822,3865-QBWSJ,Courtland,High,Month-to-month,Mailed check,Fiber optic,38,80.45,34.090982404692085,Annual-contract offer
+823,6952-OMNWB,Creston,High,Month-to-month,Credit card (automatic),Fiber optic,68,80.35,34.048607038123166,Annual-contract offer
+824,5599-HVLTW,Oakland,High,Month-to-month,Bank transfer (automatic),Fiber optic,14,80.35,34.048607038123166,Annual-contract offer
+825,2674-MIAHT,Blocksburg,High,Month-to-month,Mailed check,Fiber optic,4,80.3,34.027419354838706,Annual-contract offer
+826,2796-UUZZO,Redding,High,Month-to-month,Credit card (automatic),Fiber optic,63,80.3,34.027419354838706,Annual-contract offer
+827,9696-RMYBA,Los Angeles,High,Month-to-month,Mailed check,Fiber optic,5,80.1,33.942668621700875,Free tech-support / security trial
+828,7129-CAKJW,Fresno,High,Month-to-month,Bank transfer (automatic),Fiber optic,17,80.05,33.92148093841642,Annual-contract offer
+829,8544-GOQSH,Pacoima,High,Month-to-month,Credit card (automatic),Fiber optic,14,80.05,33.92148093841642,Annual-contract offer
+830,9500-LTVBP,Rancho Palos Verdes,High,Month-to-month,Credit card (automatic),Fiber optic,35,80.05,33.92148093841642,Annual-contract offer
+831,6496-JDSSB,Oak Park,High,Month-to-month,Bank transfer (automatic),Fiber optic,8,80.0,33.90029325513196,Free tech-support / security trial
+832,8212-CRQXP,Alviso,High,Month-to-month,Credit card (automatic),Fiber optic,22,80.0,33.90029325513196,Free tech-support / security trial
+833,7356-IWLFW,Weott,High,Month-to-month,Bank transfer (automatic),Fiber optic,46,80.0,33.90029325513196,Annual-contract offer
+834,1346-UFHAX,Woodbridge,High,Month-to-month,Credit card (automatic),Fiber optic,13,80.0,33.90029325513196,Annual-contract offer
+835,2187-PKZAY,Stevinson,High,Month-to-month,Bank transfer (automatic),Fiber optic,12,79.95,33.87910557184751,Free tech-support / security trial
+836,4828-FAZPK,Inglewood,High,Month-to-month,Credit card (automatic),Fiber optic,16,79.95,33.87910557184751,Annual-contract offer
+837,7567-ECMCM,Danville,High,Month-to-month,Credit card (automatic),Fiber optic,24,79.85,33.83673020527859,Free tech-support / security trial
+838,7410-OIEDU,Culver City,High,Month-to-month,Mailed check,Fiber optic,10,79.85,33.83673020527859,Annual-contract offer
+839,5243-SAOTC,Bonsall,High,Month-to-month,Bank transfer (automatic),Fiber optic,54,79.85,33.83673020527859,Annual-contract offer
+840,1867-TJHTS,Sacramento,High,Month-to-month,Bank transfer (automatic),Fiber optic,58,79.8,33.81554252199413,Annual-contract offer
+841,2203-GHNWN,Julian,High,Month-to-month,Mailed check,Fiber optic,24,79.65,33.75197947214077,Annual-contract offer
+842,2694-CIUMO,Los Angeles,High,Month-to-month,Credit card (automatic),Fiber optic,12,79.55,33.70960410557185,Annual-contract offer
+843,6416-YJTTB,Downieville,High,Month-to-month,Bank transfer (automatic),Fiber optic,11,79.5,33.68841642228739,Annual-contract offer
+844,1307-TVUFB,Santa Ynez,High,Month-to-month,Bank transfer (automatic),Fiber optic,42,79.35,33.62485337243402,Annual-contract offer
+845,2070-XYMFH,Long Beach,High,Month-to-month,Mailed check,Fiber optic,23,79.35,33.62485337243402,Annual-contract offer
+846,6985-HAYWX,Hughson,High,Month-to-month,Bank transfer (automatic),Fiber optic,26,79.3,33.60366568914956,Annual-contract offer
+847,9029-FEGVJ,Yosemite National Park,High,Month-to-month,Mailed check,Fiber optic,32,79.3,33.60366568914956,Annual-contract offer
+848,3128-YOVTD,Forbestown,High,Month-to-month,Bank transfer (automatic),Fiber optic,51,79.15,33.540102639296194,Annual-contract offer
+849,2254-DLXRI,Burbank,High,Month-to-month,Mailed check,Fiber optic,1,79.15,33.540102639296194,Annual-contract offer
+850,5271-DBYSJ,Berkeley,High,Month-to-month,Credit card (automatic),Fiber optic,11,79.15,33.540102639296194,Free tech-support / security trial
+851,6288-LBEAR,Yountville,High,Month-to-month,Mailed check,Fiber optic,23,79.1,33.51891495601173,Annual-contract offer
+852,3088-LHEFH,Pollock Pines,High,Month-to-month,Bank transfer (automatic),Fiber optic,11,79.0,33.476539589442815,Annual-contract offer
+853,6538-POCHL,Mountain Center,High,Month-to-month,Credit card (automatic),Fiber optic,33,79.0,33.476539589442815,Annual-contract offer
+854,3855-ONCAR,Arcadia,High,Month-to-month,Mailed check,Fiber optic,4,78.9,33.4341642228739,Free tech-support / security trial
+855,5175-WLYXL,Lone Pine,High,Month-to-month,Mailed check,Fiber optic,22,78.85,33.412976539589444,Annual-contract offer
+856,2190-BCXEC,Death Valley,High,Month-to-month,Credit card (automatic),Fiber optic,40,78.85,33.412976539589444,Annual-contract offer
+857,2971-SGAFL,Millbrae,High,Month-to-month,Electronic check,DSL,13,78.75,33.37060117302053,Auto-pay switch credit
+858,6175-IRFIT,Bangor,High,Month-to-month,Mailed check,Fiber optic,5,78.75,33.37060117302053,Free tech-support / security trial
+859,8456-QDAVC,Winterhaven,High,Month-to-month,Bank transfer (automatic),Fiber optic,19,78.7,33.34941348973607,Free tech-support / security trial
+860,4059-IIEBK,Ojai,High,Month-to-month,Bank transfer (automatic),Fiber optic,7,78.55,33.2858504398827,Annual-contract offer
+861,2272-UOINI,Rancho Cucamonga,High,Month-to-month,Electronic check,DSL,7,78.5,33.26466275659824,Auto-pay switch credit
+862,7018-WBJNK,San Fernando,High,Month-to-month,Credit card (automatic),Fiber optic,13,78.3,33.17991202346041,Free tech-support / security trial
+863,5606-AMZBO,Rosamond,High,Month-to-month,Credit card (automatic),Fiber optic,10,78.15,33.11634897360704,Annual-contract offer
+864,7072-MBHEV,Edwards,High,Month-to-month,Credit card (automatic),Fiber optic,11,78.1,33.09516129032258,Annual-contract offer
+865,8981-FJGLA,Hemet,High,Month-to-month,Mailed check,Fiber optic,11,78.0,33.05278592375367,Annual-contract offer
+866,5419-JKZNQ,La Mesa,High,Month-to-month,Mailed check,Fiber optic,30,77.9,33.010410557184755,Free tech-support / security trial
+867,3537-HPKQT,Mentone,High,Month-to-month,Credit card (automatic),Fiber optic,55,77.75,32.94684750733138,Annual-contract offer
+868,8543-MSDMF,Coachella,High,Month-to-month,Electronic check,DSL,3,77.4,32.79853372434018,Auto-pay switch credit
+869,8023-QHAIO,Corona,High,Month-to-month,Bank transfer (automatic),Fiber optic,56,76.85,32.56546920821114,Annual-contract offer
+870,2305-MRGLV,Klamath River,High,Month-to-month,Bank transfer (automatic),Fiber optic,28,76.55,32.4383431085044,Annual-contract offer
+871,4080-IIARD,Los Angeles,High,Month-to-month,Electronic check,DSL,13,76.2,32.290029325513196,Auto-pay switch credit
+872,3780-DDGSE,Shoshone,High,Month-to-month,Electronic check,DSL,35,76.05,32.226466275659824,Auto-pay switch credit
+873,2476-YGEFM,Clovis,High,Month-to-month,Credit card (automatic),Fiber optic,29,76.0,32.205278592375365,Free tech-support / security trial
+874,6959-GQEGV,Canoga Park,High,Month-to-month,Electronic check,DSL,45,75.95,32.18409090909091,Auto-pay switch credit
+875,5035-BVCXS,Loyalton,High,Month-to-month,Mailed check,Fiber optic,11,75.9,32.16290322580645,Annual-contract offer
+876,3583-KRKMD,San Diego,High,Month-to-month,Bank transfer (automatic),Fiber optic,18,75.9,32.16290322580645,Annual-contract offer
+877,9800-ONTFE,Brooks,High,Month-to-month,Bank transfer (automatic),Fiber optic,22,75.8,32.120527859237534,Free tech-support / security trial
+878,0064-YIJGF,Yermo,High,Month-to-month,Bank transfer (automatic),Fiber optic,27,75.75,32.09934017595308,Free tech-support / security trial
+879,5652-MSDEY,Sutter Creek,High,Month-to-month,Mailed check,Fiber optic,10,75.75,32.09934017595308,Free tech-support / security trial
+880,4431-EDMIQ,Sugarloaf,High,Month-to-month,Electronic check,DSL,7,75.7,32.07815249266862,Auto-pay switch credit
+881,9943-VSZUV,Alamo,High,Month-to-month,Mailed check,Fiber optic,67,75.7,32.07815249266862,Free tech-support / security trial
+882,6034-YMTOB,Arcadia,High,Month-to-month,Mailed check,Fiber optic,5,75.65,32.05696480938417,Annual-contract offer
+883,4360-PNRQB,Yucca Valley,High,Month-to-month,Bank transfer (automatic),Fiber optic,18,75.6,32.0357771260997,Free tech-support / security trial
+884,7020-OZKXZ,Vista,High,Month-to-month,Credit card (automatic),Fiber optic,9,75.5,31.993401759530794,Annual-contract offer
+885,0817-HSUSE,Altadena,High,Month-to-month,Electronic check,DSL,1,75.5,31.993401759530794,Auto-pay switch credit
+886,3522-CDKHF,Stockton,High,Month-to-month,Bank transfer (automatic),Fiber optic,32,75.5,31.993401759530794,Annual-contract offer
+887,2452-SNHFZ,Elk Creek,High,Month-to-month,Credit card (automatic),Fiber optic,47,75.45,31.972214076246335,Annual-contract offer
+888,3956-CJUST,San Francisco,High,Month-to-month,Bank transfer (automatic),Fiber optic,23,75.4,31.95102639296188,Annual-contract offer
+889,3733-LSYCE,Samoa,High,Month-to-month,Bank transfer (automatic),Fiber optic,15,75.35,31.92983870967742,Annual-contract offer
+890,2842-BCQGE,San Diego,High,Month-to-month,Credit card (automatic),Fiber optic,43,75.35,31.92983870967742,Free tech-support / security trial
+891,1746-TGTWV,Whittier,High,Month-to-month,Credit card (automatic),Fiber optic,1,75.35,31.92983870967742,Annual-contract offer
+892,1228-ZLNBX,Farmington,High,Month-to-month,Mailed check,Fiber optic,21,75.3,31.908651026392963,Free tech-support / security trial
+893,3014-WJKSM,San Luis Obispo,High,Month-to-month,Credit card (automatic),Fiber optic,29,75.3,31.908651026392963,Annual-contract offer
+894,5122-CYFXA,Beverly Hills,High,Month-to-month,Electronic check,DSL,3,75.3,31.908651026392963,Auto-pay switch credit
+895,5934-TSSAU,Landers,High,Month-to-month,Credit card (automatic),Fiber optic,23,75.3,31.908651026392963,Annual-contract offer
+896,0196-JTUQI,Clarksburg,High,Month-to-month,Credit card (automatic),Fiber optic,9,75.2,31.866275659824048,Free tech-support / security trial
+897,2460-NGXBJ,Stockton,High,Month-to-month,Credit card (automatic),Fiber optic,11,75.2,31.866275659824048,Free tech-support / security trial
+898,5146-CBVOE,San Francisco,High,Month-to-month,Bank transfer (automatic),Fiber optic,16,75.1,31.82390029325513,Annual-contract offer
+899,7993-NQLJE,Glenn,High,Month-to-month,Mailed check,Fiber optic,15,75.1,31.82390029325513,Annual-contract offer
+900,3966-HRMZA,Bishop,High,Month-to-month,Mailed check,Fiber optic,3,75.05,31.802712609970673,Annual-contract offer
+901,7611-YKYTC,Burson,High,Month-to-month,Bank transfer (automatic),Fiber optic,22,75.0,31.781524926686217,Annual-contract offer
+902,9552-TGUZV,Upland,High,Month-to-month,Mailed check,Fiber optic,8,75.0,31.781524926686217,Annual-contract offer
+903,7850-VWJUU,Lakewood,High,Month-to-month,Bank transfer (automatic),Fiber optic,23,75.0,31.781524926686217,Annual-contract offer
+904,4948-WBBKL,Dunnigan,High,Month-to-month,Bank transfer (automatic),Fiber optic,36,74.9,31.739149560117305,Free tech-support / security trial
+905,6856-RAURS,Rio Oso,High,Month-to-month,Mailed check,Fiber optic,2,74.9,31.739149560117305,Free tech-support / security trial
+906,4826-TZEVA,O Neals,High,Month-to-month,Credit card (automatic),Fiber optic,40,74.8,31.696774193548386,Annual-contract offer
+907,6572-ADKRS,Los Angeles,High,Month-to-month,Credit card (automatic),Fiber optic,46,74.8,31.696774193548386,Annual-contract offer
+908,0191-ZHSKZ,Hawthorne,High,Month-to-month,Electronic check,DSL,30,74.75,31.67558651026393,Auto-pay switch credit
+909,4546-FOKWR,Los Gatos,High,Month-to-month,Credit card (automatic),Fiber optic,16,74.75,31.67558651026393,Free tech-support / security trial
+910,2800-VEQXM,Lebec,High,Month-to-month,Mailed check,Fiber optic,3,74.75,31.67558651026393,Annual-contract offer
+911,3411-WLRSQ,Los Angeles,High,Month-to-month,Bank transfer (automatic),Fiber optic,3,74.6,31.612023460410555,Annual-contract offer
+912,1866-OBPNR,Sacramento,High,Month-to-month,Credit card (automatic),Fiber optic,1,74.6,31.612023460410555,Annual-contract offer
+913,5405-ZMYXQ,Los Angeles,High,Month-to-month,Credit card (automatic),Fiber optic,8,74.6,31.612023460410555,Free tech-support / security trial
+914,3452-SRFEG,La Verne,High,Month-to-month,Bank transfer (automatic),Fiber optic,49,74.6,31.612023460410555,Free tech-support / security trial
+915,2985-JUUBZ,Dulzura,High,Month-to-month,Electronic check,DSL,40,74.55,31.5908357771261,Auto-pay switch credit
+916,5839-SUYVZ,Orange,High,Month-to-month,Credit card (automatic),Fiber optic,16,74.55,31.5908357771261,Annual-contract offer
+917,3703-KBKZP,Standish,High,Month-to-month,Bank transfer (automatic),Fiber optic,16,74.45,31.548460410557187,Free tech-support / security trial
+918,9398-MMQTO,Borrego Springs,High,Month-to-month,Credit card (automatic),Fiber optic,3,74.45,31.548460410557187,Annual-contract offer
+919,0187-WZNAB,Del Rey,High,Month-to-month,Mailed check,Fiber optic,27,74.4,31.52727272727273,Annual-contract offer
+920,4450-MDZFX,Monrovia,High,Month-to-month,Bank transfer (automatic),Fiber optic,60,74.35,31.506085043988268,Free tech-support / security trial
+921,4343-EJVQB,Mariposa,High,Month-to-month,Mailed check,Fiber optic,7,74.35,31.506085043988268,Annual-contract offer
+922,2468-SJFLM,Biggs,High,Month-to-month,Mailed check,Fiber optic,1,74.3,31.484897360703812,Annual-contract offer
+923,5201-FRKKS,Winnetka,High,Month-to-month,Bank transfer (automatic),Fiber optic,25,74.3,31.484897360703812,Annual-contract offer
+924,3094-JOJAI,Maxwell,High,Month-to-month,Mailed check,Fiber optic,18,74.15,31.421334310850444,Free tech-support / security trial
+925,7077-XJMET,Alta,High,Month-to-month,Electronic check,DSL,12,74.15,31.421334310850444,Auto-pay switch credit
+926,4480-QQRHC,Hydesville,High,Month-to-month,Bank transfer (automatic),Fiber optic,8,74.05,31.378958944281525,Annual-contract offer
+927,5188-HGMLP,Middletown,High,Month-to-month,Bank transfer (automatic),Fiber optic,54,74.0,31.35777126099707,Free tech-support / security trial
+928,8873-GLDMH,Courtland,High,Month-to-month,Mailed check,Fiber optic,6,73.85,31.294208211143694,Free tech-support / security trial
+929,3055-OYMSE,Saratoga,High,Month-to-month,Credit card (automatic),Fiber optic,53,73.8,31.273020527859238,Annual-contract offer
+930,4860-IJUDE,Ripon,High,Month-to-month,Credit card (automatic),Fiber optic,13,73.75,31.251832844574782,Annual-contract offer
+931,8617-ENBDS,Helendale,High,Month-to-month,Credit card (automatic),Fiber optic,3,73.6,31.188269794721407,Annual-contract offer
+932,5921-NGYRH,Stonyford,High,Month-to-month,Mailed check,Fiber optic,64,73.55,31.16708211143695,Annual-contract offer
+933,6360-SVNWV,Big Creek,High,Month-to-month,Credit card (automatic),Fiber optic,31,73.55,31.16708211143695,Annual-contract offer
+934,8224-DWCKX,Burlingame,High,Month-to-month,Credit card (automatic),Fiber optic,12,73.3,31.061143695014664,Free tech-support / security trial
+935,7916-VCCPB,Parker Dam,High,Month-to-month,Bank transfer (automatic),Fiber optic,16,73.25,31.039956011730204,Annual-contract offer
+936,8149-AIQCG,Redondo Beach,High,Month-to-month,Credit card (automatic),Fiber optic,39,73.15,30.997580645161293,Free tech-support / security trial
+937,5949-HGVJL,Mccloud,High,Month-to-month,Electronic check,DSL,26,73.05,30.955205278592373,Auto-pay switch credit
+938,7693-QPEFS,Davenport,High,Month-to-month,Bank transfer (automatic),Fiber optic,52,72.95,30.91282991202346,Free tech-support / security trial
+939,7128-GGCNO,Laguna Hills,High,Month-to-month,Bank transfer (automatic),Fiber optic,46,72.8,30.849266862170087,Free tech-support / security trial
+940,5924-IFQTT,Crescent Mills,High,Month-to-month,Electronic check,DSL,13,72.8,30.849266862170087,Auto-pay switch credit
+941,3295-YVUSR,Glendale,High,Month-to-month,Mailed check,Fiber optic,2,72.6,30.764516129032256,Free tech-support / security trial
+942,9819-FBNSV,El Cajon,High,Month-to-month,Bank transfer (automatic),Fiber optic,37,72.25,30.616202346041057,Free tech-support / security trial
+943,4931-TRZWN,Hornbrook,High,Month-to-month,Electronic check,DSL,13,71.95,30.489076246334314,Auto-pay switch credit
+944,9822-BIIGN,Los Altos,High,Month-to-month,Electronic check,DSL,53,71.85,30.446700879765395,Auto-pay switch credit
+945,8910-LEDAG,Prather,High,Month-to-month,Credit card (automatic),Fiber optic,34,71.55,30.31957478005865,Free tech-support / security trial
+946,3420-ZDBMA,Brea,High,Month-to-month,Mailed check,Fiber optic,5,71.45,30.27719941348974,Free tech-support / security trial
+947,4450-DLLMH,Avalon,High,Month-to-month,Credit card (automatic),Fiber optic,2,71.3,30.213636363636365,Free tech-support / security trial
+948,8040-MNRTF,Taft,High,Month-to-month,Mailed check,Fiber optic,1,71.1,30.128885630498534,Free tech-support / security trial
+949,5136-RGMZO,Gardena,High,Month-to-month,Electronic check,DSL,31,71.05,30.107697947214074,Auto-pay switch credit
+950,5032-MIYKT,Weott,High,Month-to-month,Mailed check,Fiber optic,1,70.7,29.959384164222875,Free tech-support / security trial
+951,3717-OEAUQ,Ione,High,Month-to-month,Mailed check,Fiber optic,2,70.7,29.959384164222875,Free tech-support / security trial
+952,7967-HYCDE,Spring Valley,High,Month-to-month,Bank transfer (automatic),Fiber optic,8,70.7,29.959384164222875,Free tech-support / security trial
+953,1996-DBMUS,Palo Verde,High,Month-to-month,Bank transfer (automatic),Fiber optic,48,70.65,29.93819648093842,Free tech-support / security trial
+954,8309-IEYJD,Indian Wells,High,Month-to-month,Mailed check,Fiber optic,1,70.6,29.917008797653956,Free tech-support / security trial
+955,9617-INGJY,Manhattan Beach,High,Month-to-month,Mailed check,Fiber optic,1,70.6,29.917008797653956,Free tech-support / security trial
+956,9620-ENEJV,Vina,High,Month-to-month,Credit card (automatic),Fiber optic,6,70.55,29.8958211143695,Free tech-support / security trial
+957,1047-NNCBF,San Jose,High,Month-to-month,Credit card (automatic),Fiber optic,20,70.55,29.8958211143695,Free tech-support / security trial
+958,9584-EXCDZ,San Francisco,High,Month-to-month,Bank transfer (automatic),Fiber optic,17,70.5,29.874633431085044,Free tech-support / security trial
+959,6078-VESFR,Vista,High,Month-to-month,Bank transfer (automatic),Fiber optic,13,70.45,29.85344574780059,Free tech-support / security trial
+960,2905-KFQUV,Moss Beach,High,Month-to-month,Credit card (automatic),Fiber optic,2,70.4,29.832258064516132,Free tech-support / security trial
+961,4067-HLYQI,Colton,High,Month-to-month,Bank transfer (automatic),Fiber optic,33,70.4,29.832258064516132,Free tech-support / security trial
+962,7147-AYBAA,Berkeley,High,Month-to-month,Mailed check,Fiber optic,37,70.35,29.81107038123167,Free tech-support / security trial
+963,4029-HPFVY,San Francisco,High,Month-to-month,Mailed check,Fiber optic,3,70.3,29.789882697947213,Free tech-support / security trial
+964,3234-VKACU,Sunol,High,Month-to-month,Electronic check,DSL,2,70.3,29.789882697947213,Auto-pay switch credit
+965,7562-UXTPG,Canoga Park,High,Month-to-month,Mailed check,Fiber optic,13,70.15,29.726319648093845,Free tech-support / security trial
+966,9272-LSVYH,Courtland,High,Month-to-month,Mailed check,Fiber optic,10,70.15,29.726319648093845,Free tech-support / security trial
+967,1768-HNVGJ,Mountain View,High,Month-to-month,Electronic check,DSL,45,70.05,29.683944281524926,Auto-pay switch credit
+968,5895-QSXOD,Alleghany,High,Month-to-month,Mailed check,Fiber optic,9,70.05,29.683944281524926,Free tech-support / security trial
+969,3509-GWQGF,Ducor,High,Month-to-month,Credit card (automatic),Fiber optic,24,70.0,29.66275659824047,Free tech-support / security trial
+970,5600-KTXFM,Ventura,High,Month-to-month,Mailed check,Fiber optic,2,69.95,29.641568914956014,Free tech-support / security trial
+971,9389-ACWBI,Richvale,High,Month-to-month,Credit card (automatic),Fiber optic,5,69.95,29.641568914956014,Free tech-support / security trial
+972,7459-IMVYU,Chino Hills,High,Month-to-month,Electronic check,DSL,38,69.95,29.641568914956014,Auto-pay switch credit
+973,2920-RNCEZ,Lebec,High,Month-to-month,Credit card (automatic),Fiber optic,1,69.95,29.641568914956014,Free tech-support / security trial
+974,6692-YQHXC,Sacramento,High,Month-to-month,Credit card (automatic),Fiber optic,16,69.95,29.641568914956014,Free tech-support / security trial
+975,9796-BPKIW,Redwood City,High,Month-to-month,Credit card (automatic),Fiber optic,8,69.95,29.641568914956014,Free tech-support / security trial
+976,0958-YHXGP,Oakland,High,Month-to-month,Mailed check,Fiber optic,7,69.9,29.62038123167156,Free tech-support / security trial
+977,5605-IYGFG,Thousand Palms,High,Month-to-month,Bank transfer (automatic),Fiber optic,7,69.85,29.599193548387095,Free tech-support / security trial
+978,0599-XNYDO,Graton,High,Month-to-month,Bank transfer (automatic),Fiber optic,20,69.8,29.57800586510264,Free tech-support / security trial
+979,8329-GWVPJ,Berkeley,High,Month-to-month,Bank transfer (automatic),Fiber optic,50,69.75,29.556818181818183,Free tech-support / security trial
+980,2178-PMGCJ,Long Beach,High,Month-to-month,Mailed check,Fiber optic,22,69.7,29.535630498533727,Free tech-support / security trial
+981,7798-JVXYM,Herald,High,Month-to-month,Electronic check,DSL,14,69.65,29.51444281524927,Auto-pay switch credit
+982,4983-CCWMC,Creston,High,Month-to-month,Mailed check,Fiber optic,3,69.6,29.49325513196481,Free tech-support / security trial
+983,8120-JDCAM,Vallejo,High,Month-to-month,Mailed check,Fiber optic,4,69.55,29.472067448680352,Free tech-support / security trial
+984,9767-FFLEM,Westmorland,High,Month-to-month,Credit card (automatic),Fiber optic,38,69.5,29.450879765395896,Free tech-support / security trial
+985,1399-UBQIU,Orange,High,Month-to-month,Electronic check,DSL,11,69.35,29.38731671554252,Auto-pay switch credit
+986,5044-LRQAQ,Ladera Ranch,High,Month-to-month,Bank transfer (automatic),Fiber optic,7,69.2,29.32375366568915,Free tech-support / security trial
+987,9701-CDXHR,Apple Valley,High,Month-to-month,Mailed check,Fiber optic,51,69.15,29.302565982404694,Free tech-support / security trial
+988,7594-LZNWR,Sacramento,High,Month-to-month,Credit card (automatic),Fiber optic,34,69.15,29.302565982404694,Free tech-support / security trial
+989,8993-IZEUX,Adin,High,Month-to-month,Bank transfer (automatic),Fiber optic,7,69.15,29.302565982404694,Free tech-support / security trial
+990,3466-WAESX,Rancho Cucamonga,High,Month-to-month,Electronic check,DSL,16,69.1,29.281378299120234,Auto-pay switch credit
+991,1025-FALIX,Nicolaus,High,Month-to-month,Credit card (automatic),Fiber optic,26,69.05,29.26019061583578,Free tech-support / security trial
+992,8725-JEDFD,Calabasas,High,Month-to-month,Mailed check,Fiber optic,27,69.05,29.26019061583578,Free tech-support / security trial
+993,9142-KZXOP,Sylmar,High,Month-to-month,Credit card (automatic),Fiber optic,44,68.85,29.175439882697944,Free tech-support / security trial
+994,7718-RXDGG,Newcastle,High,Month-to-month,Bank transfer (automatic),Fiber optic,15,68.6,29.069501466275657,Free tech-support / security trial
+995,3780-YVMFA,Long Beach,High,Month-to-month,Electronic check,DSL,8,68.55,29.0483137829912,Auto-pay switch credit
+996,7799-DSEWS,Hayward,High,Month-to-month,Electronic check,DSL,18,68.35,28.96356304985337,Auto-pay switch credit
+997,1810-MVMAI,San Jose,High,Month-to-month,Electronic check,DSL,30,67.6,28.64574780058651,Auto-pay switch credit
+998,6873-UDNLD,Oakland,High,Month-to-month,Electronic check,DSL,40,67.45,28.58218475073314,Auto-pay switch credit
+999,4672-FOTSD,Dorris,High,Month-to-month,Electronic check,DSL,12,67.25,28.49743401759531,Auto-pay switch credit
+1000,8160-HOWOX,San Bernardino,High,Month-to-month,Electronic check,DSL,7,66.85,28.32793255131965,Auto-pay switch credit
+1001,1907-YLNYW,Gasquet,High,Month-to-month,Electronic check,DSL,8,66.7,28.264369501466277,Auto-pay switch credit
+1002,4226-KKDON,French Camp,High,Month-to-month,Electronic check,DSL,8,66.65,28.24318181818182,Auto-pay switch credit
+1003,2373-NTKOD,Rancho Cordova,High,Month-to-month,Electronic check,DSL,8,66.25,28.07368035190616,Auto-pay switch credit
+1004,3301-LSLWQ,Vallejo,High,Month-to-month,Electronic check,DSL,29,66.1,28.010117302052784,Auto-pay switch credit
+1005,8623-ULFNQ,Cerritos,High,Month-to-month,Electronic check,DSL,26,66.05,27.988929618768328,Auto-pay switch credit
+1006,0708-LGSMF,Milpitas,High,Month-to-month,Electronic check,DSL,13,65.85,27.904178885630497,Auto-pay switch credit
+1007,8404-GFGCZ,Millville,High,Month-to-month,Electronic check,DSL,4,65.6,27.79824046920821,Auto-pay switch credit
+1008,9700-ISPUP,Valley Center,High,Month-to-month,Electronic check,DSL,10,65.5,27.755865102639298,Auto-pay switch credit
+1009,5568-DMXZS,San Diego,High,Month-to-month,Electronic check,DSL,8,65.45,27.734677419354842,Auto-pay switch credit
+1010,7351-KYHQH,Montague,High,Month-to-month,Electronic check,DSL,7,64.95,27.522800586510265,Auto-pay switch credit
+1011,6652-YFFJO,Tuolumne,High,Month-to-month,Electronic check,DSL,11,64.9,27.50161290322581,Auto-pay switch credit
+1012,2937-FTHUR,Cedar Glen,High,Month-to-month,Electronic check,DSL,18,64.8,27.45923753665689,Auto-pay switch credit
+1013,3863-QSTYI,Mission Viejo,High,Month-to-month,Electronic check,DSL,59,64.65,27.39567448680352,Auto-pay switch credit
+1014,5356-CSVSQ,La Verne,High,Month-to-month,Electronic check,DSL,3,64.6,27.37448680351906,Auto-pay switch credit
+1015,1104-FEJAM,Richgrove,High,Month-to-month,Electronic check,DSL,28,64.4,27.289736070381235,Auto-pay switch credit
+1016,7905-TVXTA,Salinas,High,Month-to-month,Electronic check,DSL,5,64.35,27.26854838709677,Auto-pay switch credit
+1017,7905-NJMXS,Williams,High,Month-to-month,Electronic check,DSL,7,64.2,27.204985337243404,Auto-pay switch credit
+1018,2041-JIJCI,Wendel,High,Month-to-month,Electronic check,DSL,5,64.0,27.120234604105573,Auto-pay switch credit
+1019,8100-HZZLJ,Indio,High,Month-to-month,Electronic check,DSL,43,63.95,27.099046920821117,Auto-pay switch credit
+1020,8548-AWOFC,Huntington Beach,High,Month-to-month,Electronic check,DSL,66,63.85,27.0566715542522,Auto-pay switch credit
+1021,8980-WQFWL,Ontario,High,Month-to-month,Electronic check,DSL,35,62.1,26.31510263929619,Auto-pay switch credit
+1022,0567-GGCAC,Biola,High,Month-to-month,Electronic check,DSL,7,61.4,26.018475073313784,Auto-pay switch credit
+1023,8313-KTIHG,Thousand Palms,High,Month-to-month,Electronic check,DSL,4,61.3,25.97609970674487,Auto-pay switch credit
+1024,1928-BXYIV,Placerville,High,Month-to-month,Electronic check,DSL,1,61.15,25.912536656891497,Auto-pay switch credit
+1025,1353-LJWEM,Cottonwood,High,Month-to-month,Electronic check,DSL,11,60.9,25.80659824046921,Auto-pay switch credit
+1026,3995-WFCSM,San Jacinto,High,Month-to-month,Electronic check,DSL,2,60.85,25.78541055718475,Auto-pay switch credit
+1027,3639-XJHKQ,San Jose,High,Month-to-month,Electronic check,DSL,19,60.6,25.679472140762464,Auto-pay switch credit
+1028,0289-IVARM,Parlier,High,Month-to-month,Electronic check,DSL,35,60.55,25.658284457478004,Auto-pay switch credit
+1029,8201-AAXCB,Ontario,High,Month-to-month,Electronic check,DSL,25,60.35,25.573533724340177,Auto-pay switch credit
+1030,0411-EZJZE,Stockton,High,Month-to-month,Electronic check,DSL,3,60.25,25.53115835777126,Auto-pay switch credit
+1031,1849-RJYIG,Sunnyvale,High,Month-to-month,Electronic check,DSL,8,60.0,25.425219941348974,Auto-pay switch credit
+1032,4468-KAZHE,Hughson,High,Month-to-month,Electronic check,DSL,20,60.0,25.425219941348974,Auto-pay switch credit
+1033,2931-FSOHN,Napa,High,Month-to-month,Electronic check,DSL,13,59.9,25.38284457478006,Auto-pay switch credit
+1034,7839-NUIAA,Davis Creek,High,Month-to-month,Electronic check,DSL,61,59.8,25.340469208211143,Auto-pay switch credit
+1035,6131-FOYAS,San Lorenzo,High,Month-to-month,Electronic check,DSL,35,59.6,25.255718475073316,Auto-pay switch credit
+1036,0228-MAUWC,Los Gatos,High,Month-to-month,Electronic check,DSL,19,59.55,25.234530791788856,Auto-pay switch credit
+1037,6218-KNUBD,Lodi,High,Month-to-month,Electronic check,DSL,6,59.45,25.192155425219944,Auto-pay switch credit
+1038,8878-RYUKI,Long Beach,High,Month-to-month,Electronic check,DSL,52,59.45,25.192155425219944,Auto-pay switch credit
+1039,4939-KYYPY,Coleville,High,Month-to-month,Electronic check,DSL,27,59.45,25.192155425219944,Auto-pay switch credit
+1040,7318-EIVKO,Shandon,High,Month-to-month,Electronic check,DSL,8,59.25,25.107404692082113,Auto-pay switch credit
+1041,6778-YSNIH,Riverside,High,Month-to-month,Electronic check,DSL,2,59.0,25.001466275659826,Auto-pay switch credit
+1042,0851-DFJKB,Concord,High,Month-to-month,Electronic check,DSL,15,58.95,24.980278592375367,Auto-pay switch credit
+1043,7404-JLKQG,Glennville,High,Month-to-month,Electronic check,DSL,3,57.55,24.387023460410557,Auto-pay switch credit
+1044,9853-JFZDU,Gold Run,High,Month-to-month,Electronic check,DSL,35,56.85,24.090395894428156,Auto-pay switch credit
+1045,8388-FYNPZ,Pleasant Hill,High,Month-to-month,Electronic check,DSL,4,56.75,24.048020527859236,Auto-pay switch credit
+1046,5543-QDCRY,San Francisco,High,Month-to-month,Electronic check,DSL,4,56.4,23.899706744868034,Auto-pay switch credit
+1047,9522-BNTHX,Caliente,High,Month-to-month,Electronic check,DSL,34,56.25,23.836143695014663,Auto-pay switch credit
+1048,8096-LOIST,Stirling City,High,Month-to-month,Electronic check,DSL,19,56.2,23.814956011730207,Auto-pay switch credit
+1049,4482-FTFFX,Penngrove,High,Month-to-month,Electronic check,DSL,5,56.15,23.793768328445747,Auto-pay switch credit
+1050,5353-WILCI,Stockton,High,Month-to-month,Electronic check,DSL,28,56.05,23.75139296187683,Auto-pay switch credit
+1051,8992-VONJD,Long Beach,High,Month-to-month,Electronic check,DSL,13,56.0,23.730205278592376,Auto-pay switch credit
+1052,6994-KERXL,Avalon,High,Month-to-month,Electronic check,DSL,4,55.9,23.68782991202346,Auto-pay switch credit
+1053,9415-TPKRV,Dos Rios,High,Month-to-month,Electronic check,DSL,8,55.75,23.62426686217009,Auto-pay switch credit
+1054,8400-WZICQ,Long Beach,High,Month-to-month,Electronic check,DSL,55,55.7,23.603079178885633,Auto-pay switch credit
+1055,7672-VFMXZ,Long Beach,High,Month-to-month,Electronic check,DSL,57,55.7,23.603079178885633,Auto-pay switch credit
+1056,8495-PRWFH,Waterford,High,Month-to-month,Electronic check,DSL,42,55.65,23.581891495601173,Auto-pay switch credit
+1057,4680-KUTAJ,Beverly Hills,High,Month-to-month,Electronic check,DSL,11,55.6,23.560703812316717,Auto-pay switch credit
+1058,9822-OAOVB,Santa Maria,High,Month-to-month,Electronic check,DSL,1,55.45,23.497140762463346,Auto-pay switch credit
+1059,9308-ANMVE,Los Olivos,High,Month-to-month,Electronic check,DSL,47,55.3,23.43357771260997,Auto-pay switch credit
+1060,5402-HTOTQ,Macdoel,High,Month-to-month,Electronic check,DSL,16,55.3,23.43357771260997,Auto-pay switch credit
+1061,8903-XEBGX,Lancaster,High,Month-to-month,Electronic check,DSL,2,55.3,23.43357771260997,Auto-pay switch credit
+1062,5501-TVMGM,Canby,High,Month-to-month,Electronic check,DSL,1,55.25,23.412390029325515,Auto-pay switch credit
+1063,1575-KRZZE,Murphys,High,Month-to-month,Electronic check,DSL,4,55.2,23.39120234604106,Auto-pay switch credit
+1064,9143-CANJF,Topaz,High,Month-to-month,Electronic check,DSL,24,55.15,23.3700146627566,Auto-pay switch credit
+1065,8645-KWHJO,San Gabriel,High,Month-to-month,Electronic check,DSL,14,55.0,23.306451612903228,Auto-pay switch credit
+1066,6599-SFQVE,Santa Clara,High,Month-to-month,Electronic check,DSL,6,55.0,23.306451612903228,Auto-pay switch credit
+1067,7733-UDMTP,Fresno,High,Month-to-month,Electronic check,DSL,57,55.0,23.306451612903228,Auto-pay switch credit
+1068,2801-NISEI,Mt Baldy,High,Month-to-month,Electronic check,DSL,24,54.95,23.285263929618772,Auto-pay switch credit
+1069,7872-RDDLZ,Piercy,High,Month-to-month,Electronic check,DSL,67,54.9,23.264076246334312,Auto-pay switch credit
+1070,9332-GYWLO,Fall River Mills,High,Month-to-month,Electronic check,DSL,6,54.85,23.242888563049856,Auto-pay switch credit
+1071,4522-AKYLR,Chino Hills,High,Month-to-month,Electronic check,DSL,13,54.8,23.221700879765397,Auto-pay switch credit
+1072,0674-EYYZV,Los Angeles,High,Month-to-month,Electronic check,DSL,1,54.65,23.158137829912025,Auto-pay switch credit
+1073,2519-ERQOJ,Desert Hot Springs,High,Month-to-month,Electronic check,DSL,33,54.6,23.136950146627566,Auto-pay switch credit
+1074,1089-HDMKP,Bridgeport,High,Month-to-month,Electronic check,DSL,11,54.55,23.115762463343106,Auto-pay switch credit
+1075,9555-SAHUZ,Kernville,High,Month-to-month,Electronic check,DSL,38,54.5,23.09457478005865,Auto-pay switch credit
+1076,7246-ZGQDF,Victorville,High,Month-to-month,Electronic check,DSL,1,54.5,23.09457478005865,Auto-pay switch credit
+1077,0277-BKSQP,Harbor City,High,Month-to-month,Electronic check,DSL,8,54.4,23.052199413489735,Auto-pay switch credit
+1078,9099-FTUHS,Grass Valley,High,Month-to-month,Electronic check,DSL,23,54.4,23.052199413489735,Auto-pay switch credit
+1079,1803-BGNBD,Santa Monica,High,Month-to-month,Electronic check,DSL,12,54.3,23.00982404692082,Auto-pay switch credit
+1080,6907-FLBER,Burbank,High,Month-to-month,Electronic check,DSL,1,54.3,23.00982404692082,Auto-pay switch credit
+1081,3099-OONVS,Crockett,High,Month-to-month,Electronic check,DSL,25,54.3,23.00982404692082,Auto-pay switch credit
+1082,3604-WLABM,San Diego,High,Month-to-month,Electronic check,DSL,10,54.25,22.988636363636363,Auto-pay switch credit
+1083,6475-VHUIZ,Myers Flat,High,Month-to-month,Electronic check,DSL,23,54.25,22.988636363636363,Auto-pay switch credit
+1084,3209-ZPKFI,Borrego Springs,High,Month-to-month,Electronic check,DSL,47,54.25,22.988636363636363,Auto-pay switch credit
+1085,0988-JRWWP,Wilseyville,High,Month-to-month,Electronic check,DSL,3,54.2,22.967448680351907,Auto-pay switch credit
+1086,5423-BHIXO,Pasadena,High,Month-to-month,Electronic check,DSL,32,54.2,22.967448680351907,Auto-pay switch credit
+1087,0696-UKTOX,North Hills,High,Month-to-month,Electronic check,DSL,23,54.15,22.946260997067448,Auto-pay switch credit
+1088,9881-VCZEP,San Jose,High,Month-to-month,Electronic check,DSL,25,54.1,22.925073313782992,Auto-pay switch credit
+1089,3351-NGXYI,San Diego,High,Month-to-month,Electronic check,DSL,16,54.1,22.925073313782992,Auto-pay switch credit
+1090,6128-AQBMT,Nicasio,High,Month-to-month,Electronic check,DSL,41,53.95,22.86151026392962,Auto-pay switch credit
+1091,1134-YWTYF,Fresno,High,Month-to-month,Electronic check,DSL,27,53.8,22.797947214076245,Auto-pay switch credit
+1092,7129-ACFOG,Mountain Ranch,High,Month-to-month,Electronic check,DSL,5,53.8,22.797947214076245,Auto-pay switch credit
+1093,3164-YAXFY,Coulterville,High,Month-to-month,Electronic check,DSL,57,53.75,22.77675953079179,Auto-pay switch credit
+1094,6135-OZQVA,Santa Clarita,High,Month-to-month,Electronic check,DSL,7,53.65,22.734384164222874,Auto-pay switch credit
+1095,2181-UAESM,Angelus Oaks,High,Month-to-month,Electronic check,DSL,2,53.45,22.649633431085046,Auto-pay switch credit
+1096,5619-PTMIK,Lemon Grove,High,Month-to-month,Electronic check,DSL,46,53.1,22.501319648093844,Auto-pay switch credit
+1097,9501-UKKNL,Diamond Bar,High,Month-to-month,Electronic check,DSL,59,51.7,21.908064516129034,Auto-pay switch credit
+1098,4109-CYRBD,Menifee,High,Month-to-month,Electronic check,DSL,29,51.6,21.86568914956012,Auto-pay switch credit
+1099,2969-QWUBZ,Los Altos,High,Month-to-month,Electronic check,DSL,2,51.4,21.780938416422288,Auto-pay switch credit
+1100,5404-GGUKR,Santa Ynez,High,Month-to-month,Electronic check,DSL,5,51.35,21.75975073313783,Auto-pay switch credit
+1101,6625-UTXEW,Fort Bragg,High,Month-to-month,Electronic check,DSL,12,51.25,21.717375366568916,Auto-pay switch credit
+1102,8229-MYEJZ,Upland,High,Month-to-month,Electronic check,DSL,10,51.2,21.69618768328446,Auto-pay switch credit
+1103,9828-QHFBK,Montgomery Creek,High,Month-to-month,Electronic check,DSL,24,51.15,21.675,Auto-pay switch credit
+1104,3733-ZEECP,Inglewood,High,Month-to-month,Electronic check,DSL,22,51.1,21.653812316715545,Auto-pay switch credit
+1105,1596-OQSPS,Pasadena,High,Month-to-month,Electronic check,DSL,11,51.1,21.653812316715545,Auto-pay switch credit
+1106,9115-YQHGA,Lemoore,High,Month-to-month,Electronic check,DSL,40,51.1,21.653812316715545,Auto-pay switch credit
+1107,1101-SSWAG,Berkeley,High,Month-to-month,Electronic check,DSL,15,51.1,21.653812316715545,Auto-pay switch credit
+1108,0980-PVMRC,Squaw Valley,High,Month-to-month,Electronic check,DSL,40,50.85,21.547873900293258,Auto-pay switch credit
+1109,7339-POGZN,Pasadena,High,Month-to-month,Electronic check,DSL,4,50.7,21.484310850439883,Auto-pay switch credit
+1110,2582-FFFZR,Vallejo,High,Month-to-month,Electronic check,DSL,22,50.6,21.441935483870967,Auto-pay switch credit
+1111,8108-UXRQN,Lawndale,High,Month-to-month,Electronic check,DSL,11,50.55,21.42074780058651,Auto-pay switch credit
+1112,0523-VNGTF,Sun Valley,High,Month-to-month,Electronic check,DSL,52,50.5,21.39956011730205,Auto-pay switch credit
+1113,8967-SZQAS,Hornitos,High,Month-to-month,Electronic check,DSL,14,50.45,21.378372434017596,Auto-pay switch credit
+1114,0212-ISBBF,Berkeley,High,Month-to-month,Electronic check,DSL,22,50.35,21.33599706744868,Auto-pay switch credit
+1115,0096-BXERS,Inverness,High,Month-to-month,Electronic check,DSL,6,50.35,21.33599706744868,Auto-pay switch credit
+1116,5071-FBJFS,Redding,High,Month-to-month,Electronic check,DSL,4,50.3,21.31480938416422,Auto-pay switch credit
+1117,1310-QRITU,Hinkley,High,Month-to-month,Electronic check,DSL,18,50.3,21.31480938416422,Auto-pay switch credit
+1118,9693-XMUOB,Palo Alto,High,Month-to-month,Electronic check,DSL,59,50.25,21.293621700879765,Auto-pay switch credit
+1119,0374-AACSZ,Lancaster,High,Month-to-month,Electronic check,DSL,1,50.15,21.25124633431085,Auto-pay switch credit
+1120,2740-TVLFN,Manteca,High,Month-to-month,Electronic check,DSL,1,50.15,21.25124633431085,Auto-pay switch credit
+1121,0248-IPDFW,Lake Elsinore,High,Month-to-month,Electronic check,DSL,1,50.1,21.230058651026393,Auto-pay switch credit
+1122,8344-WFMFH,Los Angeles,High,Month-to-month,Electronic check,DSL,9,50.1,21.230058651026393,Auto-pay switch credit
+1123,8445-DNBAE,Sacramento,High,Month-to-month,Electronic check,DSL,1,50.05,21.208870967741934,Auto-pay switch credit
+1124,9373-WSLOY,Carlsbad,High,Month-to-month,Electronic check,DSL,33,50.0,21.187683284457478,Auto-pay switch credit
+1125,1471-GIQKQ,Niland,High,Month-to-month,Electronic check,DSL,1,49.95,21.166495601173022,Auto-pay switch credit
+1126,1958-RNRKS,El Segundo,High,Month-to-month,Electronic check,DSL,30,49.9,21.145307917888562,Auto-pay switch credit
+1127,1406-PUQVY,Madison,High,Month-to-month,Electronic check,DSL,1,49.9,21.145307917888562,Auto-pay switch credit
+1128,1536-HBSWP,Terra Bella,High,Month-to-month,Electronic check,DSL,1,49.9,21.145307917888562,Auto-pay switch credit
+1129,8064-RAVOH,Oxnard,High,Month-to-month,Electronic check,DSL,1,49.85,21.124120234604106,Auto-pay switch credit
+1130,5445-GLVOT,Greenbrae,High,Month-to-month,Electronic check,DSL,22,49.8,21.102932551319647,Auto-pay switch credit
+1131,8148-BPLZQ,Jacumba,High,Month-to-month,Electronic check,DSL,34,49.8,21.102932551319647,Auto-pay switch credit
+1132,7312-XSBAT,Bakersfield,High,Month-to-month,Electronic check,DSL,1,49.75,21.08174486803519,Auto-pay switch credit
+1133,3999-WRNGR,Soda Springs,High,Month-to-month,Electronic check,DSL,60,49.75,21.08174486803519,Auto-pay switch credit
+1134,2625-TRCZQ,Auburn,High,Month-to-month,Electronic check,DSL,51,49.65,21.039369501466275,Auto-pay switch credit
+1135,1208-NBVFH,Perris,High,Month-to-month,Electronic check,DSL,20,49.6,21.01818181818182,Auto-pay switch credit
+1136,3570-YUEKJ,Fresno,High,Month-to-month,Electronic check,DSL,42,49.55,20.99699413489736,Auto-pay switch credit
+1137,4065-JJAVA,Oakland,High,Month-to-month,Electronic check,DSL,1,49.5,20.975806451612904,Auto-pay switch credit
+1138,0311-QYWSS,Garberville,High,Month-to-month,Electronic check,DSL,6,49.45,20.954618768328448,Auto-pay switch credit
+1139,5780-INQIK,San Mateo,High,Month-to-month,Electronic check,DSL,8,49.4,20.93343108504399,Auto-pay switch credit
+1140,6789-HJBWG,Livingston,High,Month-to-month,Electronic check,DSL,12,49.4,20.93343108504399,Auto-pay switch credit
+1141,3716-UVSPD,San Juan Capistrano,High,Month-to-month,Electronic check,DSL,1,49.3,20.891055718475073,Auto-pay switch credit
+1142,4950-BDEUX,Apple Valley,High,Month-to-month,Electronic check,DSL,35,49.2,20.84868035190616,Auto-pay switch credit
+1143,8205-MQUGY,Sacramento,High,Month-to-month,Electronic check,DSL,12,49.2,20.84868035190616,Auto-pay switch credit
+1144,4581-LNWUM,San Pablo,High,Month-to-month,Electronic check,DSL,13,49.15,20.8274926686217,Auto-pay switch credit
+1145,9644-UMGQA,Penn Valley,High,Month-to-month,Electronic check,DSL,6,49.15,20.8274926686217,Auto-pay switch credit
+1146,0430-IHCDJ,Highland,High,Month-to-month,Electronic check,DSL,15,49.0,20.76392961876833,Auto-pay switch credit
+1147,9163-GHAYE,Stockton,High,Month-to-month,Electronic check,DSL,15,48.85,20.70036656891496,Auto-pay switch credit
+1148,1355-KUSBG,Fall River Mills,High,Month-to-month,Electronic check,DSL,7,48.8,20.6791788856305,Auto-pay switch credit
+1149,9752-ZNQUT,Visalia,High,Month-to-month,Electronic check,DSL,1,48.6,20.59442815249267,Auto-pay switch credit
+1150,7895-VONWT,Manhattan Beach,High,Month-to-month,Electronic check,DSL,25,48.25,20.446114369501466,Auto-pay switch credit
+1151,0015-UOCOJ,Simi Valley,High,Month-to-month,Electronic check,DSL,7,48.2,20.42492668621701,Auto-pay switch credit
+1152,8286-AFUYI,Glendale,High,Month-to-month,Electronic check,DSL,1,47.95,20.318988269794723,Auto-pay switch credit
+1153,8648-PFRMP,Ferndale,High,Month-to-month,Electronic check,DSL,14,46.35,19.640982404692082,Auto-pay switch credit
+1154,0799-DDIHE,Grenada,High,Month-to-month,Electronic check,DSL,15,46.3,19.619794721407622,Auto-pay switch credit
+1155,6185-TASNN,Chula Vista,High,Month-to-month,Electronic check,DSL,1,46.3,19.619794721407622,Auto-pay switch credit
+1156,2831-EBWRN,Altadena,High,Month-to-month,Electronic check,DSL,4,45.9,19.450293255131964,Auto-pay switch credit
+1157,6704-UTUKK,Exeter,High,Month-to-month,Electronic check,DSL,29,45.9,19.450293255131964,Auto-pay switch credit
+1158,4537-DKTAL,Darwin,High,Month-to-month,Electronic check,DSL,2,45.55,19.30197947214076,Auto-pay switch credit
+1159,8671-KKKOS,Newman,High,Month-to-month,Electronic check,DSL,46,45.55,19.30197947214076,Auto-pay switch credit
+1160,1767-TGTKO,Dana Point,High,Month-to-month,Electronic check,DSL,8,45.45,19.25960410557185,Auto-pay switch credit
+1161,7109-MFBYV,San Bernardino,High,Month-to-month,Electronic check,DSL,26,45.45,19.25960410557185,Auto-pay switch credit
+1162,6519-CFDBX,Torrance,High,Month-to-month,Electronic check,DSL,2,45.4,19.23841642228739,Auto-pay switch credit
+1163,0749-IRGQE,Buena Park,High,Month-to-month,Electronic check,DSL,13,45.3,19.196041055718474,Auto-pay switch credit
+1164,4706-DGAHW,California Hot Springs,High,Month-to-month,Electronic check,DSL,1,45.2,19.153665689149562,Auto-pay switch credit
+1165,5392-AKEMH,Vista,High,Month-to-month,Electronic check,DSL,12,45.05,19.090102639296187,Auto-pay switch credit
+1166,8356-WUAOJ,Glendale,High,Month-to-month,Electronic check,DSL,1,45.0,19.06891495601173,Auto-pay switch credit
+1167,5046-NUHWD,Hacienda Heights,High,Month-to-month,Electronic check,DSL,29,45.0,19.06891495601173,Auto-pay switch credit
+1168,9588-OZDMQ,Tollhouse,High,Month-to-month,Electronic check,DSL,2,45.0,19.06891495601173,Auto-pay switch credit
+1169,8756-RDDLT,San Leandro,High,Month-to-month,Electronic check,DSL,68,44.95,19.047727272727276,Auto-pay switch credit
+1170,6243-OZGFH,Vista,High,Month-to-month,Electronic check,DSL,23,44.95,19.047727272727276,Auto-pay switch credit
+1171,4012-ZTHBR,Kneeland,High,Month-to-month,Electronic check,DSL,21,44.95,19.047727272727276,Auto-pay switch credit
+1172,9591-YVTEB,National City,High,Month-to-month,Electronic check,DSL,55,44.85,19.00535190615836,Auto-pay switch credit
+1173,5337-IIWKZ,Sultana,High,Month-to-month,Electronic check,DSL,34,44.85,19.00535190615836,Auto-pay switch credit
+1174,6137-MFAJN,Los Angeles,High,Month-to-month,Electronic check,DSL,48,44.8,18.9841642228739,Auto-pay switch credit
+1175,2480-SQIOB,Woodland Hills,High,Month-to-month,Electronic check,DSL,4,44.8,18.9841642228739,Auto-pay switch credit
+1176,8705-WZCYL,Encinitas,High,Month-to-month,Electronic check,DSL,1,44.8,18.9841642228739,Auto-pay switch credit
+1177,4373-VVHQL,Arroyo Grande,High,Month-to-month,Electronic check,DSL,1,44.75,18.962976539589445,Auto-pay switch credit
+1178,1919-RTPQD,Fish Camp,High,Month-to-month,Electronic check,DSL,7,44.75,18.962976539589445,Auto-pay switch credit
+1179,0374-IOEGQ,Gonzales,High,Month-to-month,Electronic check,DSL,3,44.6,18.899413489736073,Auto-pay switch credit
+1180,2903-YYTBW,Hemet,High,Month-to-month,Electronic check,DSL,1,44.55,18.878225806451614,Auto-pay switch credit
+1181,4459-BBGHE,Descanso,High,Month-to-month,Electronic check,DSL,30,44.5,18.857038123167158,Auto-pay switch credit
+1182,7729-JTEEC,Olympic Valley,High,Month-to-month,Electronic check,DSL,2,44.5,18.857038123167158,Auto-pay switch credit
+1183,1728-BQDMA,Penryn,High,Month-to-month,Electronic check,DSL,2,44.45,18.835850439882698,Auto-pay switch credit
+1184,2235-DWLJU,Thousand Palms,High,Month-to-month,Electronic check,DSL,6,44.4,18.814662756598242,Auto-pay switch credit
+1185,5533-NHFRF,San Jose,High,Month-to-month,Electronic check,DSL,7,44.4,18.814662756598242,Auto-pay switch credit
+1186,3808-HFKDE,Alhambra,High,Month-to-month,Electronic check,DSL,20,44.35,18.793475073313783,Auto-pay switch credit
+1187,0224-RLWWD,Calexico,High,Month-to-month,Electronic check,DSL,2,44.3,18.772287390029327,Auto-pay switch credit
+1188,2478-EEWWM,Glenn,High,Month-to-month,Electronic check,DSL,59,44.3,18.772287390029327,Auto-pay switch credit
+1189,5522-JBWMO,Blythe,High,Month-to-month,Electronic check,DSL,1,44.0,18.64516129032258,Auto-pay switch credit
+1190,8720-RQSBJ,Armona,High,Month-to-month,Electronic check,DSL,1,44.0,18.64516129032258,Auto-pay switch credit
+1191,1942-OQFRW,Forest Knolls,High,Month-to-month,Electronic check,DSL,1,44.0,18.64516129032258,Auto-pay switch credit
+1192,9281-PKKZE,Azusa,High,Month-to-month,Electronic check,DSL,46,43.95,18.623973607038124,Auto-pay switch credit
+1193,3798-EPWRR,Beverly Hills,High,Month-to-month,Electronic check,DSL,2,43.95,18.623973607038124,Auto-pay switch credit
+1194,6211-WHMYA,Chula Vista,High,Month-to-month,Electronic check,DSL,64,43.85,18.58159824046921,Auto-pay switch credit
+1195,1478-VPOAD,Calpine,High,Month-to-month,Electronic check,DSL,1,43.8,18.56041055718475,Auto-pay switch credit
+1196,4570-QHXHL,Santa Ana,High,Month-to-month,Electronic check,DSL,9,43.75,18.539222873900293,Auto-pay switch credit
+1197,9026-LHEVG,Boulevard,High,Month-to-month,Electronic check,DSL,9,40.75,17.267961876832846,Auto-pay switch credit
+1198,7074-STDCN,Artesia,High,Month-to-month,Electronic check,DSL,39,40.6,17.204398826979475,Auto-pay switch credit
+1199,9839-ETQOE,Vista,High,Month-to-month,Electronic check,DSL,43,40.45,17.140835777126103,Auto-pay switch credit
+1200,8807-ARQET,Angels Camp,High,Month-to-month,Electronic check,DSL,41,40.35,17.098460410557188,Auto-pay switch credit
+1201,3748-FVMZZ,Oakland,High,Month-to-month,Electronic check,DSL,4,40.05,16.971334310850438,Auto-pay switch credit
+1202,4132-POCZS,West Point,High,Month-to-month,Electronic check,DSL,52,39.9,16.907771260997066,Auto-pay switch credit
+1203,8450-UYIBU,Fresno,High,Month-to-month,Electronic check,DSL,35,39.85,16.88658357771261,Auto-pay switch credit
+1204,3665-JATSN,Mount Shasta,High,Month-to-month,Electronic check,DSL,19,39.7,16.82302052785924,Auto-pay switch credit
+1205,2436-QBZFP,Yreka,High,Month-to-month,Electronic check,DSL,22,39.2,16.611143695014665,Auto-pay switch credit
+1206,7989-AWGEH,San Luis Obispo,High,Month-to-month,Electronic check,DSL,49,39.2,16.611143695014665,Auto-pay switch credit
+1207,6537-QLGEX,Mammoth Lakes,High,Month-to-month,Electronic check,DSL,16,38.9,16.484017595307918,Auto-pay switch credit
+1208,7634-WSWDB,Terra Bella,High,Month-to-month,Electronic check,DSL,8,38.5,16.31451612903226,Auto-pay switch credit
+1209,4360-QRAVE,Farmington,High,Month-to-month,Electronic check,DSL,37,36.65,15.530571847507332,Auto-pay switch credit
+1210,4439-YRNVD,Selma,High,Month-to-month,Electronic check,DSL,10,36.25,15.361070381231672,Auto-pay switch credit
+1211,5697-GOMBF,Julian,High,Month-to-month,Electronic check,DSL,28,35.9,15.21275659824047,Auto-pay switch credit
+1212,4307-KWMXE,Llano,High,Month-to-month,Electronic check,DSL,10,35.75,15.149193548387098,Auto-pay switch credit
+1213,4501-VCPFK,Coachella,High,Month-to-month,Electronic check,DSL,26,35.75,15.149193548387098,Auto-pay switch credit
+1214,8158-WPEZG,Los Angeles,High,Month-to-month,Electronic check,DSL,11,35.65,15.106818181818182,Auto-pay switch credit
+1215,6133-OZILE,Santa Monica,High,Month-to-month,Electronic check,DSL,18,35.2,14.916129032258066,Auto-pay switch credit
+1216,7078-NVFAM,Pomona,High,Month-to-month,Electronic check,DSL,32,35.15,14.894941348973607,Auto-pay switch credit
+1217,3841-CONLJ,Morro Bay,High,Month-to-month,Electronic check,DSL,1,35.0,14.831378299120235,Auto-pay switch credit
+1218,6907-CQGPN,Oakland,High,Month-to-month,Electronic check,DSL,29,34.3,14.534750733137829,Auto-pay switch credit
+1219,5882-CMAZQ,National City,High,Month-to-month,Electronic check,DSL,5,34.25,14.513563049853373,Auto-pay switch credit
+1220,6339-DKLMK,Corona,High,Month-to-month,Electronic check,DSL,13,31.65,13.411803519061584,Auto-pay switch credit
+1221,3689-MOZGR,Irvine,High,Month-to-month,Electronic check,DSL,29,31.2,13.221114369501466,Auto-pay switch credit
+1222,1078-TDCRN,Agoura Hills,High,Month-to-month,Electronic check,DSL,3,30.75,13.03042521994135,Auto-pay switch credit
+1223,6637-KYRCV,La Puente,High,Month-to-month,Electronic check,DSL,5,30.5,12.924486803519063,Auto-pay switch credit
+1224,8676-OOQEJ,Amboy,High,Month-to-month,Electronic check,DSL,4,30.5,12.924486803519063,Auto-pay switch credit
+1225,2586-CWXVV,Hawaiian Gardens,High,Month-to-month,Electronic check,DSL,54,30.4,12.882111436950147,Auto-pay switch credit
+1226,8167-GJLRN,La Crescenta,High,Month-to-month,Electronic check,DSL,3,30.4,12.882111436950147,Auto-pay switch credit
+1227,0811-GSDTP,Alameda,High,Month-to-month,Electronic check,DSL,13,30.15,12.776173020527859,Auto-pay switch credit
+1228,9572-WUKSB,South Pasadena,High,Month-to-month,Electronic check,DSL,3,29.9,12.670234604105572,Auto-pay switch credit
+1229,0928-JMXNP,Los Molinos,High,Month-to-month,Electronic check,DSL,4,29.9,12.670234604105572,Auto-pay switch credit
+1230,7590-VHVEG,Los Angeles,High,Month-to-month,Electronic check,DSL,1,29.85,12.649046920821116,Auto-pay switch credit
+1231,5960-MVTUK,Grenada,High,Month-to-month,Electronic check,DSL,3,29.75,12.6066715542522,Auto-pay switch credit
+1232,4801-JZAZL,Angelus Oaks,High,Month-to-month,Electronic check,DSL,11,29.6,12.543108504398829,Auto-pay switch credit
+1233,1442-BQPVU,Culver City,High,Month-to-month,Electronic check,DSL,13,29.15,12.352419354838709,Auto-pay switch credit
+1234,2770-NSVDG,San Jose,High,Month-to-month,Electronic check,DSL,24,29.1,12.331231671554253,Auto-pay switch credit
+1235,7853-OETYL,West Covina,High,Month-to-month,Electronic check,DSL,4,29.05,12.310043988269795,Auto-pay switch credit
+1236,0668-OGMHD,Santa Rosa,High,Month-to-month,Electronic check,DSL,21,28.5,12.076979472140764,Auto-pay switch credit
+1237,7610-TVOPG,West Point,High,Month-to-month,Electronic check,No,15,26.35,11.165909090909091,Auto-pay switch credit
+1238,2129-ALKBS,Needles,High,Month-to-month,Electronic check,No,40,26.2,11.102346041055718,Auto-pay switch credit
+1239,3787-TRIAL,San Ardo,High,Month-to-month,Electronic check,DSL,21,26.05,11.038782991202346,Auto-pay switch credit
+1240,7107-UBYKY,Sutter,High,Month-to-month,Electronic check,No,35,25.75,10.911656891495602,Auto-pay switch credit
+1241,2712-SYWAY,Creston,High,Month-to-month,Electronic check,No,1,25.7,10.890469208211144,Auto-pay switch credit
+1242,4163-KIUHY,Los Angeles,High,Month-to-month,Electronic check,No,35,25.6,10.84809384164223,Auto-pay switch credit
+1243,1171-TYKUR,Los Angeles,High,Month-to-month,Electronic check,No,47,25.4,10.7633431085044,Auto-pay switch credit
+1244,8404-VLQFB,California Hot Springs,High,Month-to-month,Electronic check,No,15,25.25,10.699780058651026,Auto-pay switch credit
+1245,4195-NZGTA,Valencia,High,Month-to-month,Electronic check,DSL,1,25.25,10.699780058651026,Auto-pay switch credit
+1246,0804-XBFBV,Foothill Ranch,High,Month-to-month,Electronic check,DSL,11,25.2,10.678592375366568,Auto-pay switch credit
+1247,1984-GPTEH,Burbank,High,Month-to-month,Electronic check,No,29,25.15,10.65740469208211,Auto-pay switch credit
+1248,4815-GBTCD,Wishon,High,Month-to-month,Electronic check,DSL,4,25.15,10.65740469208211,Auto-pay switch credit
+1249,9743-DQKQW,Escalon,High,Month-to-month,Electronic check,DSL,3,25.1,10.636217008797654,Auto-pay switch credit
+1250,9817-APLHW,Los Angeles,High,Month-to-month,Electronic check,No,12,25.0,10.593841642228739,Auto-pay switch credit
+1251,1335-NTIUC,Pacoima,High,Month-to-month,Electronic check,DSL,9,24.95,10.572653958944281,Auto-pay switch credit
+1252,4282-ACRXS,Covina,High,Month-to-month,Electronic check,DSL,38,24.85,10.530278592375367,Auto-pay switch credit
+1253,9578-FOMUK,Santa Clara,High,Month-to-month,Electronic check,No,15,24.8,10.50909090909091,Auto-pay switch credit
+1254,5215-LNLDJ,San Juan Bautista,High,Month-to-month,Electronic check,DSL,7,24.7,10.466715542521994,Auto-pay switch credit
+1255,2862-PFNIK,San Leandro,High,Month-to-month,Electronic check,DSL,1,24.7,10.466715542521994,Auto-pay switch credit
+1256,1744-JHKYS,Pasadena,High,Month-to-month,Electronic check,No,34,24.7,10.466715542521994,Auto-pay switch credit
+1257,4236-UJPWO,Alviso,High,Month-to-month,Electronic check,DSL,2,24.5,10.381964809384165,Auto-pay switch credit
+1258,7365-BVCJH,Trinity Center,High,Month-to-month,Electronic check,DSL,1,24.4,10.33958944281525,Auto-pay switch credit
+1259,2346-DJQTB,Fairfax,High,Month-to-month,Electronic check,DSL,35,24.15,10.23365102639296,Auto-pay switch credit
+1260,2740-JFBOK,Lakewood,High,Month-to-month,Electronic check,No,10,24.0,10.17008797653959,Auto-pay switch credit
+1261,8003-EWNDZ,Philo,High,Month-to-month,Electronic check,No,10,21.2,8.983577712609971,Auto-pay switch credit
+1262,8044-BGWPI,Ontario,High,Month-to-month,Electronic check,No,12,21.15,8.962390029325514,Auto-pay switch credit
+1263,2958-NHPPS,Sacramento,High,Month-to-month,Electronic check,No,23,20.85,8.835263929618769,Auto-pay switch credit
+1264,8620-RJPZN,Los Altos,High,Month-to-month,Electronic check,No,1,20.7,8.771700879765396,Auto-pay switch credit
+1265,1488-SYSFC,Arcadia,High,Month-to-month,Electronic check,No,31,20.65,8.750513196480938,Auto-pay switch credit
+1266,5088-QZLRL,Corona,High,Month-to-month,Electronic check,No,1,20.65,8.750513196480938,Auto-pay switch credit
+1267,8963-MQVYN,Lost Hills,High,Month-to-month,Electronic check,No,22,20.55,8.708137829912024,Auto-pay switch credit
+1268,2792-VPPET,San Gabriel,High,Month-to-month,Electronic check,No,3,20.5,8.686950146627566,Auto-pay switch credit
+1269,7266-GSSJX,West Sacramento,High,Month-to-month,Electronic check,No,11,20.45,8.665762463343109,Auto-pay switch credit
+1270,5546-BYZSM,Oak View,High,Month-to-month,Electronic check,No,41,20.45,8.665762463343109,Auto-pay switch credit
+1271,4486-EFAEB,Los Angeles,High,Month-to-month,Electronic check,No,13,20.4,8.644574780058651,Auto-pay switch credit
+1272,1159-WFSGR,South Pasadena,High,Month-to-month,Electronic check,No,16,20.4,8.644574780058651,Auto-pay switch credit
+1273,0142-GVYSN,Randsburg,High,Month-to-month,Electronic check,No,26,20.3,8.602199413489737,Auto-pay switch credit
+1274,3195-TQDZX,Elk Creek,High,Month-to-month,Electronic check,No,3,20.25,8.58101173020528,Auto-pay switch credit
+1275,3345-JHUEO,Windsor,High,Month-to-month,Electronic check,No,4,20.2,8.559824046920822,Auto-pay switch credit
+1276,3744-ZBHON,Highland,High,Month-to-month,Electronic check,No,3,20.2,8.559824046920822,Auto-pay switch credit
+1277,6469-QJKZW,Arroyo Grande,High,Month-to-month,Electronic check,No,4,20.15,8.538636363636364,Auto-pay switch credit
+1278,6648-INWPS,San Bernardino,High,Month-to-month,Electronic check,No,16,20.15,8.538636363636364,Auto-pay switch credit
+1279,8317-BVKSO,Termo,High,Month-to-month,Electronic check,No,14,20.05,8.496260997067449,Auto-pay switch credit
+1280,3807-XHCJH,Fish Camp,High,Month-to-month,Electronic check,No,1,20.0,8.47507331378299,Auto-pay switch credit
+1281,4712-UYOOI,Santa Cruz,High,Month-to-month,Electronic check,No,20,20.0,8.47507331378299,Auto-pay switch credit
+1282,4860-YZGZM,San Jose,High,Month-to-month,Electronic check,No,10,20.0,8.47507331378299,Auto-pay switch credit
+1283,3011-WQKSZ,Foresthill,High,Month-to-month,Electronic check,No,19,20.0,8.47507331378299,Auto-pay switch credit
+1284,3097-PYWXL,New Cuyama,High,Month-to-month,Electronic check,No,4,19.95,8.453885630498533,Auto-pay switch credit
+1285,2832-SCUCO,Kirkwood,High,Month-to-month,Electronic check,No,2,19.9,8.432697947214075,Auto-pay switch credit
+1286,4396-KLSEH,Bakersfield,High,Month-to-month,Electronic check,No,4,19.85,8.41151026392962,Auto-pay switch credit
+1287,3181-MIZBN,Jenner,High,Month-to-month,Electronic check,No,16,19.75,8.369134897360704,Auto-pay switch credit
+1288,9103-CXVOK,Grover Beach,High,Month-to-month,Electronic check,No,1,19.75,8.369134897360704,Auto-pay switch credit
+1289,1156-ZFYDO,Glendale,High,Month-to-month,Electronic check,No,1,19.75,8.369134897360704,Auto-pay switch credit
+1290,3845-FXCYS,Long Barn,High,Month-to-month,Electronic check,No,2,19.65,8.326759530791788,Auto-pay switch credit
+1291,5468-BPMMO,Santa Cruz,High,Month-to-month,Electronic check,No,46,19.6,8.305571847507332,Auto-pay switch credit
+1292,9313-CDOGY,Imperial Beach,High,Month-to-month,Electronic check,No,38,19.6,8.305571847507332,Auto-pay switch credit
+1293,4693-VWVBO,Valley Springs,High,Month-to-month,Electronic check,No,3,19.55,8.284384164222875,Auto-pay switch credit
+1294,5624-RYAMH,Citrus Heights,High,Month-to-month,Electronic check,No,9,19.5,8.263196480938417,Auto-pay switch credit
+1295,3679-XASPY,Inglewood,High,Month-to-month,Electronic check,No,1,19.45,8.242008797653959,Auto-pay switch credit
+1296,7617-EYGLW,Clearlake Oaks,High,Month-to-month,Electronic check,No,1,19.45,8.242008797653959,Auto-pay switch credit
+1297,0098-BOWSO,San Jose,High,Month-to-month,Electronic check,No,27,19.4,8.220821114369501,Auto-pay switch credit
+1298,5917-HBSDW,Mill Valley,High,Month-to-month,Electronic check,No,37,19.35,8.199633431085045,Auto-pay switch credit
+1299,9374-YOLBJ,Upper Lake,High,Month-to-month,Electronic check,No,1,19.25,8.15725806451613,Auto-pay switch credit
+1300,9837-FWLCH,Palm Springs,High,Month-to-month,Electronic check,No,12,19.2,8.136070381231672,Auto-pay switch credit
+1301,4232-JGKIY,Los Angeles,High,Month-to-month,Electronic check,No,1,19.2,8.136070381231672,Auto-pay switch credit
+1302,9137-NOQKA,South San Francisco,High,Month-to-month,Electronic check,No,2,19.2,8.136070381231672,Auto-pay switch credit
+1303,2023-VQFDL,Riverside,High,Month-to-month,Electronic check,No,18,19.0,8.051319648093841,Auto-pay switch credit
+1304,8992-CEUEN,Arnold,High,Month-to-month,Electronic check,No,1,18.85,7.98775659824047,Auto-pay switch credit
