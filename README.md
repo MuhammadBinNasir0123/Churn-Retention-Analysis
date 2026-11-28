@@ -158,7 +158,3 @@ Churn-Retention-Analysis-/
 │   └── queries.sql
 └── README.md
 ```
-
-## Author
-
-[Your name] | [LinkedIn] | [Email]
