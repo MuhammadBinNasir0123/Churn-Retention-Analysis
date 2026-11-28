@@ -10,7 +10,7 @@ An end-to-end analysis of why telecom subscribers leave, how much monthly revenu
 
 Churn removes recurring revenue, and a flat discount sent to every customer pays out to people who were never leaving. A retention team with a limited budget needs to know three things: who is most likely to leave, how much revenue that puts at risk, and which offers earn back more than they cost. This project answers all three and ends with a funding decision.
 
-*Data: IBM's Telco customer churn sample (fictional California customers, not real records). It demonstrates the method, not real market behaviour.*
+*Data: IBM's Telco customer churn sample.*
 
 ## Key Findings
 
